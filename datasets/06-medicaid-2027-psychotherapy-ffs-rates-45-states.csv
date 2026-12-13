@@ -1,0 +1,46 @@
+state_code,state_name,medicaid_program,cpt_90837_usd,cpt_90834_usd,cpt_90791_usd,schedule_note,verified_date,source_url
+NM,New Mexico,New Mexico Medicaid (Turquoise Care),220.66,149.65,249.22,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/new-mexico
+IL,Illinois,Illinois Medicaid,198.32,134.30,219.46,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/illinois
+ND,North Dakota,North Dakota Medicaid,187.37,127.67,194.50,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/north-dakota
+NE,Nebraska,Nebraska Medicaid (Heritage Health),187.33,140.50,166.88,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/nebraska
+OR,Oregon,Oregon Health Plan (Oregon Medicaid),184.66,152.72,169.78,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/oregon
+SD,South Dakota,South Dakota Medicaid,160.73,109.48,166.86,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/south-dakota
+OK,Oklahoma,SoonerCare (Oklahoma Medicaid),152.21,103.73,157.72,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/oklahoma
+AK,Alaska,Alaska Medicaid,150.79,113.10,705.09,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/alaska
+NY,New York,New York Medicaid,145.02,99.08,159.90,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/new-york
+GA,Georgia,Georgia Medicaid (Community Behavioral Health Rehabilitation Services / Medicaid Rehab Option),144.96,108.72,108.72,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/georgia
+SC,South Carolina,South Carolina Healthy Connections Medicaid,142.63,106.97,162.27,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/south-carolina
+WY,Wyoming,Wyoming Medicaid,138.27,93.37,149.47,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/wyoming
+HI,Hawaii,Med-QUEST (Hawaii Medicaid),135.59,91.68,143.86,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/hawaii
+CA,California,Medi-Cal (Non-Specialty Mental Health Targeted Rate Increase Fee Schedule),131.97,89.64,163.08,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/california
+MN,Minnesota,Minnesota Health Care Programs (Medical Assistance),131.38,89.25,136.36,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/minnesota
+CO,Colorado,Health First Colorado (Colorado Medicaid),130.45,88.08,141.14,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/colorado
+FL,Florida,Florida Medicaid,129.89,88.58,134.82,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/florida
+ID,Idaho,Idaho Medicaid,129.38,87.39,139.56,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/idaho
+AZ,Arizona,AHCCCS (Arizona Medicaid),129.15,88.01,214.56,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/arizona
+MA,Massachusetts,MassHealth,125.69,95.46,130.48,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/massachusetts
+WA,Washington,Apple Health (Washington Medicaid),122.51,83.48,127.46,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/washington
+IA,Iowa,Iowa Medicaid,118.97,108.16,159.00,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/iowa
+NH,New Hampshire,New Hampshire Medicaid,118.38,80.46,140.82,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/new-hampshire
+RI,Rhode Island,Rhode Island Medicaid (RIte Care / Managed Care Minimum Fee Schedule),116.60,85.44,136.85,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/rhode-island
+KS,Kansas,KanCare (Kansas Medicaid),115.63,77.08,136.03,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/kansas
+VA,Virginia,Virginia Medicaid,115.25,78.60,119.62,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/virginia
+AR,Arkansas,Arkansas Medicaid,115.10,78.18,137.38,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/arkansas
+IN,Indiana,Indiana Medicaid,112.72,76.13,121.62,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/indiana
+MO,Missouri,MO HealthNet (Missouri Medicaid),112.26,76.43,133.09,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/missouri
+NV,Nevada,Nevada Medicaid,108.15,73.92,139.46,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/nevada
+NC,North Carolina,NC Medicaid,108.02,73.37,153.87,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/north-carolina
+VT,Vermont,Vermont Medicaid (Green Mountain Care),107.22,73.06,111.30,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/vermont
+MD,Maryland,Maryland Medicaid (Public Behavioral Health System),101.07,101.07,168.02,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/maryland
+KY,Kentucky,Kentucky Medicaid,97.50,66.46,103.63,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/kentucky
+MI,Michigan,Michigan Medicaid,95.85,65.37,99.49,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/michigan
+OH,Ohio,Ohio Medicaid,92.28,62.91,100.22,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/ohio
+NJ,New Jersey,NJ FamilyCare (New Jersey Medicaid),90.26,90.26,167.21,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/new-jersey
+TX,Texas,Texas Medicaid,89.25,60.25,96.55,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/texas
+LA,Louisiana,Louisiana Medicaid,88.10,59.75,99.46,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/louisiana
+AL,Alabama,Alabama Medicaid,64.06,43.70,80.12,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/alabama
+PA,Pennsylvania,Pennsylvania Medical Assistance (PA Medicaid),52.00,39.00,26.25,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/pennsylvania
+DC,District of Columbia,DC Medicaid,,,,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/district-of-columbia
+DE,Delaware,Delaware Medicaid (Diamond State Health Plan),,,,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/delaware
+MT,Montana,Montana Medicaid,,,,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/montana
+WV,West Virginia,West Virginia Medicaid,,,120.78,Published FFS (MCOs vary),,https://onlinetherapy.me/for-therapists/medicaid-rates/west-virginia

@@ -1,0 +1,62 @@
+service_key,service_name,insurance_access,aetna,bcbs,cigna,uhc,medicare,medicaid,tricare,source_url
+lifestance,LifeStance Health,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/lifestance-health
+mdlive,MDLIVE,in-network,false,true,true,false,false,false,false,https://onlinetherapy.me/services/mdlive
+teladoc,Teladoc Health (Mental Health),in-network,true,true,false,false,false,false,true,https://onlinetherapy.me/services/teladoc-health-mental-health
+doctor-on-demand,Doctor On Demand,in-network,false,true,false,false,false,false,true,https://onlinetherapy.me/services/doctor-on-demand
+wellnite,Wellnite,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/wellnite
+array,Array Behavioral Care,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/array-behavioral-care
+headspace-care,Headspace Care,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/headspace-care
+meru-health,Meru Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/meru-health
+circle-medical,Circle Medical,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/circle-medical
+nocd,NOCD,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/nocd
+equip,Equip,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/equip
+within-health,Within Health,in-network,false,true,true,false,false,false,false,https://onlinetherapy.me/services/within-health
+brightline,Brightline,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/brightline
+bend-health,Bend Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/bend-health
+daybreak-health,Daybreak Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/daybreak-health
+monument,Monument,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/monument
+ria-health,Ria Health,in-network,false,true,true,false,false,false,false,https://onlinetherapy.me/services/ria-health
+workit-health,Workit Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/workit-health
+ophelia,Ophelia,in-network,false,true,true,false,false,false,true,https://onlinetherapy.me/services/ophelia
+bicycle-health,Bicycle Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/bicycle-health
+boulder-care,Boulder Care,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/boulder-care
+eleanor-health,Eleanor Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/eleanor-health
+affect-therapeutics,Affect,in-network,false,true,true,false,false,false,true,https://onlinetherapy.me/services/affect
+betterhelp,BetterHelp,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/betterhelp
+talkspace,Talkspace,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/talkspace
+cerebral,Cerebral,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/cerebral
+brightside,Brightside Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/brightside-health
+talkiatry,Talkiatry,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/talkiatry
+grow-therapy,Grow Therapy,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/grow-therapy
+headway,Headway,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/headway
+alma,Alma,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/alma
+rula,Rula,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/rula
+sondermind,SonderMind,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/sondermind
+spring-health,Spring Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/spring-health
+amwell,Amwell,in-network,false,true,false,false,false,false,false,https://onlinetherapy.me/services/amwell
+thriveworks,Thriveworks,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/thriveworks
+two-chairs,Two Chairs,in-network,true,true,false,false,false,false,false,https://onlinetherapy.me/services/two-chairs
+octave,Octave,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/octave
+little-otter,Little Otter,in-network,false,true,true,false,false,false,false,https://onlinetherapy.me/services/little-otter
+prosper-health,Prosper Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/prosper-health
+charlie-health,Charlie Health,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/charlie-health
+mindful-care,Mindful Care,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/mindful-care
+plushcare,PlushCare,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/plushcare
+nema-health,Nema Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/nema-health
+anywhere-clinic,Anywhere Clinic,in-network,true,false,true,false,false,false,true,https://onlinetherapy.me/services/anywhere-clinic
+thriving-center-of-psychology,Thriving Center of Psychology,in-network,true,true,false,false,false,false,false,https://onlinetherapy.me/services/thriving-center-of-psychology
+mindpath-health,Mindpath Health,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/mindpath-health
+valera-health,Valera Health,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/valera-health
+groups-recover-together,Groups Recover Together,in-network,true,true,false,false,false,false,false,https://onlinetherapy.me/services/groups-recover-together
+brave-health,Brave Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/brave-health
+ellie-mental-health,Ellie Mental Health,in-network,false,true,false,false,false,false,false,https://onlinetherapy.me/services/ellie-mental-health
+mindful-therapy-group,Mindful Therapy Group,in-network,false,false,false,false,false,false,true,https://onlinetherapy.me/services/mindful-therapy-group
+cartwheel,Cartwheel,in-network,false,false,false,false,false,false,false,https://onlinetherapy.me/services/cartwheel
+geode-health,Geode Health,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/geode-health
+reachlink,ReachLink,in-network,true,false,false,false,false,false,false,https://onlinetherapy.me/services/reachlink
+manatee,Manatee,in-network,true,true,false,false,false,false,false,https://onlinetherapy.me/services/manatee
+lifebulb,Lifebulb,in-network,true,true,true,false,false,false,true,https://onlinetherapy.me/services/lifebulb
+blossom-health,Blossom Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/blossom-health
+sailor-health,Sailor Health,in-network,false,false,false,false,false,false,false,https://onlinetherapy.me/services/sailor-health
+skyler-health,Skyler Health,in-network,true,true,true,false,false,false,false,https://onlinetherapy.me/services/skyler-health
+sunflower-clinic,Sunflower Clinic,in-network,true,true,false,false,false,false,false,https://onlinetherapy.me/services/sunflower-clinic

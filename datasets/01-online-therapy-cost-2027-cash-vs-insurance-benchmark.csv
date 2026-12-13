@@ -1,0 +1,103 @@
+slug,service_name,takes_insurance,cheapest_self_pay_usd,cheapest_self_pay_text,insured_copay_text,offers_psychiatry,source_url
+talkspace,Talkspace,true,276,$69/wk,$15 average copay/session (most insured members pay $0),true,https://onlinetherapy.me/services/talkspace
+rula,Rula,true,150,$150/session,$15 average per session with insurance,true,https://onlinetherapy.me/services/rula
+thriveworks,Thriveworks,true,160,$200-$240 intake / $160-$195 follow-up,$0-$55 copay/session ($17 on average),true,https://onlinetherapy.me/services/thriveworks
+alma,Alma,true,20,,$20 average per session with insurance,false,https://onlinetherapy.me/services/alma
+grow-therapy,Grow Therapy,true,21,"Each provider's own self-pay rate, shown before you book",$21 average per session with insurance,false,https://onlinetherapy.me/services/grow-therapy
+betterhelp,BetterHelp,true,280,$70 to $100/week,$23 average copay/session,true,https://onlinetherapy.me/services/betterhelp
+brightside-health,Brightside Health,true,299,$299/mo,$25 average copay/session,true,https://onlinetherapy.me/services/brightside-health
+sondermind,SonderMind,true,25,$100 to $250 per session (SonderMind says its self-pay costs track national averages),$25 average copay per session,false,https://onlinetherapy.me/services/sondermind
+thriving-center-of-psychology,Thriving Center of Psychology,true,150,$150 - 275 / session,$26 on average per therapy session with insurance,true,https://onlinetherapy.me/services/thriving-center-of-psychology
+octave,Octave,true,170,$170-$250 individual / $190-$275 couples/family,avg ~$28/session,false,https://onlinetherapy.me/services/octave
+workit-health,Workit Health,true,30,"$250 first month, then $150/month for alcohol care",$25 to $35 per month with most insurance (medication billed separately),true,https://onlinetherapy.me/services/workit-health
+talkiatry,Talkiatry,true,30,$30 or less per visit for most patients after insurance,$30 or less per visit for most patients after insurance,true,https://onlinetherapy.me/services/talkiatry
+headway,Headway,true,30,,"Your plan's copay, for example $20 or $30 a session, or coinsurance after your deductible",false,https://onlinetherapy.me/services/headway
+two-chairs,Two Chairs,true,226,$226/session ($260 first),Under $30/session for most clients after the deductible,true,https://onlinetherapy.me/services/two-chairs
+plushcare,PlushCare,true,169,$169 per appointment,$30 or less per doctor visit for most patients,true,https://onlinetherapy.me/services/plushcare
+mindful-therapy-group,Mindful Therapy Group,true,30,$30 per appointment,Typical co-pay or co-insurance costs range from $10 to $35.,false,https://onlinetherapy.me/services/mindful-therapy-group
+hims-hers,Hims & Hers,false,49,from $49/mo,Self-pay / OON,true,https://onlinetherapy.me/services/hims-hers
+lifemd,LifeMD,false,49,$49 per month,Self-pay / OON,true,https://onlinetherapy.me/services/lifemd
+goodrx-care,GoodRx Care,false,59,$59 per anxiety or depression visit,Self-pay / OON,true,https://onlinetherapy.me/services/goodrx-care
+cerebral,Cerebral,true,150,$150 per session,"Your plan's copay, coinsurance or deductible for each session (in network)",true,https://onlinetherapy.me/services/cerebral
+sunflower-clinic,Sunflower Clinic,true,64,"$20 assessment, then $64 a month, billed $768 once a year, medication and shipping included",In-network (varies by plan),true,https://onlinetherapy.me/services/sunflower-clinic
+valera-health,Valera Health,true,71,"Follow-up 30-minute visit, LMSW/LCSW $71.00; MD $114.77; MD (child) $118.05; NP $101.65",Copay varies by plan (no amount printed),false,https://onlinetherapy.me/services/valera-health
+skyler-health,Skyler Health,true,85,$85 per hour,Copay or deductible depends on the plan,true,https://onlinetherapy.me/services/skyler-health
+sesame,Sesame,false,89,From about $79 per session for Costco members (set by each provider),Self-pay / OON,true,https://onlinetherapy.me/services/sesame
+wellnite,Wellnite,true,75,$75 per individual session; $135 per couples session,In-network (varies by plan),true,https://onlinetherapy.me/services/wellnite
+lemonaid-health,Lemonaid Health,false,95,$95/month,Self-pay / OON,true,https://onlinetherapy.me/services/lemonaid-health
+quickmd,QuickMD,false,99,"$99 per visit (the first visit, then monthly follow-ups); medication separate",Self-pay / OON,true,https://onlinetherapy.me/services/quickmd
+oar-health,Oar Health,false,99,"$297 every 3 months ($99 a month), medication included, after a $50 consultation",Self-pay / OON,false,https://onlinetherapy.me/services/oar-health
+onir-health,Onir Health,false,99,"$19.99 clinical review (refunded if not approved), then $99 a month, billed as $297 every 90 days, medication included",Self-pay / OON,true,https://onlinetherapy.me/services/onir-health
+joyous,Joyous,false,129,$129/month with a 3-month commitment,Self-pay / OON,true,https://onlinetherapy.me/services/joyous
+grouport,Grouport,false,140,"$35/week ($140/month), averaging $23-$32 per session",Self-pay / OON,false,https://onlinetherapy.me/services/grouport
+7-cups,7 Cups,false,159,$159/mo,Self-pay / OON,false,https://onlinetherapy.me/services/7-cups
+ria-health,Ria Health,true,175,"$175 to $449 per month (self-pay, varies by treatment plan)",In-network (varies by plan),false,https://onlinetherapy.me/services/ria-health
+brave-health,Brave Health,true,390,$390,In-network (varies by plan),true,https://onlinetherapy.me/services/brave-health
+done,Done,false,199,$199 first month (includes initial evaluation),Self-pay / OON,true,https://onlinetherapy.me/services/done
+bend-health,Bend Health,true,199.99,$199.99 per month,In-network (varies by plan),true,https://onlinetherapy.me/services/bend-health
+cerevity,CEREVITY,false,225,$225 a session,Self-pay / OON,false,https://onlinetherapy.me/services/cerevity
+calmerry,Calmerry,false,228,$57/wk ($49.50/wk with the first-month discount),Self-pay / OON,false,https://onlinetherapy.me/services/calmerry
+online-therapy-com,Online-Therapy.com,false,240,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",Self-pay / OON,false,https://onlinetherapy.me/services/online-therapy-com
+ophelia,Ophelia,true,245,$245 per month (does not include medication),Most patients pay less than $10 a month for care,true,https://onlinetherapy.me/services/ophelia
+bicycle-health,Bicycle Health,true,249,$249 per month (not including medication),In-network (varies by plan),true,https://onlinetherapy.me/services/bicycle-health
+eleanor-health,Eleanor Health,true,249,Starting at $249 per month,Depends on your plan; coverage varies by location and plan,true,https://onlinetherapy.me/services/eleanor-health
+nema-health,Nema Health,true,275,$275 (50 min),Most patients pay little or nothing out of pocket,true,https://onlinetherapy.me/services/nema-health
+meru-health,Meru Health,true,316,$79/week for the 12-week program,"Covered by partnered health plans and employers; members pay their plan's copay, deductible or coinsurance",false,https://onlinetherapy.me/services/meru-health
+boulder-care,Boulder Care,true,400,$400 a month,Covered in-network by Medicaid and many commercial plans (member cost varies by plan),true,https://onlinetherapy.me/services/boulder-care
+lifestance-health,LifeStance Health,true,200,"$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",$22 to $36 per session with insurance (about 70% of patients pay $45 or less),true,https://onlinetherapy.me/services/lifestance-health
+mdlive,MDLIVE,true,140,"$179 initial, $140 follow-up (before insurance)",As low as $0 per visit with participating insurance plans,true,https://onlinetherapy.me/services/mdlive
+teladoc-health-mental-health,Teladoc Health (Mental Health),true,95,$95 per therapy visit (its no-insurance page still says $119),As low as $0 per visit with insurance,true,https://onlinetherapy.me/services/teladoc-health-mental-health
+included-health,Included Health,false,,,Self-pay / OON,false,https://onlinetherapy.me/services/included-health
+doctor-on-demand,Doctor On Demand,true,184,"$134 for a 25-minute visit, $184 for a 50-minute visit",As low as $0 per visit with a participating plan,true,https://onlinetherapy.me/services/doctor-on-demand
+zencare,Zencare,false,,"Free for clients to search, filter, and book consultations",About $25 to $35 copay per session with insurance (varies by provider),false,https://onlinetherapy.me/services/zencare
+open-path-psychotherapy-collective,Open Path Psychotherapy Collective,false,,$65 one-time lifetime membership fee,Self-pay / OON,false,https://onlinetherapy.me/services/open-path-psychotherapy-collective
+array-behavioral-care,Array Behavioral Care,true,75,"$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",Accepts commercial and Medicare Advantage plans; no copay amount published,true,https://onlinetherapy.me/services/array-behavioral-care
+modern-health,Modern Health,false,,,Self-pay / OON,false,https://onlinetherapy.me/services/modern-health
+headspace-care,Headspace Care,true,149,$149 per session,$0 to $35 per session for most insured members,false,https://onlinetherapy.me/services/headspace-care
+learn-to-live,Learn to Live,false,,$149 per program subscription,Self-pay / OON,false,https://onlinetherapy.me/services/learn-to-live
+circle-medical,Circle Medical,true,,$120 per appointment (self-pay),$35 average out-of-pocket per visit with insurance (last six months),false,https://onlinetherapy.me/services/circle-medical
+adhd-online,ADHD Online,false,,$219 one-time online diagnostic evaluation,Self-pay / OON,true,https://onlinetherapy.me/services/adhd-online
+nocd,NOCD,true,180,"$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",Average copay of $50 per session or less for most in-network members,false,https://onlinetherapy.me/services/nocd
+equip,Equip,true,,Not publicly disclosed; private pay arranged with a Financial Counselor,"Billed to insurance; you pay your plan's cost share (copay, coinsurance or deductible)",false,https://onlinetherapy.me/services/equip
+within-health,Within Health,true,,,"Covered by insurance; in-network with payers covering 80M+ lives, cost varies by plan",false,https://onlinetherapy.me/services/within-health
+brightline,Brightline,true,200,"$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",Average $33 per therapy session and $38 per psychiatry session after the deductible is met (claims May 2025 to May 2026),true,https://onlinetherapy.me/services/brightline
+daybreak-health,Daybreak Health,true,,,Free to families through many partnered school districts; otherwise the insurance copay,false,https://onlinetherapy.me/services/daybreak-health
+monument,Monument,true,100,$100 per session without insurance,$25 per video appointment with insurance,false,https://onlinetherapy.me/services/monument
+affect,Affect,true,,,"Most members pay nothing out of pocket, it says",false,https://onlinetherapy.me/services/affect
+lyra-health,Lyra Health,false,,"Set by your employer's Lyra plan: many members get a set number of sessions at no cost, others pay low copays",Self-pay / OON,true,https://onlinetherapy.me/services/lyra-health
+spring-health,Spring Health,true,,,As low as $0 with in-network insurance,false,https://onlinetherapy.me/services/spring-health
+amwell,Amwell,true,,~$142/session,Cost depends on your plan (no typical copay published),true,https://onlinetherapy.me/services/amwell
+circles,Circles,false,,"Price shown only in its iPhone app: its App Store listing and website no longer state it (checked Nov 9, 2026)",Self-pay / OON,false,https://onlinetherapy.me/services/circles
+little-otter,Little Otter,true,200,$200/session ($350 assessment),In-network (varies by plan),true,https://onlinetherapy.me/services/little-otter
+prosper-health,Prosper Health,true,125,$125 per session,In-network (varies by plan),false,https://onlinetherapy.me/services/prosper-health
+charlie-health,Charlie Health,true,,,"$0 out of pocket for the majority of clients, Charlie Health says",false,https://onlinetherapy.me/services/charlie-health
+klarity-health,Klarity Health,false,,From $51 per self-pay visit (each provider sets its price),Self-pay / OON,false,https://onlinetherapy.me/services/klarity-health
+mindful-care,Mindful Care,true,100,"$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",Works with most major insurance plans; no copay amount published,true,https://onlinetherapy.me/services/mindful-care
+mindbloom,Mindbloom,false,,"$1,290 for 6 sessions ($430 a month for 3 months)",Self-pay / OON,true,https://onlinetherapy.me/services/mindbloom
+anywhere-clinic,Anywhere Clinic,true,,$150 evaluation,Your plan's copay or coinsurance where it is in network (no typical amount published),true,https://onlinetherapy.me/services/anywhere-clinic
+psychology-today,Psychology Today,false,,"Estimated price shown on each therapist's profile, set by the therapist",Self-pay / OON,false,https://onlinetherapy.me/services/psychology-today
+therapyden,TherapyDen,false,,Always free,Your plan's copay (its guide names no amount),false,https://onlinetherapy.me/services/therapyden
+inclusive-therapists,Inclusive Therapists,false,,Free,Self-pay / OON,false,https://onlinetherapy.me/services/inclusive-therapists
+timelycare,TimelyCare,false,,Typically free; the school may charge a fee for completed or canceled services,"Family pays any co-payment, deductible or co-insurance not covered by its plan (no amount printed)",true,https://onlinetherapy.me/services/timelycare
+uwill,Uwill,false,,"No cost, no insurance",Self-pay / OON,false,https://onlinetherapy.me/services/uwill
+compsych,ComPsych,false,,No direct cost to employees and eligible family members,Self-pay / OON,false,https://onlinetherapy.me/services/compsych
+telus-health,TELUS Health,false,,Always free for the worker and their dependents,Self-pay / OON,false,https://onlinetherapy.me/services/telus-health
+carelon-wellbeing,Carelon Wellbeing,false,,Confidential and available at no cost,Self-pay / OON,false,https://onlinetherapy.me/services/carelon-wellbeing
+optum-emotional-wellbeing-solutions,Optum Emotional Wellbeing Solutions,false,,At no cost to you (number of visits not printed),Self-pay / OON,false,https://onlinetherapy.me/services/optum-emotional-wellbeing-solutions
+magellan-healthcare-eap,Magellan Healthcare EAP,false,,No cost to you and your household members,Self-pay / OON,false,https://onlinetherapy.me/services/magellan-healthcare-eap
+resources-for-living,Resources For Living,false,,Confidential and free for you and all your household members,Self-pay / OON,false,https://onlinetherapy.me/services/resources-for-living
+mindpath-health,Mindpath Health,true,,,Depends on your plan (no copay published),false,https://onlinetherapy.me/services/mindpath-health
+groups-recover-together,Groups Recover Together,true,,Discounted self-pay rate in eligible states (not published),Depends on your plan (no copay published),false,https://onlinetherapy.me/services/groups-recover-together
+ellie-mental-health,Ellie Mental Health,true,,,Depends on your plan (no copay published),false,https://onlinetherapy.me/services/ellie-mental-health
+hazel-health,Hazel Health,false,,Families pay $0 for services,"No cost to families, its FAQ says (the district covers what insurance does not); another answer on the same page says co-pays or co-insurance may apply depending on the plan",false,https://onlinetherapy.me/services/hazel-health
+cartwheel,Cartwheel,true,,Families with Medicaid: there is no out-of-pocket cost for care.,Copays or deductibles may apply depending on your plan.,false,https://onlinetherapy.me/services/cartwheel
+geode-health,Geode Health,true,,,Depends on your plan (no copay published),false,https://onlinetherapy.me/services/geode-health
+zocdoc,Zocdoc,false,,Free online service for patients,Self-pay / OON,false,https://onlinetherapy.me/services/zocdoc
+reachlink,ReachLink,true,,"Not printed: rate quoted individually by a care coordinator, paid per session",Your plan’s copay or coinsurance,false,https://onlinetherapy.me/services/reachlink
+nurx,Nurx,false,,$59 for the initial consultation,copays are as little as $0-$10 per month,true,https://onlinetherapy.me/services/nurx
+better-u,Better U,false,,5 sessions: $500 total ($100 per session),Self-pay / OON,true,https://onlinetherapy.me/services/better-u
+manatee,Manatee,true,,$220,In-network (varies by plan),false,https://onlinetherapy.me/services/manatee
+lifebulb,Lifebulb,true,,Self-pay rate (amount not published),Depends on your plan (no copay published),false,https://onlinetherapy.me/services/lifebulb
+neuroclarity,NeuroClarity,false,,"$890 flat fee, intake through the signed Evaluation Report (after a Screening, $600 more)",Self-pay / OON,false,https://onlinetherapy.me/services/neuroclarity
+blossom-health,Blossom Health,true,,$300 for the first visit,Most patients pay less than $22 in copay per session; some pay $0,true,https://onlinetherapy.me/services/blossom-health
+sailor-health,Sailor Health,true,,,$0 copay for most members,false,https://onlinetherapy.me/services/sailor-health

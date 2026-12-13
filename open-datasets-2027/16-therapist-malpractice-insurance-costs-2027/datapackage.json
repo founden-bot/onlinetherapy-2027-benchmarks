@@ -1,0 +1,50 @@
+{
+  "profile": "tabular-data-package",
+  "name": "16-therapist-malpractice-insurance-costs-2027",
+  "title": "2027 Therapist Professional Liability & Malpractice Insurance Cost Benchmark",
+  "description": "Published annual premium ranges, coverage limits, and policy structures across 2 major US counselor, social worker, and psychologist malpractice insurers.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/for-therapists/malpractice-insurance",
+  "resources": [
+    {
+      "name": "16-therapist-malpractice-insurance-costs-2027",
+      "path": "16-therapist-malpractice-insurance-costs-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "insurer",
+            "type": "string"
+          },
+          {
+            "name": "published_price_summary",
+            "type": "string"
+          },
+          {
+            "name": "coverage_limits",
+            "type": "string"
+          },
+          {
+            "name": "policy_type",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "canonical_page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

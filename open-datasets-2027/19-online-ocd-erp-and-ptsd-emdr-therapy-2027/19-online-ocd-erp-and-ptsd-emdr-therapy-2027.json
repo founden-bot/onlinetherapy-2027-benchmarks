@@ -1,0 +1,521 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online OCD (ERP) and PTSD / Trauma (EMDR, CPT, PE) Therapy Dataset",
+  "description": "Verified comparison of 56 US online platforms offering specialized ERP for OCD and EMDR, CPT, or Prolonged Exposure for PTSD and trauma.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-ptsd-treatment",
+  "recordCount": 56,
+  "rows": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "blossom-health",
+      "service_name": "Blossom Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/blossom-health"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "amwell",
+      "service_name": "Amwell",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "~$142/session",
+      "service_url": "https://onlinetherapy.me/services/amwell"
+    },
+    {
+      "service_key": "anywhere-clinic",
+      "service_name": "Anywhere Clinic",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 evaluation",
+      "service_url": "https://onlinetherapy.me/services/anywhere-clinic"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "equip",
+      "service_name": "Equip",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not publicly disclosed; private pay arranged with a Financial Counselor",
+      "service_url": "https://onlinetherapy.me/services/equip"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headspace-care",
+      "service_name": "Headspace Care",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$149 per session",
+      "service_url": "https://onlinetherapy.me/services/headspace-care"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "mindful-care",
+      "service_name": "Mindful Care",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",
+      "service_url": "https://onlinetherapy.me/services/mindful-care"
+    },
+    {
+      "service_key": "nocd",
+      "service_name": "NOCD",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",
+      "service_url": "https://onlinetherapy.me/services/nocd"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "within-health",
+      "service_name": "Within Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/within-health"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$169 per appointment",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "grouport",
+      "service_name": "Grouport",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$35/week ($140/month), averaging $23-$32 per session",
+      "service_url": "https://onlinetherapy.me/services/grouport"
+    },
+    {
+      "service_key": "hims-hers",
+      "service_name": "Hims & Hers",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/hims-hers"
+    },
+    {
+      "service_key": "joyous",
+      "service_name": "Joyous",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/joyous"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "offers_ocd_erp": "Yes",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "affect-therapeutics",
+      "service_name": "Affect",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/affect"
+    },
+    {
+      "service_key": "array",
+      "service_name": "Array Behavioral Care",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",
+      "service_url": "https://onlinetherapy.me/services/array-behavioral-care"
+    },
+    {
+      "service_key": "boulder-care",
+      "service_name": "Boulder Care",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$400 a month",
+      "service_url": "https://onlinetherapy.me/services/boulder-care"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "eleanor-health",
+      "service_name": "Eleanor Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/eleanor-health"
+    },
+    {
+      "service_key": "monument",
+      "service_name": "Monument",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 per session without insurance",
+      "service_url": "https://onlinetherapy.me/services/monument"
+    },
+    {
+      "service_key": "nema-health",
+      "service_name": "Nema Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$275 (50 min)",
+      "service_url": "https://onlinetherapy.me/services/nema-health"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "ophelia",
+      "service_name": "Ophelia",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/ophelia"
+    },
+    {
+      "service_key": "prosper-health",
+      "service_name": "Prosper Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$125 per session",
+      "service_url": "https://onlinetherapy.me/services/prosper-health"
+    },
+    {
+      "service_key": "ria-health",
+      "service_name": "Ria Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$175 to $449 per month (self-pay, varies by treatment plan)",
+      "service_url": "https://onlinetherapy.me/services/ria-health"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$226/session ($260 first)",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "adhd-online",
+      "service_name": "ADHD Online",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$219 one-time online diagnostic evaluation",
+      "service_url": "https://onlinetherapy.me/services/adhd-online"
+    },
+    {
+      "service_key": "mindbloom",
+      "service_name": "Mindbloom",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindbloom"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "included-health",
+      "service_name": "Included Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/included-health"
+    },
+    {
+      "service_key": "learn-to-live",
+      "service_name": "Learn to Live",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$149 per program subscription",
+      "service_url": "https://onlinetherapy.me/services/learn-to-live"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "offers_ocd_erp": "No",
+      "offers_ptsd_trauma_modality": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    }
+  ]
+}

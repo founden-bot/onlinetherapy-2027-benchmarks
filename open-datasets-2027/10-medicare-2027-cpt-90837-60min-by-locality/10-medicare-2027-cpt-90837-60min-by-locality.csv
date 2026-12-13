@@ -1,0 +1,110 @@
+locality_id,states,locality_name,counties,cpt_code,year_2027_nonfacility_usd,year_2027_facility_usd,year_2027_lcsw_lpc_lmft_75pct_usd,year_2027_patient_20pct_coinsurance_usd,year_2026_nonfacility_usd,yoy_change_usd,yoy_change_pct,canonical_page
+02102-01,AK,Statewide,All counties,90837,249.99,211.65,187.49,50,232.44,17.55,7.55%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+10112-00,AL,Statewide,All counties,90837,173.37,141.21,130.03,34.67,161.7,11.67,7.22%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+07102-13,AR,Statewide,All counties,90837,168.68,137.32,126.51,33.74,161.03,7.65,4.75%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03102-00,AZ,Statewide,All counties,90837,178.96,143.77,134.22,35.79,165.67,13.29,8.02%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-54,CA,Bakersfield,Kern,90837,191.14,150.98,143.35,38.23,172.99,18.15,10.49%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-55,CA,Chico,Butte,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-71,CA,El Centro,Imperial,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-56,CA,Fresno,Fresno,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-57,CA,Hanford-Corcoran,Kings,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-18,CA,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),Los Angeles/Orange County,90837,197.54,154.75,148.16,39.51,179.29,18.25,10.18%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-58,CA,Madera,Madera,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-59,CA,Merced,Merced,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-60,CA,Modesto,Stanislaus,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-51,CA,Napa,Napa,90837,209.39,160.97,157.04,41.88,187.38,22.01,11.75%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-17,CA,Oxnard-Thousand Oaks-Ventura,Ventura,90837,196.77,153.61,147.58,39.35,177.58,19.19,10.81%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-61,CA,Redding,Shasta,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-62,CA,Riverside-San Bernardino-Ontario,"San Bernardino, Riverside",90837,191.31,151.15,143.48,38.26,173.03,18.28,10.56%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-63,CA,Sacramento-Roseville-Folsom,"Sacramento, Placer, Yolo, El Dorado",90837,197.07,154.28,147.8,39.41,177.77,19.3,10.86%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-64,CA,Salinas,Monterey,90837,194.76,152.66,146.07,38.95,176.98,17.78,10.05%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-72,CA,San Diego-Chula Vista-Carlsbad,San Diego,90837,198.13,154.28,148.6,39.63,178.34,19.79,11.10%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-52,CA,San Francisco-Oakland-Berkeley (Marin County),Marin,90837,217.72,166.52,163.29,43.54,195.07,22.65,11.61%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-05,CA,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),San Francisco/Alameda/Contra Costa/San Mateo,90837,217.69,166.49,163.27,43.54,195.05,22.64,11.61%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-65,CA,San Jose-Sunnyvale-Santa Clara (San Benito County),San Benito,90837,222.75,169.83,167.06,44.55,198.3,24.45,12.33%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-09,CA,San Jose-Sunnyvale-Santa Clara (Santa Clara County),Santa Clara,90837,222.66,169.74,167,44.53,198.21,24.45,12.34%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-73,CA,San Luis Obispo-Paso Robles,San Luis Obispo,90837,193.72,151.8,145.29,38.74,174.41,19.31,11.07%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-66,CA,Santa Cruz-Watsonville,Santa Cruz,90837,198.42,153.76,148.81,39.68,177.96,20.46,11.50%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01182-74,CA,Santa Maria-Santa Barbara,Santa Barbara,90837,195.8,153.52,146.85,39.16,176.88,18.92,10.70%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-67,CA,Santa Rosa-Petaluma,Sonoma,90837,199.48,154.72,149.61,39.9,179.62,19.86,11.06%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-68,CA,Stockton,San Joaquin,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-53,CA,Vallejo,Solano,90837,209.36,160.94,157.02,41.87,187.34,22.02,11.75%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-69,CA,Visalia,Tulare,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-70,CA,Yuba City,"Sutter, Yuba",90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01112-75,CA,Rest of California,All Other Counties,90837,191.12,150.95,143.34,38.22,172.69,18.43,10.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04112-01,CO,Statewide,All counties,90837,189.24,149.92,141.93,37.85,170.94,18.3,10.71%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13102-00,CT,Statewide,All counties,90837,189.06,150.25,141.8,37.81,172.76,16.3,9.44%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12202-01,DC;MD;VA,DC + MD/VA Suburbs,"District of Columbia; Alexandria City, Arlington, Fairfax, Fairfax City, Falls Church City in Virginia; Montgomery and Prince George's in Maryland",90837,198.72,156.18,149.04,39.74,181.03,17.69,9.77%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12102-01,DE,Statewide,All counties,90837,182.35,146.43,136.76,36.47,167.09,15.26,9.13%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+09102-03,FL,Fort Lauderdale,"Broward, Collier, Indian River, Lee, Martin, Palm Beach, and St. Lucie",90837,183.51,145.95,137.63,36.7,168.07,15.44,9.19%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+09102-04,FL,Miami,Dade and Monroe,90837,185.88,147.29,139.41,37.18,169.67,16.21,9.55%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+09102-99,FL,Rest of Florida,All Other Counties,90837,179.2,143.71,134.4,35.84,165.58,13.62,8.23%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+10212-01,GA,Atlanta,"Butts, Cherokee, Clayton, Cobb, DeKalb, Douglas, Fayette, Forsyth, Fulton, Gwinnett, Henry, Newton, Paulding, Rockdale and Walton",90837,186.29,148.51,139.72,37.26,168.16,18.13,10.78%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+10212-99,GA,Rest of Georgia,All Other Counties,90837,174.58,141.65,130.94,34.92,162.8,11.78,7.24%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01212-01,HI,Statewide,All counties,90837,189.37,148.25,142.03,37.87,172.21,17.16,9.96%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05102-00,IA,Statewide,All counties,90837,174.15,140.67,130.61,34.83,163.19,10.96,6.72%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+02202-00,ID,Statewide,All counties,90837,174.21,140.15,130.66,34.84,163.45,10.76,6.58%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06102-16,IL,Chicago,Cook,90837,184.59,148.52,138.44,36.92,168.95,15.64,9.26%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06102-12,IL,East St. Louis,"Bond, Calhoun, Clinton, Jersey, Macoupin, Madison, Monroe, Montgomery, Randolph, St. Clair and Washington",90837,176.87,143.18,132.65,35.37,164.48,12.39,7.53%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06102-15,IL,Suburban Chicago,"DuPage, Kane, Lake and Will",90837,185.24,148.48,138.93,37.05,169.49,15.75,9.29%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06102-99,IL,Rest of Illinois,All Other Counties,90837,176.24,142.84,132.18,35.25,163.89,12.35,7.54%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+08102-00,IN,Statewide,All counties,90837,176.09,142.06,132.07,35.22,163.74,12.35,7.54%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05202-00,KS,Statewide,All counties,90837,173.42,140.49,130.06,34.68,162.83,10.59,6.50%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+15102-00,KY,Statewide,All counties,90837,173.15,140.26,129.86,34.63,162.5,10.65,6.55%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+07202-01,LA,New Orleans,"Jefferson, Orleans, Plaquemines and St. Bernard",90837,177.8,143.16,133.35,35.56,164.73,13.07,7.93%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+07202-99,LA,Rest of Louisiana,All Other Counties,90837,173.52,140.99,130.14,34.7,162.37,11.15,6.87%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14212-01,MA,Metropolitan Boston,"Middlesex, Norfolk and Suffolk",90837,198.86,155.37,149.15,39.77,179.88,18.98,10.55%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14212-99,MA,Rest of Massachusetts,All Other Counties,90837,187.53,149.31,140.65,37.51,171.01,16.52,9.66%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12302-01,MD,Baltimore/Surrounding Counties,"Anne Arundel, Baltimore, Baltimore City, Carroll, Harford and Howard",90837,188.76,149.69,141.57,37.75,172.11,16.65,9.67%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12302-99,MD,Rest of Maryland,All Other Counties Except Montgomery and Prince George's,90837,184.8,147.93,138.6,36.96,168.69,16.11,9.55%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14112-03,ME,Southern Maine,Cumberland and York,90837,178.92,143.47,134.19,35.78,166.4,12.52,7.52%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14112-99,ME,Rest of Maine,All Other Counties,90837,174.91,141.03,131.18,34.98,163.55,11.36,6.95%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+08202-01,MI,Detroit,"Macomb, Oakland, Washtenaw and Wayne",90837,179.74,145.24,134.81,35.95,166.06,13.68,8.24%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+08202-99,MI,Rest of Michigan,All Other Counties,90837,175.3,141.9,131.48,35.06,163.6,11.7,7.15%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06202-00,MN,Statewide,All counties,90837,184.57,146.82,138.43,36.91,167.7,16.87,10.06%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05302-02,MO,Metropolitan Kansas City,"Clay, Jackson and Platte",90837,176.86,142.87,132.65,35.37,164.54,12.32,7.49%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05302-01,MO,Metropolitan St. Louis,"Jefferson, St. Charles, St. Louis and St. Louis City",90837,177.82,143.03,133.37,35.56,165.08,12.74,7.72%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05302-99,MO,Rest of Missouri,All Other Counties,90837,169.8,138.15,127.35,33.96,161.46,8.34,5.17%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+07302-00,MS,Statewide,All counties,90837,169.4,137.65,127.05,33.88,161.26,8.14,5.05%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03202-01,MT,Statewide,All counties,90837,179.27,142.73,134.45,35.85,167,12.27,7.35%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+11502-00,NC,Statewide,All counties,90837,177.56,143.2,133.17,35.51,164.08,13.48,8.22%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03302-01,ND,Statewide,All counties,90837,179.7,143.15,134.77,35.94,166.61,13.09,7.86%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+05402-00,NE,Statewide,All counties,90837,174.8,140.85,131.1,34.96,163.5,11.3,6.91%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14312-40,NH,Statewide,All counties,90837,185.23,146.94,138.92,37.05,168.56,16.67,9.89%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12402-01,NJ,Northern NJ,"Bergen, Essex, Hudson, Hunterdon, Middlesex, Morris, Passaic, Somerset, Sussex, Union and Warren",90837,199.37,157.46,149.53,39.87,181.42,17.95,9.89%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12402-99,NJ,Rest of New Jersey,All Other Counties,90837,192.56,153.17,144.42,38.51,175.81,16.75,9.53%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04212-05,NM,Statewide,All counties,90837,177.07,143.23,132.8,35.41,163.81,13.26,8.09%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+01312-00,NV,Statewide,All counties,90837,180.54,143.92,135.41,36.11,166.93,13.61,8.15%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13202-01,NY,Manhattan,New York,90837,200.5,158.18,150.38,40.1,181.97,18.53,10.18%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13202-02,NY,NYC Suburbs/Long Island,"Bronx, Kings, Nassau, Richmond, Rockland, Suffolk and Westchester",90837,201.77,158.72,151.33,40.35,183.23,18.54,10.12%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13202-03,NY,Poughkeepsie/N. NYC Suburbs,"Columbia, Delaware, Dutchess, Greene, Orange, Putnam, Sullivan and Ulster",90837,193.73,154.08,145.3,38.75,176.63,17.1,9.68%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13292-04,NY,Queens,Queens,90837,201.03,158.31,150.77,40.21,182.67,18.36,10.05%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+13282-99,NY,Rest of New York,All Other Counties,90837,179.29,144.58,134.47,35.86,164.8,14.49,8.79%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+15202-00,OH,Statewide,All counties,90837,176.24,142.77,132.18,35.25,163.52,12.72,7.78%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04312-00,OK,Statewide,All counties,90837,173.07,140.33,129.8,34.61,162.57,10.5,6.46%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+02302-01,OR,Portland,"Clackamas, Multnomah and Washington",90837,192,151.11,144,38.4,173.3,18.7,10.79%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+02302-99,OR,Rest of Oregon,All Other Counties,90837,181.23,144.47,135.92,36.25,166.65,14.58,8.75%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12502-01,PA,Metropolitan Philadelphia,"Bucks, Chester, Delaware, Montgomery and Philadelphia",90837,186.62,149.02,139.97,37.32,171.05,15.57,9.10%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+12502-99,PA,Rest of Pennsylvania,All Other Counties,90837,175.85,142.63,131.89,35.17,163.68,12.17,7.44%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+09202-20,PR,Puerto Rico,All counties,90837,184.18,147.08,138.13,36.84,167.44,16.74,10.00%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14412-01,RI,Statewide,All counties,90837,186.46,148.93,139.84,37.29,170.65,15.81,9.26%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+11202-01,SC,Statewide,All counties,90837,176.25,142.12,132.19,35.25,163.86,12.39,7.56%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03402-02,SD,Statewide,All counties,90837,180.21,143.67,135.16,36.04,166.56,13.65,8.20%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+10312-35,TN,Statewide,All counties,90837,174.6,140.9,130.95,34.92,163.05,11.55,7.08%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-31,TX,Austin,Travis,90837,187.71,148.61,140.78,37.54,169.51,18.2,10.74%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-20,TX,Beaumont,Jefferson,90837,175.94,142.46,131.95,35.19,163.35,12.59,7.71%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-09,TX,Brazoria,Brazoria,90837,182.18,146.51,136.63,36.44,167.51,14.67,8.76%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-11,TX,Dallas,Dallas,90837,183.3,147.34,137.48,36.66,167.89,15.41,9.18%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-28,TX,Fort Worth,Tarrant,90837,182.76,147.17,137.07,36.55,167.49,15.27,9.12%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-15,TX,Galveston,Galveston,90837,182.69,146.69,137.02,36.54,167.62,15.07,8.99%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-18,TX,Houston,Harris,90837,182.93,147.01,137.2,36.59,167.99,14.94,8.89%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+04412-99,TX,Rest of Texas,All Other Counties,90837,178.38,143.59,133.78,35.68,164.9,13.48,8.17%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03502-09,UT,Statewide,All counties,90837,176.74,142.1,132.56,35.35,164.53,12.21,7.42%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+11302-00,VA,Statewide,"All Counties, Except Alexandria City, Arlington, Fairfax, Fairfax City, and Falls Church City",90837,181.79,145.9,136.34,36.36,166.13,15.66,9.43%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+09202-50,VI,Virgin Islands,All counties,90837,184.18,147.08,138.13,36.84,167.44,16.74,10.00%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+14512-50,VT,Statewide,All counties,90837,179.44,143.33,134.58,35.89,166.27,13.17,7.92%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+02402-02,WA,Seattle (King County),King,90837,203.29,158.15,152.47,40.66,182.29,21,11.52%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+02402-99,WA,Rest of Washington,All Other Counties,90837,189.02,150.1,141.77,37.8,170.61,18.41,10.79%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+06302-00,WI,Statewide,All counties,90837,178.83,143.82,134.12,35.77,164.86,13.97,8.47%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+11402-16,WV,Statewide,All counties,90837,171.99,139.98,128.99,34.4,162.04,9.95,6.14%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837
+03602-21,WY,Statewide,All counties,90837,181.02,144.47,135.77,36.2,166.83,14.19,8.51%,https://onlinetherapy.me/for-therapists/medicare-rates/code/90837

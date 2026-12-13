@@ -1,0 +1,54 @@
+{
+  "profile": "tabular-data-package",
+  "name": "19-online-ocd-erp-and-ptsd-emdr-therapy-2027",
+  "title": "2027 Online OCD (ERP) and PTSD / Trauma (EMDR, CPT, PE) Therapy Dataset",
+  "description": "Verified comparison of 56 US online platforms offering specialized ERP for OCD and EMDR, CPT, or Prolonged Exposure for PTSD and trauma.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-ptsd-treatment",
+  "resources": [
+    {
+      "name": "19-online-ocd-erp-and-ptsd-emdr-therapy-2027",
+      "path": "19-online-ocd-erp-and-ptsd-emdr-therapy-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "offers_ocd_erp",
+            "type": "string"
+          },
+          {
+            "name": "offers_ptsd_trauma_modality",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

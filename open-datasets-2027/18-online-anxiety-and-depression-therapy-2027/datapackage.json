@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "18-online-anxiety-and-depression-therapy-2027",
+  "title": "2027 Online Anxiety & Depression Therapy and Antidepressant Prescribing Dataset",
+  "description": "Pricing, insurance copay, and medication-management comparison across 84 US online platforms treating anxiety and depression.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-anxiety-treatment",
+  "resources": [
+    {
+      "name": "18-online-anxiety-and-depression-therapy-2027",
+      "path": "18-online-anxiety-and-depression-therapy-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "treats_anxiety",
+            "type": "string"
+          },
+          {
+            "name": "treats_depression",
+            "type": "string"
+          },
+          {
+            "name": "prescribes_medication",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

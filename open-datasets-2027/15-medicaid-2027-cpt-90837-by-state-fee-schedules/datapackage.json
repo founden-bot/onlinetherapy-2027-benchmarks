@@ -1,0 +1,78 @@
+{
+  "profile": "tabular-data-package",
+  "name": "15-medicaid-2027-cpt-90837-by-state-fee-schedules",
+  "title": "2027 State Medicaid Psychotherapy Reimbursement Rates (45 US States)",
+  "description": "Official state Medicaid fee-schedule psychotherapy reimbursement rates (CPT 90837, 90834, 90832, 90791, 90847) compiled directly from 45 state Medicaid agency schedules with source links.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/for-therapists/medicaid-rates",
+  "resources": [
+    {
+      "name": "15-medicaid-2027-cpt-90837-by-state-fee-schedules",
+      "path": "15-medicaid-2027-cpt-90837-by-state-fee-schedules.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "medicaid_program",
+            "type": "string"
+          },
+          {
+            "name": "agency",
+            "type": "string"
+          },
+          {
+            "name": "cpt_90837_max_usd",
+            "type": "string"
+          },
+          {
+            "name": "cpt_90834_max_usd",
+            "type": "string"
+          },
+          {
+            "name": "cpt_90832_max_usd",
+            "type": "string"
+          },
+          {
+            "name": "cpt_90791_max_usd",
+            "type": "string"
+          },
+          {
+            "name": "cpt_90847_max_usd",
+            "type": "string"
+          },
+          {
+            "name": "rate_rows_parsed",
+            "type": "string"
+          },
+          {
+            "name": "official_schedule_url",
+            "type": "string"
+          },
+          {
+            "name": "read_date",
+            "type": "string"
+          },
+          {
+            "name": "canonical_page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

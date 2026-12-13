@@ -1,0 +1,78 @@
+{
+  "profile": "tabular-data-package",
+  "name": "11-medicare-2027-cpt-90834-45min-by-locality",
+  "title": "2027 Medicare CPT 90834 (45-Minute Individual Psychotherapy) Rates Across All 109 US MAC Localities",
+  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90834 (45-Minute Individual Psychotherapy) across all 109 US Medicare MAC localities, including non-facility telehealth rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90834",
+  "resources": [
+    {
+      "name": "11-medicare-2027-cpt-90834-45min-by-locality",
+      "path": "11-medicare-2027-cpt-90834-45min-by-locality.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "locality_id",
+            "type": "string"
+          },
+          {
+            "name": "states",
+            "type": "string"
+          },
+          {
+            "name": "locality_name",
+            "type": "string"
+          },
+          {
+            "name": "counties",
+            "type": "string"
+          },
+          {
+            "name": "cpt_code",
+            "type": "string"
+          },
+          {
+            "name": "year_2027_nonfacility_usd",
+            "type": "string"
+          },
+          {
+            "name": "year_2027_facility_usd",
+            "type": "string"
+          },
+          {
+            "name": "year_2027_lcsw_lpc_lmft_75pct_usd",
+            "type": "string"
+          },
+          {
+            "name": "year_2027_patient_20pct_coinsurance_usd",
+            "type": "string"
+          },
+          {
+            "name": "year_2026_nonfacility_usd",
+            "type": "string"
+          },
+          {
+            "name": "yoy_change_usd",
+            "type": "string"
+          },
+          {
+            "name": "yoy_change_pct",
+            "type": "string"
+          },
+          {
+            "name": "canonical_page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "profile": "tabular-data-package",
+  "name": "08-hsa-fsa-online-therapy-eligibility-2027",
+  "title": "2027 HSA & FSA Online Therapy Eligibility and Card Acceptance Dataset",
+  "description": "Verified HSA and FSA card acceptance, itemized receipt / superbill policies, and cash pricing across 47 US online therapy platforms ahead of 2027 IRS Pub 969 plan years.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/hsa-fsa-online-therapy",
+  "resources": [
+    {
+      "name": "08-hsa-fsa-online-therapy-eligibility-2027",
+      "path": "08-hsa-fsa-online-therapy-eligibility-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "hsa_fsa_method",
+            "type": "string"
+          },
+          {
+            "name": "card_at_checkout",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "insured_copay",
+            "type": "string"
+          },
+          {
+            "name": "policy_summary",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

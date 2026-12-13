@@ -1,0 +1,87 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Therapy Published Clinical Outcomes & Efficacy Dataset",
+  "description": "Peer-reviewed and platform-published clinical outcome benchmarks across 7 US digital mental health and online therapy platforms with full source citations.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/evidence",
+  "recordCount": 7,
+  "rows": [
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "study_scope": "Depression & anxiety, measurement-based; ~53,000 employer/EAP members",
+      "reported_outcome_pct": 92.3,
+      "reported_outcome_label": "92.3% reliably improved or recovered",
+      "study_citation": "Spring Health largest-outcomes study (Online Journal of Public Health Informatics, 2025)",
+      "source_url": "https://www.springhealth.com/blog/largest-study-spring-health-industry-leading-improvement-depression-anxiety",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "study_scope": "Depression & anxiety, blended-care CBT; 27,835 employer/EAP adults",
+      "reported_outcome_pct": 88,
+      "reported_outcome_label": "~88% reliably improved or recovered (initial episode)",
+      "study_citation": "Lyra blended-care outcomes (Internet Interventions, 2024)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11743894/",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "study_scope": "Depression, PHQ-9 response; 5,571 telepsychiatry patients vs treatment-as-usual",
+      "reported_outcome_pct": 79.2,
+      "reported_outcome_label": "79.2% had a >=5-point PHQ-9 response (vs 52.0% usual care)",
+      "study_citation": "Brightside vs treatment-as-usual (Cureus, 2022)",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8840897/",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "study_scope": "Depression & anxiety, clinician-matched therapy; 2,984 patients",
+      "reported_outcome_pct": 79,
+      "reported_outcome_label": "79% achieved clinically significant improvement by end of care",
+      "study_citation": "Two Chairs outcomes (JMIR Formative Research, 2024)",
+      "source_url": "https://www.twochairs.com/blog/two-chairs-publishes-second-peer-reviewed-study-showing-outcomes-up-to-2-5-times-better-than-standard-care-for-anxiety-and-depression",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "study_scope": "Telepsychiatry, PHQ-8 depression; 1,826 patients, ~5 visits over 15 wks",
+      "reported_outcome_pct": 62,
+      "reported_outcome_label": "62% no longer had clinically significant depression (67% for anxiety)",
+      "study_citation": "Talkiatry telepsychiatry outcomes (JMIR Formative Research, 2023)",
+      "source_url": "https://formative.jmir.org/2023/1/e53293",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "study_scope": "Depression, PHQ-9 response; 318 members over 3 months",
+      "reported_outcome_pct": 62,
+      "reported_outcome_label": "62% had a >=5-point PHQ-9 response at 3 months",
+      "study_citation": "BetterHelp naturalistic feasibility study (JMIR mHealth uHealth, 2019)",
+      "source_url": "https://mhealth.jmir.org/2019/1/e10948/",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "study_scope": "Moderate depression, PHQ-9 response; 850 adults, randomized trial, 12 wks",
+      "reported_outcome_pct": 47.5,
+      "reported_outcome_label": "~47.5% response at 12 wks (messaging), identical to weekly video",
+      "study_citation": "Message- vs video-based psychotherapy RCT (J Med Internet Res, 2023)",
+      "source_url": "https://www.jmir.org/2023/1/e46052",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    }
+  ]
+}

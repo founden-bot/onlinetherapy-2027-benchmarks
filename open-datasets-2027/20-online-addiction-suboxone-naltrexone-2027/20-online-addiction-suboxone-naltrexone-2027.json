@@ -1,0 +1,397 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Suboxone (Buprenorphine) & Alcohol Naltrexone Telehealth Dataset",
+  "description": "Verified dataset of 38 US online addiction treatment providers prescribing Suboxone (buprenorphine) and alcohol use disorder medications, with Medicaid, insurance, and self-pay cost data.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-addiction-treatment",
+  "recordCount": 38,
+  "rows": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$225 initial / $175 follow-up",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$299 eval / $175 follow-up",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$19.99 a month membership plus $129 per initial visit; medication and labs not included",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "affect-therapeutics",
+      "service_name": "Affect",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/affect"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "bicycle-health",
+      "service_name": "Bicycle Health",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "$249 a month, lab tests included; medication is billed separately",
+      "service_url": "https://onlinetherapy.me/services/bicycle-health"
+    },
+    {
+      "service_key": "boulder-care",
+      "service_name": "Boulder Care",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "About $40/week for some medications via GoodRx (self-pay)",
+      "service_url": "https://onlinetherapy.me/services/boulder-care"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "eleanor-health",
+      "service_name": "Eleanor Health",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Self-pay program starting at $249 a month",
+      "service_url": "https://onlinetherapy.me/services/eleanor-health"
+    },
+    {
+      "service_key": "groups-recover-together",
+      "service_name": "Groups Recover Together",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Discounted self-pay rate in eligible states (not published)",
+      "service_url": "https://onlinetherapy.me/services/groups-recover-together"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "mindful-care",
+      "service_name": "Mindful Care",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "$175 for a 40-minute treatment evaluation, then $75 per 20-minute follow-up",
+      "service_url": "https://onlinetherapy.me/services/mindful-care"
+    },
+    {
+      "service_key": "monument",
+      "service_name": "Monument",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$100 per session",
+      "service_url": "https://onlinetherapy.me/services/monument"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "ophelia",
+      "service_name": "Ophelia",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "$245 a month, covering all clinician visits, Suboxone management and care-team support; medication is paid separately",
+      "service_url": "https://onlinetherapy.me/services/ophelia"
+    },
+    {
+      "service_key": "ria-health",
+      "service_name": "Ria Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$175 to $449 per month (self-pay, varies by treatment plan)",
+      "service_url": "https://onlinetherapy.me/services/ria-health"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "sunflower-clinic",
+      "service_name": "Sunflower Clinic",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "Yes",
+      "cash_price": "$20 assessment (not refunded), then $89 a month billed $267 every 3 months, or $64 a month billed $768 a year, medication included",
+      "service_url": "https://onlinetherapy.me/services/sunflower-clinic"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "workit-health",
+      "service_name": "Workit Health",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "Yes",
+      "takes_insurance": "Yes",
+      "cash_price": "Opioids and kratom: $90 to start, then $75 a week; alcohol: $250 the first month, then $150 a month; medication billed separately",
+      "service_url": "https://onlinetherapy.me/services/workit-health"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$89/mo",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "oar-health",
+      "service_name": "Oar Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$50 consultation, then $297 every 3 months ($99 a month), medication included",
+      "service_url": "https://onlinetherapy.me/services/oar-health"
+    },
+    {
+      "service_key": "onir-health",
+      "service_name": "Onir Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "Yes",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$19.99 clinical review (refunded if not approved), then $99 a month billed as $297 every 90 days, medication included",
+      "service_url": "https://onlinetherapy.me/services/onir-health"
+    },
+    {
+      "service_key": "quickmd",
+      "service_name": "QuickMD",
+      "prescribes_suboxone_buprenorphine": "Yes",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$99 per visit (insurance is not required); medication is paid separately",
+      "service_url": "https://onlinetherapy.me/services/quickmd"
+    },
+    {
+      "service_key": "learn-to-live",
+      "service_name": "Learn to Live",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "$149 per program subscription",
+      "service_url": "https://onlinetherapy.me/services/learn-to-live"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "prescribes_suboxone_buprenorphine": "No",
+      "prescribes_alcohol_medication": "No",
+      "names_medicaid": "No",
+      "takes_insurance": "No",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Employer EAP & Small-Business Mental Health Benefits Pricing Dataset",
+  "description": "Comparison of 13 employer EAP and small-business mental health benefit platforms including published PEPM pricing, session models, and coverage structure.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/mental-health-benefits-small-business",
+  "recordCount": 13,
+  "rows": [
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "therapy",
+      "published_price": "From $20 per employee a month; from $500 a month at 25 employees",
+      "summary": "",
+      "source_url": "https://business.talkspace.com/smb",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "app",
+      "published_price": "$56.04 per employee a year at 10 to 49 seats (list $69.99)",
+      "summary": "",
+      "source_url": "https://organizations.headspace.com/small-business",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "app",
+      "published_price": "$70 per person a year list; 25 seats $1,517.75 a year",
+      "summary": "",
+      "source_url": "https://health.calm.com/calm-for-organizations/",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "therapy",
+      "published_price": "$30 per employee platform fee, plus sessions from $35; free under 20 people",
+      "summary": "",
+      "source_url": "https://mindfi.co/pricing",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "in-network",
+      "published_price": "No fee to the employer; employees pay their own insurance cost-share",
+      "summary": "",
+      "source_url": "https://www.rula.com/partnerships-employers/",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "category": "Small-Business Mental Health Benefit",
+      "pricing_model": "in-network",
+      "published_price": "No added cost to the employer; employees pay their insurance cost-share",
+      "summary": "",
+      "source_url": "https://www.twochairs.com/employers",
+      "canonical_page": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "vendor": "lyra",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "spring-health",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "modern-health",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "headspace-care",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "included-health",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "learn-to-live",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "[object Object]",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    },
+    {
+      "vendor": "talkspace",
+      "category": "Employer / EAP Platform",
+      "pricing_model": "Employer-sponsored EAP",
+      "published_price": "Employer-paid ($0 to employee)",
+      "summary": "",
+      "source_url": "",
+      "canonical_page": "https://onlinetherapy.me/eap-online-therapy"
+    }
+  ]
+}

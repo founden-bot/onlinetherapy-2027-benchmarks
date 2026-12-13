@@ -1,0 +1,38 @@
+service_key,service_name,direct_spanish_therapist_selection,takes_insurance,typical_copay,cash_price,service_url
+rula,Rula,Yes,Yes,In-network (varies by plan),$150/session,https://onlinetherapy.me/services/rula
+betterhelp,BetterHelp,Yes,Yes,In-network (varies by plan),$70 to $100/week,https://onlinetherapy.me/services/betterhelp
+talkspace,Talkspace,Yes,Yes,In-network (varies by plan),$69/wk,https://onlinetherapy.me/services/talkspace
+talkiatry,Talkiatry,Yes,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/talkiatry
+alma,Alma,Yes,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/alma
+circle-medical,Circle Medical,Yes,Yes,In-network (varies by plan),$120 per appointment (self-pay),https://onlinetherapy.me/services/circle-medical
+grow-therapy,Grow Therapy,Yes,Yes,In-network (varies by plan),"Each provider's own self-pay rate, shown before you book",https://onlinetherapy.me/services/grow-therapy
+headway,Headway,Yes,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/headway
+lifestance,LifeStance Health,Yes,Yes,In-network (varies by plan),"$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",https://onlinetherapy.me/services/lifestance-health
+open-path,Open Path Psychotherapy Collective,Yes,No,Self-pay only,$65 one-time lifetime membership fee,https://onlinetherapy.me/services/open-path-psychotherapy-collective
+teladoc,Teladoc Health (Mental Health),Yes,Yes,In-network (varies by plan),$95 per therapy visit (its no-insurance page still says $119),https://onlinetherapy.me/services/teladoc-health-mental-health
+zencare,Zencare,Yes,No,Self-pay only,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
+modern-health,Modern Health,Yes,No,Self-pay only,Not published,https://onlinetherapy.me/services/modern-health
+calmerry,Calmerry,Yes,No,Self-pay only,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
+daybreak-health,Daybreak Health,Yes,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/daybreak-health
+two-chairs,Two Chairs,Yes,Yes,In-network (varies by plan),$226/session ($260 first),https://onlinetherapy.me/services/two-chairs
+charlie-health,Charlie Health,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/charlie-health
+headspace-care,Headspace Care,No,No,In-network (varies by plan),$149 per session,https://onlinetherapy.me/services/headspace-care
+mdlive,MDLIVE,No,No,In-network (varies by plan),"$179 initial, $140 follow-up (before insurance)",https://onlinetherapy.me/services/mdlive
+brightside,Brightside Health,No,No,In-network (varies by plan),$299/mo,https://onlinetherapy.me/services/brightside-health
+online-therapy,Online-Therapy.com,No,No,Self-pay only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+sesame,Sesame,No,No,Self-pay only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+plushcare,PlushCare,No,No,In-network (varies by plan),$169 per appointment,https://onlinetherapy.me/services/plushcare
+bicycle-health,Bicycle Health,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/bicycle-health
+brightline,Brightline,No,No,In-network (varies by plan),"$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",https://onlinetherapy.me/services/brightline
+eleanor-health,Eleanor Health,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/eleanor-health
+klarity,Klarity Health,No,No,Self-pay only,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+little-otter,Little Otter,No,No,In-network (varies by plan),$200/session ($350 assessment),https://onlinetherapy.me/services/little-otter
+nocd,NOCD,No,No,In-network (varies by plan),"$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",https://onlinetherapy.me/services/nocd
+octave,Octave,No,No,In-network (varies by plan),$170-$250 individual / $190-$275 couples/family,https://onlinetherapy.me/services/octave
+prosper-health,Prosper Health,No,No,In-network (varies by plan),$125 per session,https://onlinetherapy.me/services/prosper-health
+quickmd,QuickMD,No,No,Self-pay only,"$99 per visit (the first visit, then monthly follow-ups); medication separate",https://onlinetherapy.me/services/quickmd
+sondermind,SonderMind,No,No,In-network (varies by plan),$100 to $250 per session (SonderMind says its self-pay costs track national averages),https://onlinetherapy.me/services/sondermind
+spring-health,Spring Health,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/spring-health
+thriveworks,Thriveworks,No,No,In-network (varies by plan),$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
+wellnite,Wellnite,No,No,In-network (varies by plan),$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
+within-health,Within Health,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/within-health

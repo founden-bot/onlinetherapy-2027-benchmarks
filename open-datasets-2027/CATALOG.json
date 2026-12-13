@@ -1,0 +1,231 @@
+{
+  "generated_at": "2026-12-13T07:03:18.047Z",
+  "dataset_count": 28,
+  "total_records": 1707,
+  "datasets": [
+    {
+      "slug": "01-aetna-online-therapy-coverage-2027",
+      "title": "2027 Aetna Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 68,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/aetna"
+    },
+    {
+      "slug": "02-bcbs-blue-cross-online-therapy-coverage-2027",
+      "title": "2027 Blue Cross Blue Shield (BCBS) Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 67,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/bcbs"
+    },
+    {
+      "slug": "03-cigna-evernorth-online-therapy-coverage-2027",
+      "title": "2027 Cigna / Evernorth Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 68,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/cigna"
+    },
+    {
+      "slug": "04-unitedhealthcare-optum-online-therapy-2027",
+      "title": "2027 UnitedHealthcare / Optum Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 68,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/unitedhealthcare"
+    },
+    {
+      "slug": "05-tricare-military-online-therapy-coverage-2027",
+      "title": "2027 TRICARE Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 69,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/tricare"
+    },
+    {
+      "slug": "06-kaiser-permanente-online-therapy-coverage-2027",
+      "title": "2027 Kaiser Permanente Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 69,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/kaiser"
+    },
+    {
+      "slug": "07-medicare-part-b-online-therapy-coverage-2027",
+      "title": "2027 Medicare Part B & Advantage Online Therapy & Psychiatry Coverage Dataset",
+      "category": "Insurance Coverage",
+      "records": 77,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/medicare"
+    },
+    {
+      "slug": "08-hsa-fsa-online-therapy-eligibility-2027",
+      "title": "2027 HSA & FSA Online Therapy Eligibility and Card Acceptance Dataset",
+      "category": "Insurance Coverage",
+      "records": 47,
+      "verifiedDate": "2026-12-01",
+      "canonicalUrl": "https://onlinetherapy.me/hsa-fsa-online-therapy"
+    },
+    {
+      "slug": "09-bls-therapist-salary-by-state-2027",
+      "title": "2027 US Therapist, Counselor, LCSW, LMFT & Psychologist Salary by State (BLS OEWS)",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 51,
+      "verifiedDate": "2026-12-13",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/pay"
+    },
+    {
+      "slug": "10-medicare-2027-cpt-90837-60min-by-locality",
+      "title": "2027 Medicare CPT 90837 (60-Minute Individual Psychotherapy) Rates Across All 109 US MAC Localities",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 109,
+      "verifiedDate": "2026-11-17",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90837"
+    },
+    {
+      "slug": "11-medicare-2027-cpt-90834-45min-by-locality",
+      "title": "2027 Medicare CPT 90834 (45-Minute Individual Psychotherapy) Rates Across All 109 US MAC Localities",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 109,
+      "verifiedDate": "2026-11-17",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90834"
+    },
+    {
+      "slug": "12-medicare-2027-cpt-90791-intake-by-locality",
+      "title": "2027 Medicare CPT 90791 (Psychiatric Diagnostic Evaluation (Intake)) Rates Across All 109 US MAC Localities",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 109,
+      "verifiedDate": "2026-11-17",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90791"
+    },
+    {
+      "slug": "13-medicare-2027-cpt-90847-family-by-locality",
+      "title": "2027 Medicare CPT 90847 (Family / Couples Psychotherapy With Patient) Rates Across All 109 US MAC Localities",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 109,
+      "verifiedDate": "2026-11-17",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90847"
+    },
+    {
+      "slug": "14-medicare-2027-cpt-90853-group-by-locality",
+      "title": "2027 Medicare CPT 90853 (Group Psychotherapy) Rates Across All 109 US MAC Localities",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 109,
+      "verifiedDate": "2026-11-17",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
+    },
+    {
+      "slug": "15-medicaid-2027-cpt-90837-by-state-fee-schedules",
+      "title": "2027 State Medicaid Psychotherapy Reimbursement Rates (45 US States)",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 45,
+      "verifiedDate": "2026-11-24",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/medicaid-rates"
+    },
+    {
+      "slug": "16-therapist-malpractice-insurance-costs-2027",
+      "title": "2027 Therapist Professional Liability & Malpractice Insurance Cost Benchmark",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 2,
+      "verifiedDate": "2026-10-30",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/malpractice-insurance"
+    },
+    {
+      "slug": "17-online-adhd-diagnosis-and-medication-2027",
+      "title": "2027 Online ADHD Evaluation, Stimulant Prescribing & Cost Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 42,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-adhd-treatment"
+    },
+    {
+      "slug": "18-online-anxiety-and-depression-therapy-2027",
+      "title": "2027 Online Anxiety & Depression Therapy and Antidepressant Prescribing Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 84,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-anxiety-treatment"
+    },
+    {
+      "slug": "19-online-ocd-erp-and-ptsd-emdr-therapy-2027",
+      "title": "2027 Online OCD (ERP) and PTSD / Trauma (EMDR, CPT, PE) Therapy Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 56,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-ptsd-treatment"
+    },
+    {
+      "slug": "20-online-addiction-suboxone-naltrexone-2027",
+      "title": "2027 Online Suboxone (Buprenorphine) & Alcohol Naltrexone Telehealth Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 38,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-addiction-treatment"
+    },
+    {
+      "slug": "21-online-couples-and-family-therapy-2027",
+      "title": "2027 Online Couples & Marriage Therapy Cost and Insurance Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 22,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-couples-therapy"
+    },
+    {
+      "slug": "22-online-teen-and-pediatric-therapy-2027",
+      "title": "2027 Online Teen, Child & Pediatric Therapy Cost and Insurance Dataset",
+      "category": "Condition & Specialty Care",
+      "records": 48,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-therapy-for-teens"
+    },
+    {
+      "slug": "23-spanish-and-multilingual-online-therapy-2027",
+      "title": "2027 Spanish-Speaking Online Therapy Platforms Cost & Insurance Dataset",
+      "category": "Access & Equity",
+      "records": 37,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/online-therapy-in-spanish"
+    },
+    {
+      "slug": "24-online-therapy-cancellation-and-late-fees-2027",
+      "title": "2027 Online Therapy Cancellation, No-Show Fee & Refund Policy Dataset",
+      "category": "Consumer Transparency",
+      "records": 73,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/cancelling"
+    },
+    {
+      "slug": "25-online-therapy-first-visit-speed-and-waitlists-2027",
+      "title": "2027 Same-Day Online Therapy & First-Visit Wait Time Dataset",
+      "category": "Consumer Transparency",
+      "records": 57,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/same-day-online-therapy"
+    },
+    {
+      "slug": "26-online-therapy-discounts-and-financial-aid-2027",
+      "title": "2027 Online Therapy Financial Aid, Sliding Scale & Discount Programs Dataset",
+      "category": "Consumer Transparency",
+      "records": 54,
+      "verifiedDate": "2026-12-01",
+      "canonicalUrl": "https://onlinetherapy.me/discounts"
+    },
+    {
+      "slug": "27-employer-eap-and-small-business-mental-health-2027",
+      "title": "2027 Employer EAP & Small-Business Mental Health Benefits Pricing Dataset",
+      "category": "Employer & Group Coverage",
+      "records": 13,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/mental-health-benefits-small-business"
+    },
+    {
+      "slug": "28-online-therapy-clinical-outcomes-and-evidence-2027",
+      "title": "2027 Online Therapy Published Clinical Outcomes & Efficacy Dataset",
+      "category": "Clinical Evidence",
+      "records": 7,
+      "verifiedDate": "2026-12-10",
+      "canonicalUrl": "https://onlinetherapy.me/evidence"
+    }
+  ]
+}

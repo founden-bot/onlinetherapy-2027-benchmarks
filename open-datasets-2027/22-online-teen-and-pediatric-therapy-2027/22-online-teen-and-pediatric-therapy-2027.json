@@ -1,0 +1,449 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Teen, Child & Pediatric Therapy Cost and Insurance Dataset",
+  "description": "Verified comparison of 48 US online therapy and psychiatry services treating teens and children, including age groups, insurance coverage, and cash pricing.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-therapy-for-teens",
+  "recordCount": 48,
+  "rows": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "ages_served": "Adults; Teens; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "amwell",
+      "service_name": "Amwell",
+      "ages_served": "Adults; Teens; Children; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "~$142/session",
+      "service_url": "https://onlinetherapy.me/services/amwell"
+    },
+    {
+      "service_key": "array",
+      "service_name": "Array Behavioral Care",
+      "ages_served": "Adults; Teens; Children; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",
+      "service_url": "https://onlinetherapy.me/services/array-behavioral-care"
+    },
+    {
+      "service_key": "brave-health",
+      "service_name": "Brave Health",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$390",
+      "service_url": "https://onlinetherapy.me/services/brave-health"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "ages_served": "Adults; Teens; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "ages_served": "Adults; Teens; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "geode-health",
+      "service_name": "Geode Health",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/geode-health"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "lifebulb",
+      "service_name": "Lifebulb",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Self-pay rate (amount not published)",
+      "service_url": "https://onlinetherapy.me/services/lifebulb"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "meru-health",
+      "service_name": "Meru Health",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$79/week for the 12-week program",
+      "service_url": "https://onlinetherapy.me/services/meru-health"
+    },
+    {
+      "service_key": "mindful-care",
+      "service_name": "Mindful Care",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",
+      "service_url": "https://onlinetherapy.me/services/mindful-care"
+    },
+    {
+      "service_key": "mindful-therapy-group",
+      "service_name": "Mindful Therapy Group",
+      "ages_served": "Adults; Couples; Families; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$30 per appointment",
+      "service_url": "https://onlinetherapy.me/services/mindful-therapy-group"
+    },
+    {
+      "service_key": "mindpath-health",
+      "service_name": "Mindpath Health",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindpath-health"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "teladoc",
+      "service_name": "Teladoc Health (Mental Health)",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$95 per therapy visit (its no-insurance page still says $119)",
+      "service_url": "https://onlinetherapy.me/services/teladoc-health-mental-health"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "thriving-center-of-psychology",
+      "service_name": "Thriving Center of Psychology",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 - 275 / session",
+      "service_url": "https://onlinetherapy.me/services/thriving-center-of-psychology"
+    },
+    {
+      "service_key": "valera-health",
+      "service_name": "Valera Health",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Follow-up 30-minute visit, LMSW/LCSW $71.00; MD $114.77; MD (child) $118.05; NP $101.65",
+      "service_url": "https://onlinetherapy.me/services/valera-health"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "ages_served": "Adults; Teens; Couples",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "ages_served": "Adults; Teens; Children; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "grouport",
+      "service_name": "Grouport",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$35/week ($140/month), averaging $23-$32 per session",
+      "service_url": "https://onlinetherapy.me/services/grouport"
+    },
+    {
+      "service_key": "inclusive-therapists",
+      "service_name": "Inclusive Therapists",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free",
+      "service_url": "https://onlinetherapy.me/services/inclusive-therapists"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "ages_served": "Adults; Teens",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "psychology-today",
+      "service_name": "Psychology Today",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Estimated price shown on each therapist's profile, set by the therapist",
+      "service_url": "https://onlinetherapy.me/services/psychology-today"
+    },
+    {
+      "service_key": "therapyden",
+      "service_name": "TherapyDen",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Always free",
+      "service_url": "https://onlinetherapy.me/services/therapyden"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "ages_served": "Adults; Teens; Children; Couples; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "ages_served": "Children; Teens; Adults; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "ages_served": "Children; Teens; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "cartwheel",
+      "service_name": "Cartwheel",
+      "ages_served": "Teens; Children",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Families with Medicaid: there is no out-of-pocket cost for care.",
+      "service_url": "https://onlinetherapy.me/services/cartwheel"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "ages_served": "Children; Teens; Adults; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "ages_served": "Children; Teens; Families",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "equip",
+      "service_name": "Equip",
+      "ages_served": "Children; Teens; Adults; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not publicly disclosed; private pay arranged with a Financial Counselor",
+      "service_url": "https://onlinetherapy.me/services/equip"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "ages_served": "Children; Teens; Families; Adults; Couples",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "manatee",
+      "service_name": "Manatee",
+      "ages_served": "Children; Teens",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$220",
+      "service_url": "https://onlinetherapy.me/services/manatee"
+    },
+    {
+      "service_key": "nocd",
+      "service_name": "NOCD",
+      "ages_served": "Children; Teens; Adults",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",
+      "service_url": "https://onlinetherapy.me/services/nocd"
+    },
+    {
+      "service_key": "within-health",
+      "service_name": "Within Health",
+      "ages_served": "Adults; Teens; Families",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/within-health"
+    },
+    {
+      "service_key": "adhd-online",
+      "service_name": "ADHD Online",
+      "ages_served": "Children; Teens; Adults",
+      "psychiatry_for_youth": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$219 one-time online diagnostic evaluation",
+      "service_url": "https://onlinetherapy.me/services/adhd-online"
+    },
+    {
+      "service_key": "neuroclarity",
+      "service_name": "NeuroClarity",
+      "ages_served": "Adults; Teens; Children",
+      "psychiatry_for_youth": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$890 flat fee, intake through the signed Evaluation Report (after a Screening, $600 more)",
+      "service_url": "https://onlinetherapy.me/services/neuroclarity"
+    }
+  ]
+}

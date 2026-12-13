@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Couples & Marriage Therapy Cost and Insurance Dataset",
+  "description": "Comparison of 22 US online couples and marriage therapy platforms, distinguishing dedicated couples programs, insurance coverage, and session pricing.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-couples-therapy",
+  "recordCount": 22,
+  "rows": [
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Varies by therapist",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Cash only",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Employer or plan benefit",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Out-of-network only",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Employer or plan benefit",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "dedicated_couples_program": "No",
+      "insurance_access": "Out-of-network only",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "amwell",
+      "service_name": "Amwell",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "~$142/session",
+      "service_url": "https://onlinetherapy.me/services/amwell"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "mindful-therapy-group",
+      "service_name": "Mindful Therapy Group",
+      "dedicated_couples_program": "No",
+      "insurance_access": "In-network, cost varies by plan",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$30 per appointment",
+      "service_url": "https://onlinetherapy.me/services/mindful-therapy-group"
+    }
+  ]
+}

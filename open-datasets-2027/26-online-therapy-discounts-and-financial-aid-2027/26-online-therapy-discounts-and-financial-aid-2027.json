@@ -1,0 +1,557 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Therapy Financial Aid, Sliding Scale & Discount Programs Dataset",
+  "description": "Audited financial aid programs, sliding-scale options, intro discounts, and HSA/FSA eligibility across 54 US online therapy services.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-01",
+  "url": "https://onlinetherapy.me/discounts",
+  "recordCount": 54,
+  "rows": [
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its billing page, under \"Does LifeStance Health offer financial assistance?\", says it is committed to making quality care accessible to uninsured and underinsured people. The same page says it offers self-service payment",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "teladoc",
+      "service_name": "Teladoc Health (Mental Health)",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$95 per therapy visit (its no-insurance page still says $119)",
+      "service_url": "https://onlinetherapy.me/services/teladoc-health-mental-health"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "financial_aid": "sliding-scale",
+      "financial_aid_details": "Its pricing page says therapists in its network offer members sliding-scale rates of $40-70 per individual session (US figures; its Canadian pages print Canadian dollar amounts). Its membership page says members pay a on",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "headspace-care",
+      "service_name": "Headspace Care",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$149 per session",
+      "service_url": "https://onlinetherapy.me/services/headspace-care"
+    },
+    {
+      "service_key": "meru-health",
+      "service_name": "Meru Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$79/week for the 12-week program",
+      "service_url": "https://onlinetherapy.me/services/meru-health"
+    },
+    {
+      "service_key": "done-adhd",
+      "service_name": "Done",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$199 first month (includes initial evaluation)",
+      "service_url": "https://onlinetherapy.me/services/done"
+    },
+    {
+      "service_key": "circle-medical",
+      "service_name": "Circle Medical",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$120 per appointment (self-pay)",
+      "service_url": "https://onlinetherapy.me/services/circle-medical"
+    },
+    {
+      "service_key": "adhd-online",
+      "service_name": "ADHD Online",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its homepage describes paying the $219 Diagnostic Evaluation in three payments of $73 with no fees and no interest. Its pricing page says Klarna is available as a payment option for Medical Treatment and Therapy appointm",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$219 one-time online diagnostic evaluation",
+      "service_url": "https://onlinetherapy.me/services/adhd-online"
+    },
+    {
+      "service_key": "nocd",
+      "service_name": "NOCD",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its billing resources page describes two interest-free payment plans of $95 per week or $50 per week that spread the balance over time without lowering the price of sessions. Its Intensive Treatment page, which is cash-p",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",
+      "service_url": "https://onlinetherapy.me/services/nocd"
+    },
+    {
+      "service_key": "equip",
+      "service_name": "Equip",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its insurance page says that for people without insurance, a financial counselor works through ways to make treatment more affordable, such as an HSA or FSA or zero-interest payment plans, and that Equip offers a number ",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not publicly disclosed; private pay arranged with a Financial Counselor",
+      "service_url": "https://onlinetherapy.me/services/equip"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "monument",
+      "service_name": "Monument",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "$100 per session without insurance",
+      "service_url": "https://onlinetherapy.me/services/monument"
+    },
+    {
+      "service_key": "ria-health",
+      "service_name": "Ria Health",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its how-it-works page says people whose insurance does not cover the program, or who have no insurance, can use payment plans that make the program more affordable. Its insurance page says it offers affordable monthly pa",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$175 to $449 per month (self-pay, varies by treatment plan)",
+      "service_url": "https://onlinetherapy.me/services/ria-health"
+    },
+    {
+      "service_key": "workit-health",
+      "service_name": "Workit Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/workit-health"
+    },
+    {
+      "service_key": "ophelia",
+      "service_name": "Ophelia",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/ophelia"
+    },
+    {
+      "service_key": "boulder-care",
+      "service_name": "Boulder Care",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$400 a month",
+      "service_url": "https://onlinetherapy.me/services/boulder-care"
+    },
+    {
+      "service_key": "quickmd",
+      "service_name": "QuickMD",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$99 per visit (the first visit, then monthly follow-ups); medication separate",
+      "service_url": "https://onlinetherapy.me/services/quickmd"
+    },
+    {
+      "service_key": "eleanor-health",
+      "service_name": "Eleanor Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/eleanor-health"
+    },
+    {
+      "service_key": "oar-health",
+      "service_name": "Oar Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$297 every 3 months ($99 a month), medication included, after a $50 consultation",
+      "service_url": "https://onlinetherapy.me/services/oar-health"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "financial_aid": "income-based",
+      "financial_aid_details": "Its pricing page, updated October 14, 2026, says eligible non-insured users may qualify for reduced rates based on income and employment status. A second BetterHelp page, updated October 2, 2026, says to apply at betterh",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "financial_aid": "none",
+      "financial_aid_details": "Its help center (updated October 4, 2026) says it does not offer payment plans or financial assistance.",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "financial_aid": "sliding-scale",
+      "financial_aid_details": "Its How it works page says it offers self-pay and sliding scale options for people not using insurance, and its help center says that when a provider does not accept the patient's insurance, sessions are automatically bi",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its help center (updated 2026-06-23) says a client with an outstanding balance can use a Scheduled Payments feature to move the charge to a later date, up to one month after the original charge date. It describes this as",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "financial_aid": "financing",
+      "financial_aid_details": "Its help center says sliding scale or discounted rates are not offered at this time, and its payment plans article lists CareCredit financing as a way to resolve an existing balance.",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "financial_aid": "income-based",
+      "financial_aid_details": "Its pricing page FAQ says it has financial aid options for people in need and may offer up to a 30% discount for 3 months of therapy on any plan, and asks people to contact its support team to apply.",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "financial_aid": "income-based",
+      "financial_aid_details": "Its FAQ says students, veterans and people with a low income may apply for financial aid, and that people for whom affordability is a concern can apply during checkout. The FAQ does not state how much aid is given.",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "7-cups",
+      "service_name": "7 Cups",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "$159/mo",
+      "service_url": "https://onlinetherapy.me/services/7-cups"
+    },
+    {
+      "service_key": "hims-hers",
+      "service_name": "Hims & Hers",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its help center says Klarna monthly payment plans are offered at checkout for eligible treatments. It does not say whether psychiatry plans are eligible, and this offer is general to the whole platform.",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/hims-hers"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "circles",
+      "service_name": "Circles",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Price shown only in its iPhone app: its App Store listing and website no longer state it (checked Nov 9, 2026)",
+      "service_url": "https://onlinetherapy.me/services/circles"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$226/session ($260 first)",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "prosper-health",
+      "service_name": "Prosper Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$125 per session",
+      "service_url": "https://onlinetherapy.me/services/prosper-health"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its employer and union page says financial assistance and payment plan options are available, without giving eligibility rules, amounts or how to apply. Its insurance page says clients can self-pay in select states and t",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its billing policy says patients facing financial hardship can contact its billing department about assistance options and payment plans, and that monthly payment plans start as low as $25 per month. The policy is genera",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$169 per appointment",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "lemonaid-health",
+      "service_name": "Lemonaid Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lemonaid-health"
+    },
+    {
+      "service_key": "goodrx-care",
+      "service_name": "GoodRx Care",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "No",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/goodrx-care"
+    },
+    {
+      "service_key": "mindbloom",
+      "service_name": "Mindbloom",
+      "financial_aid": "payment-plan",
+      "financial_aid_details": "Its help center says programs are billed in monthly installments, for example 3 payments of $430 for the 6-session program, and that a balance can be paid off early. It describes no income-based aid or sliding scale.",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindbloom"
+    },
+    {
+      "service_key": "joyous",
+      "service_name": "Joyous",
+      "financial_aid": "income-based",
+      "financial_aid_details": "Its company page says it invests monthly in a fund that gives financial assistance to patients who cannot afford the full cost of treatment, and its provider information page says it offers financial assistance. Neither ",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/joyous"
+    },
+    {
+      "service_key": "nema-health",
+      "service_name": "Nema Health",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$275 (50 min)",
+      "service_url": "https://onlinetherapy.me/services/nema-health"
+    },
+    {
+      "service_key": "anywhere-clinic",
+      "service_name": "Anywhere Clinic",
+      "financial_aid": "None stated",
+      "financial_aid_details": "",
+      "hsa_fsa_accepted": "Yes",
+      "free_trial_or_intro": "",
+      "cash_price": "$150 evaluation",
+      "service_url": "https://onlinetherapy.me/services/anywhere-clinic"
+    }
+  ]
+}

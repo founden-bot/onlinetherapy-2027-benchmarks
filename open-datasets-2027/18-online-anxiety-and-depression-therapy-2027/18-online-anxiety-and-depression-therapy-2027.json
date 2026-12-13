@@ -1,0 +1,857 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Online Anxiety & Depression Therapy and Antidepressant Prescribing Dataset",
+  "description": "Pricing, insurance copay, and medication-management comparison across 84 US online platforms treating anxiety and depression.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-anxiety-treatment",
+  "recordCount": 84,
+  "rows": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "blossom-health",
+      "service_name": "Blossom Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/blossom-health"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$169 per appointment",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "amwell",
+      "service_name": "Amwell",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "~$142/session",
+      "service_url": "https://onlinetherapy.me/services/amwell"
+    },
+    {
+      "service_key": "anywhere-clinic",
+      "service_name": "Anywhere Clinic",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 evaluation",
+      "service_url": "https://onlinetherapy.me/services/anywhere-clinic"
+    },
+    {
+      "service_key": "array",
+      "service_name": "Array Behavioral Care",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",
+      "service_url": "https://onlinetherapy.me/services/array-behavioral-care"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "brave-health",
+      "service_name": "Brave Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$390",
+      "service_url": "https://onlinetherapy.me/services/brave-health"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "cartwheel",
+      "service_name": "Cartwheel",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Families with Medicaid: there is no out-of-pocket cost for care.",
+      "service_url": "https://onlinetherapy.me/services/cartwheel"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "circle-medical",
+      "service_name": "Circle Medical",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 per appointment (self-pay)",
+      "service_url": "https://onlinetherapy.me/services/circle-medical"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "ellie-mental-health",
+      "service_name": "Ellie Mental Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/ellie-mental-health"
+    },
+    {
+      "service_key": "equip",
+      "service_name": "Equip",
+      "treats_anxiety": "Yes",
+      "treats_depression": "No",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not publicly disclosed; private pay arranged with a Financial Counselor",
+      "service_url": "https://onlinetherapy.me/services/equip"
+    },
+    {
+      "service_key": "geode-health",
+      "service_name": "Geode Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/geode-health"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headspace-care",
+      "service_name": "Headspace Care",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$149 per session",
+      "service_url": "https://onlinetherapy.me/services/headspace-care"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "lifebulb",
+      "service_name": "Lifebulb",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Self-pay rate (amount not published)",
+      "service_url": "https://onlinetherapy.me/services/lifebulb"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "manatee",
+      "service_name": "Manatee",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$220",
+      "service_url": "https://onlinetherapy.me/services/manatee"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "meru-health",
+      "service_name": "Meru Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$79/week for the 12-week program",
+      "service_url": "https://onlinetherapy.me/services/meru-health"
+    },
+    {
+      "service_key": "mindful-care",
+      "service_name": "Mindful Care",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",
+      "service_url": "https://onlinetherapy.me/services/mindful-care"
+    },
+    {
+      "service_key": "mindful-therapy-group",
+      "service_name": "Mindful Therapy Group",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$30 per appointment",
+      "service_url": "https://onlinetherapy.me/services/mindful-therapy-group"
+    },
+    {
+      "service_key": "mindpath-health",
+      "service_name": "Mindpath Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindpath-health"
+    },
+    {
+      "service_key": "nocd",
+      "service_name": "NOCD",
+      "treats_anxiety": "Yes",
+      "treats_depression": "No",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",
+      "service_url": "https://onlinetherapy.me/services/nocd"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "reachlink",
+      "service_name": "ReachLink",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not printed: rate quoted individually by a care coordinator, paid per session",
+      "service_url": "https://onlinetherapy.me/services/reachlink"
+    },
+    {
+      "service_key": "sailor-health",
+      "service_name": "Sailor Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/sailor-health"
+    },
+    {
+      "service_key": "skyler-health",
+      "service_name": "Skyler Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$85 per hour",
+      "service_url": "https://onlinetherapy.me/services/skyler-health"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "teladoc",
+      "service_name": "Teladoc Health (Mental Health)",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$95 per therapy visit (its no-insurance page still says $119)",
+      "service_url": "https://onlinetherapy.me/services/teladoc-health-mental-health"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "thriving-center-of-psychology",
+      "service_name": "Thriving Center of Psychology",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 - 275 / session",
+      "service_url": "https://onlinetherapy.me/services/thriving-center-of-psychology"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$226/session ($260 first)",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "valera-health",
+      "service_name": "Valera Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Follow-up 30-minute visit, LMSW/LCSW $71.00; MD $114.77; MD (child) $118.05; NP $101.65",
+      "service_url": "https://onlinetherapy.me/services/valera-health"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "within-health",
+      "service_name": "Within Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "No",
+      "prescribes_medication": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/within-health"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "lemonaid-health",
+      "service_name": "Lemonaid Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lemonaid-health"
+    },
+    {
+      "service_key": "adhd-online",
+      "service_name": "ADHD Online",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$219 one-time online diagnostic evaluation",
+      "service_url": "https://onlinetherapy.me/services/adhd-online"
+    },
+    {
+      "service_key": "better-u",
+      "service_name": "Better U",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/better-u"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "cerevity",
+      "service_name": "CEREVITY",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$225 a session",
+      "service_url": "https://onlinetherapy.me/services/cerevity"
+    },
+    {
+      "service_key": "done-adhd",
+      "service_name": "Done",
+      "treats_anxiety": "Yes",
+      "treats_depression": "No",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$199 first month (includes initial evaluation)",
+      "service_url": "https://onlinetherapy.me/services/done"
+    },
+    {
+      "service_key": "goodrx-care",
+      "service_name": "GoodRx Care",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/goodrx-care"
+    },
+    {
+      "service_key": "grouport",
+      "service_name": "Grouport",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$35/week ($140/month), averaging $23-$32 per session",
+      "service_url": "https://onlinetherapy.me/services/grouport"
+    },
+    {
+      "service_key": "hims-hers",
+      "service_name": "Hims & Hers",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/hims-hers"
+    },
+    {
+      "service_key": "inclusive-therapists",
+      "service_name": "Inclusive Therapists",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free",
+      "service_url": "https://onlinetherapy.me/services/inclusive-therapists"
+    },
+    {
+      "service_key": "joyous",
+      "service_name": "Joyous",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/joyous"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "lifemd",
+      "service_name": "LifeMD",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lifemd"
+    },
+    {
+      "service_key": "mindbloom",
+      "service_name": "Mindbloom",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindbloom"
+    },
+    {
+      "service_key": "nurx",
+      "service_name": "Nurx",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$59 for the initial consultation",
+      "service_url": "https://onlinetherapy.me/services/nurx"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "treats_anxiety": "Yes",
+      "treats_depression": "No",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "psychology-today",
+      "service_name": "Psychology Today",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Estimated price shown on each therapist's profile, set by the therapist",
+      "service_url": "https://onlinetherapy.me/services/psychology-today"
+    },
+    {
+      "service_key": "therapyden",
+      "service_name": "TherapyDen",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Always free",
+      "service_url": "https://onlinetherapy.me/services/therapyden"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "zocdoc",
+      "service_name": "Zocdoc",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free online service for patients",
+      "service_url": "https://onlinetherapy.me/services/zocdoc"
+    },
+    {
+      "service_key": "carelon-eap",
+      "service_name": "Carelon Wellbeing",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Confidential and available at no cost",
+      "service_url": "https://onlinetherapy.me/services/carelon-wellbeing"
+    },
+    {
+      "service_key": "compsych",
+      "service_name": "ComPsych",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "No direct cost to employees and eligible family members",
+      "service_url": "https://onlinetherapy.me/services/compsych"
+    },
+    {
+      "service_key": "hazel-health",
+      "service_name": "Hazel Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Families pay $0 for services",
+      "service_url": "https://onlinetherapy.me/services/hazel-health"
+    },
+    {
+      "service_key": "included-health",
+      "service_name": "Included Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/included-health"
+    },
+    {
+      "service_key": "learn-to-live",
+      "service_name": "Learn to Live",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$149 per program subscription",
+      "service_url": "https://onlinetherapy.me/services/learn-to-live"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "magellan-eap",
+      "service_name": "Magellan Healthcare EAP",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "No cost to you and your household members",
+      "service_url": "https://onlinetherapy.me/services/magellan-healthcare-eap"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    },
+    {
+      "service_key": "optum-eap",
+      "service_name": "Optum Emotional Wellbeing Solutions",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "At no cost to you (number of visits not printed)",
+      "service_url": "https://onlinetherapy.me/services/optum-emotional-wellbeing-solutions"
+    },
+    {
+      "service_key": "resources-for-living",
+      "service_name": "Resources For Living",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Confidential and free for you and all your household members",
+      "service_url": "https://onlinetherapy.me/services/resources-for-living"
+    },
+    {
+      "service_key": "telus-health",
+      "service_name": "TELUS Health",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Always free for the worker and their dependents",
+      "service_url": "https://onlinetherapy.me/services/telus-health"
+    },
+    {
+      "service_key": "timelycare",
+      "service_name": "TimelyCare",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Typically free; the school may charge a fee for completed or canceled services",
+      "service_url": "https://onlinetherapy.me/services/timelycare"
+    },
+    {
+      "service_key": "uwill",
+      "service_name": "Uwill",
+      "treats_anxiety": "Yes",
+      "treats_depression": "Yes",
+      "prescribes_medication": "Yes",
+      "typical_copay": "Self-pay only",
+      "cash_price": "No cost, no insurance",
+      "service_url": "https://onlinetherapy.me/services/uwill"
+    }
+  ]
+}

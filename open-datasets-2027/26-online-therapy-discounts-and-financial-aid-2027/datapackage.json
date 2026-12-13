@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "26-online-therapy-discounts-and-financial-aid-2027",
+  "title": "2027 Online Therapy Financial Aid, Sliding Scale & Discount Programs Dataset",
+  "description": "Audited financial aid programs, sliding-scale options, intro discounts, and HSA/FSA eligibility across 54 US online therapy services.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/discounts",
+  "resources": [
+    {
+      "name": "26-online-therapy-discounts-and-financial-aid-2027",
+      "path": "26-online-therapy-discounts-and-financial-aid-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "financial_aid",
+            "type": "string"
+          },
+          {
+            "name": "financial_aid_details",
+            "type": "string"
+          },
+          {
+            "name": "hsa_fsa_accepted",
+            "type": "string"
+          },
+          {
+            "name": "free_trial_or_intro",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

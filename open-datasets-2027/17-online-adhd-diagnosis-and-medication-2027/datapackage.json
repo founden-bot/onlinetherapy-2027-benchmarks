@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "17-online-adhd-diagnosis-and-medication-2027",
+  "title": "2027 Online ADHD Evaluation, Stimulant Prescribing & Cost Dataset",
+  "description": "Comparison of 42 US online ADHD telehealth services covering formal evaluations, controlled stimulant prescribing under DEA 2027 rules, insurance acceptance, and self-pay costs.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-adhd-treatment",
+  "resources": [
+    {
+      "name": "17-online-adhd-diagnosis-and-medication-2027",
+      "path": "17-online-adhd-diagnosis-and-medication-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "diagnoses_adhd",
+            "type": "string"
+          },
+          {
+            "name": "prescribes_stimulants",
+            "type": "string"
+          },
+          {
+            "name": "takes_insurance",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

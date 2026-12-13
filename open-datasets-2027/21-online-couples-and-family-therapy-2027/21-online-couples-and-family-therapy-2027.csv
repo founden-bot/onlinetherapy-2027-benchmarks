@@ -1,0 +1,23 @@
+service_key,service_name,dedicated_couples_program,insurance_access,typical_copay,cash_price,service_url
+lifestance,LifeStance Health,No,"In-network, cost varies by plan",In-network (varies by plan),"$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",https://onlinetherapy.me/services/lifestance-health
+doctor-on-demand,Doctor On Demand,No,"In-network, cost varies by plan",In-network (varies by plan),"$134 for a 25-minute visit, $184 for a 50-minute visit",https://onlinetherapy.me/services/doctor-on-demand
+wellnite,Wellnite,No,"In-network, cost varies by plan",In-network (varies by plan),$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
+zencare,Zencare,No,Varies by therapist,Self-pay only,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
+open-path,Open Path Psychotherapy Collective,No,Cash only,Self-pay only,$65 one-time lifetime membership fee,https://onlinetherapy.me/services/open-path-psychotherapy-collective
+modern-health,Modern Health,No,Employer or plan benefit,Self-pay only,Not published,https://onlinetherapy.me/services/modern-health
+talkspace,Talkspace,No,"In-network, cost varies by plan",In-network (varies by plan),$69/wk,https://onlinetherapy.me/services/talkspace
+cerebral,Cerebral,No,"In-network, cost varies by plan",In-network (varies by plan),$150 per session,https://onlinetherapy.me/services/cerebral
+sesame,Sesame,No,Out-of-network only,Self-pay only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+grow-therapy,Grow Therapy,No,"In-network, cost varies by plan",In-network (varies by plan),"Each provider's own self-pay rate, shown before you book",https://onlinetherapy.me/services/grow-therapy
+headway,Headway,No,"In-network, cost varies by plan",In-network (varies by plan),Not published,https://onlinetherapy.me/services/headway
+alma,Alma,No,"In-network, cost varies by plan",In-network (varies by plan),Not published,https://onlinetherapy.me/services/alma
+rula,Rula,No,"In-network, cost varies by plan",In-network (varies by plan),$150/session,https://onlinetherapy.me/services/rula
+sondermind,SonderMind,No,"In-network, cost varies by plan",In-network (varies by plan),$100 to $250 per session (SonderMind says its self-pay costs track national averages),https://onlinetherapy.me/services/sondermind
+lyra,Lyra Health,No,Employer or plan benefit,Self-pay only,Not published,https://onlinetherapy.me/services/lyra-health
+spring-health,Spring Health,No,"In-network, cost varies by plan",In-network (varies by plan),Not published,https://onlinetherapy.me/services/spring-health
+online-therapy,Online-Therapy.com,No,Out-of-network only,Self-pay only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+amwell,Amwell,No,"In-network, cost varies by plan",In-network (varies by plan),~$142/session,https://onlinetherapy.me/services/amwell
+thriveworks,Thriveworks,No,"In-network, cost varies by plan",In-network (varies by plan),$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
+octave,Octave,No,"In-network, cost varies by plan",In-network (varies by plan),$170-$250 individual / $190-$275 couples/family,https://onlinetherapy.me/services/octave
+little-otter,Little Otter,No,"In-network, cost varies by plan",In-network (varies by plan),$200/session ($350 assessment),https://onlinetherapy.me/services/little-otter
+mindful-therapy-group,Mindful Therapy Group,No,"In-network, cost varies by plan",In-network (varies by plan),$30 per appointment,https://onlinetherapy.me/services/mindful-therapy-group

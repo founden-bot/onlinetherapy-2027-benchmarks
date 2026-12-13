@@ -1,0 +1,39 @@
+service_key,service_name,prescribes_suboxone_buprenorphine,prescribes_alcohol_medication,names_medicaid,takes_insurance,cash_price,service_url
+rula,Rula,No,Yes,No,Yes,$225 initial / $175 follow-up,https://onlinetherapy.me/services/rula
+betterhelp,BetterHelp,No,No,No,No,$70 to $100/week,https://onlinetherapy.me/services/betterhelp
+talkspace,Talkspace,No,Yes,No,Yes,$299 eval / $175 follow-up,https://onlinetherapy.me/services/talkspace
+plushcare,PlushCare,No,Yes,No,Yes,$19.99 a month membership plus $129 per initial visit; medication and labs not included,https://onlinetherapy.me/services/plushcare
+affect-therapeutics,Affect,Yes,Yes,Yes,Yes,Not published,https://onlinetherapy.me/services/affect
+alma,Alma,No,No,No,No,Not published,https://onlinetherapy.me/services/alma
+bend-health,Bend Health,No,No,No,No,$199.99 per month,https://onlinetherapy.me/services/bend-health
+bicycle-health,Bicycle Health,Yes,No,Yes,Yes,"$249 a month, lab tests included; medication is billed separately",https://onlinetherapy.me/services/bicycle-health
+boulder-care,Boulder Care,Yes,Yes,Yes,Yes,About $40/week for some medications via GoodRx (self-pay),https://onlinetherapy.me/services/boulder-care
+cerebral,Cerebral,No,No,No,No,$150 per session,https://onlinetherapy.me/services/cerebral
+charlie-health,Charlie Health,Yes,Yes,Yes,Yes,Not published,https://onlinetherapy.me/services/charlie-health
+daybreak-health,Daybreak Health,No,No,No,No,Not published,https://onlinetherapy.me/services/daybreak-health
+doctor-on-demand,Doctor On Demand,No,No,No,No,"$134 for a 25-minute visit, $184 for a 50-minute visit",https://onlinetherapy.me/services/doctor-on-demand
+eleanor-health,Eleanor Health,Yes,Yes,Yes,Yes,Self-pay program starting at $249 a month,https://onlinetherapy.me/services/eleanor-health
+groups-recover-together,Groups Recover Together,Yes,No,Yes,Yes,Discounted self-pay rate in eligible states (not published),https://onlinetherapy.me/services/groups-recover-together
+grow-therapy,Grow Therapy,No,No,No,No,"Each provider's own self-pay rate, shown before you book",https://onlinetherapy.me/services/grow-therapy
+headway,Headway,Yes,No,Yes,Yes,Not published,https://onlinetherapy.me/services/headway
+lifestance,LifeStance Health,No,No,No,No,"$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",https://onlinetherapy.me/services/lifestance-health
+mdlive,MDLIVE,No,No,No,No,"$179 initial, $140 follow-up (before insurance)",https://onlinetherapy.me/services/mdlive
+mindful-care,Mindful Care,Yes,Yes,Yes,Yes,"$175 for a 40-minute treatment evaluation, then $75 per 20-minute follow-up",https://onlinetherapy.me/services/mindful-care
+monument,Monument,No,Yes,No,Yes,$100 per session,https://onlinetherapy.me/services/monument
+octave,Octave,No,No,No,No,$170-$250 individual / $190-$275 couples/family,https://onlinetherapy.me/services/octave
+ophelia,Ophelia,Yes,No,Yes,Yes,"$245 a month, covering all clinician visits, Suboxone management and care-team support; medication is paid separately",https://onlinetherapy.me/services/ophelia
+ria-health,Ria Health,No,Yes,No,Yes,"$175 to $449 per month (self-pay, varies by treatment plan)",https://onlinetherapy.me/services/ria-health
+sondermind,SonderMind,No,No,No,No,$100 to $250 per session (SonderMind says its self-pay costs track national averages),https://onlinetherapy.me/services/sondermind
+spring-health,Spring Health,No,No,No,No,Not published,https://onlinetherapy.me/services/spring-health
+sunflower-clinic,Sunflower Clinic,No,Yes,No,Yes,"$20 assessment (not refunded), then $89 a month billed $267 every 3 months, or $64 a month billed $768 a year, medication included",https://onlinetherapy.me/services/sunflower-clinic
+thriveworks,Thriveworks,No,No,No,No,$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
+workit-health,Workit Health,Yes,Yes,Yes,Yes,"Opioids and kratom: $90 to start, then $75 a week; alcohol: $250 the first month, then $150 a month; medication billed separately",https://onlinetherapy.me/services/workit-health
+sesame,Sesame,No,Yes,No,No,$89/mo,https://onlinetherapy.me/services/sesame
+calmerry,Calmerry,No,No,No,No,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
+klarity,Klarity Health,Yes,Yes,No,No,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+oar-health,Oar Health,No,Yes,No,No,"$50 consultation, then $297 every 3 months ($99 a month), medication included",https://onlinetherapy.me/services/oar-health
+onir-health,Onir Health,No,Yes,No,No,"$19.99 clinical review (refunded if not approved), then $99 a month billed as $297 every 90 days, medication included",https://onlinetherapy.me/services/onir-health
+quickmd,QuickMD,Yes,No,No,No,$99 per visit (insurance is not required); medication is paid separately,https://onlinetherapy.me/services/quickmd
+learn-to-live,Learn to Live,No,No,No,No,$149 per program subscription,https://onlinetherapy.me/services/learn-to-live
+lyra,Lyra Health,No,No,No,No,Not published,https://onlinetherapy.me/services/lyra-health
+modern-health,Modern Health,No,No,No,No,Not published,https://onlinetherapy.me/services/modern-health

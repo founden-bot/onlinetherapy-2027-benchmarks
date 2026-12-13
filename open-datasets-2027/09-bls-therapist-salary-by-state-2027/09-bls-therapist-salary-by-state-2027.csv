@@ -1,0 +1,52 @@
+state_code,state_name,bls_period,counselor_median_usd,counselor_mean_usd,counselor_employment,lcsw_median_usd,lcsw_mean_usd,lmft_median_usd,psychologist_median_usd,psychologist_mean_usd,canonical_page
+AK,Alaska,May 2025,80770,86500,1290,56710,60380,60010,124270,122210,https://onlinetherapy.me/for-therapists/pay/state/ak
+AL,Alabama,May 2025,47310,54200,,41500,45480,49990,90800,110120,https://onlinetherapy.me/for-therapists/pay/state/al
+AR,Arkansas,May 2025,51580,58480,2570,58590,63300,64340,77520,82100,https://onlinetherapy.me/for-therapists/pay/state/ar
+AZ,Arizona,May 2025,65300,68120,9990,46380,50630,65290,119010,115230,https://onlinetherapy.me/for-therapists/pay/state/az
+CA,California,May 2025,59250,69080,75610,79000,91050,67300,116000,123570,https://onlinetherapy.me/for-therapists/pay/state/ca
+CO,Colorado,May 2025,62390,69860,14920,65620,69200,60700,113290,126480,https://onlinetherapy.me/for-therapists/pay/state/co
+CT,Connecticut,May 2025,63590,68450,7540,78640,78250,86250,,,https://onlinetherapy.me/for-therapists/pay/state/ct
+DC,District of Columbia,May 2025,60450,69180,1260,73310,83340,,107000,127690,https://onlinetherapy.me/for-therapists/pay/state/dc
+DE,Delaware,May 2025,56020,57330,1700,60060,62090,76580,113050,114760,https://onlinetherapy.me/for-therapists/pay/state/de
+FL,Florida,May 2025,56790,61030,29750,51590,55310,56400,85610,118480,https://onlinetherapy.me/for-therapists/pay/state/fl
+GA,Georgia,May 2025,58960,61310,9600,52030,57470,91550,96060,102950,https://onlinetherapy.me/for-therapists/pay/state/ga
+HI,Hawaii,May 2025,60090,70050,2110,54390,62340,141960,117860,117510,https://onlinetherapy.me/for-therapists/pay/state/hi
+IA,Iowa,May 2025,60880,66790,3530,48530,57330,67180,91690,104130,https://onlinetherapy.me/for-therapists/pay/state/ia
+ID,Idaho,May 2025,63360,66900,2990,52520,60720,62700,97790,114380,https://onlinetherapy.me/for-therapists/pay/state/id
+IL,Illinois,May 2025,60730,68530,20250,49960,58130,60970,83750,95590,https://onlinetherapy.me/for-therapists/pay/state/il
+IN,Indiana,May 2025,53760,57920,11890,48300,53990,56810,84990,91480,https://onlinetherapy.me/for-therapists/pay/state/in
+KS,Kansas,May 2025,59470,61820,2600,56330,60380,68710,76690,85550,https://onlinetherapy.me/for-therapists/pay/state/ks
+KY,Kentucky,May 2025,54190,57560,7690,42570,45280,52420,99140,109760,https://onlinetherapy.me/for-therapists/pay/state/ky
+LA,Louisiana,May 2025,37910,45030,6420,47100,51070,,71330,79510,https://onlinetherapy.me/for-therapists/pay/state/la
+MA,Massachusetts,May 2025,59890,65380,18190,62500,69710,67370,115180,124560,https://onlinetherapy.me/for-therapists/pay/state/ma
+MD,Maryland,May 2025,59530,63720,9730,73580,72980,69900,,,https://onlinetherapy.me/for-therapists/pay/state/md
+ME,Maine,May 2025,59970,63370,1930,57050,64330,71680,,,https://onlinetherapy.me/for-therapists/pay/state/me
+MI,Michigan,May 2025,61690,65430,10100,60830,62940,52270,84730,95160,https://onlinetherapy.me/for-therapists/pay/state/mi
+MN,Minnesota,May 2025,58780,59730,7110,75020,74420,72470,107030,110480,https://onlinetherapy.me/for-therapists/pay/state/mn
+MO,Missouri,May 2025,56910,60670,8130,49560,53470,60440,99410,99190,https://onlinetherapy.me/for-therapists/pay/state/mo
+MS,Mississippi,May 2025,46990,52130,2090,48970,50750,51440,76000,83860,https://onlinetherapy.me/for-therapists/pay/state/ms
+MT,Montana,May 2025,59000,60590,1820,45160,52180,46960,68160,106980,https://onlinetherapy.me/for-therapists/pay/state/mt
+NC,North Carolina,May 2025,55490,59160,10300,58210,59880,48100,92130,106270,https://onlinetherapy.me/for-therapists/pay/state/nc
+ND,North Dakota,May 2025,68630,67940,1290,60980,62610,,116130,109570,https://onlinetherapy.me/for-therapists/pay/state/nd
+NE,Nebraska,May 2025,63770,70220,2170,43240,45760,62610,94540,99180,https://onlinetherapy.me/for-therapists/pay/state/ne
+NH,New Hampshire,May 2025,54840,58790,3690,63900,75280,60030,64270,98030,https://onlinetherapy.me/for-therapists/pay/state/nh
+NJ,New Jersey,May 2025,62820,71360,14210,66590,70930,92150,127090,131590,https://onlinetherapy.me/for-therapists/pay/state/nj
+NM,New Mexico,May 2025,74100,76370,2420,65640,69720,70630,124800,122330,https://onlinetherapy.me/for-therapists/pay/state/nm
+NV,Nevada,May 2025,57210,64350,1810,62900,63790,,102650,114680,https://onlinetherapy.me/for-therapists/pay/state/nv
+NY,New York,May 2025,59450,64040,26770,79380,86110,64430,114400,124380,https://onlinetherapy.me/for-therapists/pay/state/ny
+OH,Ohio,May 2025,58360,60090,18020,46080,51110,70240,101190,103950,https://onlinetherapy.me/for-therapists/pay/state/oh
+OK,Oklahoma,May 2025,59350,61990,5150,43120,43230,57670,79950,97850,https://onlinetherapy.me/for-therapists/pay/state/ok
+OR,Oregon,May 2025,74590,75540,8160,68210,73050,91520,134350,129590,https://onlinetherapy.me/for-therapists/pay/state/or
+PA,Pennsylvania,May 2025,52010,57170,30620,48290,52850,66040,91870,108710,https://onlinetherapy.me/for-therapists/pay/state/pa
+RI,Rhode Island,May 2025,65120,68600,2170,60990,76970,,107490,104670,https://onlinetherapy.me/for-therapists/pay/state/ri
+SC,South Carolina,May 2025,52370,55880,6300,39930,43820,55430,92700,91790,https://onlinetherapy.me/for-therapists/pay/state/sc
+SD,South Dakota,May 2025,53650,54760,1710,48920,53400,44870,80130,88560,https://onlinetherapy.me/for-therapists/pay/state/sd
+TN,Tennessee,May 2025,49580,53720,9040,46500,50000,46700,76820,84350,https://onlinetherapy.me/for-therapists/pay/state/tn
+TX,Texas,May 2025,62630,65180,21400,46630,53450,46300,83660,92130,https://onlinetherapy.me/for-therapists/pay/state/tx
+UT,Utah,May 2025,63890,69370,6320,50770,63570,84980,99170,104390,https://onlinetherapy.me/for-therapists/pay/state/ut
+VA,Virginia,May 2025,59880,65430,17940,64240,72020,79900,86520,98460,https://onlinetherapy.me/for-therapists/pay/state/va
+VT,Vermont,May 2025,61810,64890,1120,73210,76580,62780,83270,99780,https://onlinetherapy.me/for-therapists/pay/state/vt
+WA,Washington,May 2025,68910,75020,14250,70460,71710,60000,115240,137530,https://onlinetherapy.me/for-therapists/pay/state/wa
+WI,Wisconsin,May 2025,62220,68280,8340,61860,64960,37870,113360,121440,https://onlinetherapy.me/for-therapists/pay/state/wi
+WV,West Virginia,May 2025,49430,53820,2100,50070,52000,55700,77040,90120,https://onlinetherapy.me/for-therapists/pay/state/wv
+WY,Wyoming,May 2025,62980,66770,910,59310,65400,,89890,102760,https://onlinetherapy.me/for-therapists/pay/state/wy

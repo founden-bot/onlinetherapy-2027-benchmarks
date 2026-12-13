@@ -1,0 +1,66 @@
+{
+  "profile": "tabular-data-package",
+  "name": "03-cigna-evernorth-online-therapy-coverage-2027",
+  "title": "2027 Cigna / Evernorth Online Therapy & Psychiatry Coverage Dataset",
+  "description": "Verified 2027 coverage matrix of 68 US online therapy and telepsychiatry services checked for Cigna / Evernorth acceptance, typical insured copays, cash prices, and prescribing availability.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/insurance/cigna",
+  "resources": [
+    {
+      "name": "03-cigna-evernorth-online-therapy-coverage-2027",
+      "path": "03-cigna-evernorth-online-therapy-coverage-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "care_model",
+            "type": "string"
+          },
+          {
+            "name": "coverage_status",
+            "type": "string"
+          },
+          {
+            "name": "fit_label",
+            "type": "string"
+          },
+          {
+            "name": "typical_insured_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "psychiatry_offered",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

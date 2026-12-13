@@ -1,0 +1,74 @@
+{
+  "profile": "tabular-data-package",
+  "name": "09-bls-therapist-salary-by-state-2027",
+  "title": "2027 US Therapist, Counselor, LCSW, LMFT & Psychologist Salary by State (BLS OEWS)",
+  "description": "Official US Bureau of Labor Statistics OEWS annual median and mean salaries across all 51 US jurisdictions for Mental Health Counselors, Clinical Social Workers (LCSW), Marriage & Family Therapists (LMFT), and Clinical Psychologists.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/for-therapists/pay",
+  "resources": [
+    {
+      "name": "09-bls-therapist-salary-by-state-2027",
+      "path": "09-bls-therapist-salary-by-state-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "state_code",
+            "type": "string"
+          },
+          {
+            "name": "state_name",
+            "type": "string"
+          },
+          {
+            "name": "bls_period",
+            "type": "string"
+          },
+          {
+            "name": "counselor_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "counselor_mean_usd",
+            "type": "string"
+          },
+          {
+            "name": "counselor_employment",
+            "type": "string"
+          },
+          {
+            "name": "lcsw_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "lcsw_mean_usd",
+            "type": "string"
+          },
+          {
+            "name": "lmft_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "psychologist_median_usd",
+            "type": "string"
+          },
+          {
+            "name": "psychologist_mean_usd",
+            "type": "string"
+          },
+          {
+            "name": "canonical_page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

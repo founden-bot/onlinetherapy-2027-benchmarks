@@ -1,0 +1,350 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Spanish-Speaking Online Therapy Platforms Cost & Insurance Dataset",
+  "description": "Verified directory of 37 US online therapy services offering Spanish-speaking therapists, direct language filtering, insurance coverage, and self-pay costs.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/online-therapy-in-spanish",
+  "recordCount": 37,
+  "rows": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "circle-medical",
+      "service_name": "Circle Medical",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 per appointment (self-pay)",
+      "service_url": "https://onlinetherapy.me/services/circle-medical"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headway",
+      "service_name": "Headway",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/headway"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "teladoc",
+      "service_name": "Teladoc Health (Mental Health)",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$95 per therapy visit (its no-insurance page still says $119)",
+      "service_url": "https://onlinetherapy.me/services/teladoc-health-mental-health"
+    },
+    {
+      "service_key": "zencare",
+      "service_name": "Zencare",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Free for clients to search, filter, and book consultations",
+      "service_url": "https://onlinetherapy.me/services/zencare"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "direct_spanish_therapist_selection": "Yes",
+      "takes_insurance": "Yes",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$226/session ($260 first)",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "headspace-care",
+      "service_name": "Headspace Care",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$149 per session",
+      "service_url": "https://onlinetherapy.me/services/headspace-care"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$169 per appointment",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "bicycle-health",
+      "service_name": "Bicycle Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/bicycle-health"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "eleanor-health",
+      "service_name": "Eleanor Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/eleanor-health"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "nocd",
+      "service_name": "NOCD",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",
+      "service_url": "https://onlinetherapy.me/services/nocd"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "prosper-health",
+      "service_name": "Prosper Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$125 per session",
+      "service_url": "https://onlinetherapy.me/services/prosper-health"
+    },
+    {
+      "service_key": "quickmd",
+      "service_name": "QuickMD",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$99 per visit (the first visit, then monthly follow-ups); medication separate",
+      "service_url": "https://onlinetherapy.me/services/quickmd"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "within-health",
+      "service_name": "Within Health",
+      "direct_spanish_therapist_selection": "No",
+      "takes_insurance": "No",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/within-health"
+    }
+  ]
+}

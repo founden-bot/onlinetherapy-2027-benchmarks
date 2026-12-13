@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "25-online-therapy-first-visit-speed-and-waitlists-2027",
+  "title": "2027 Same-Day Online Therapy & First-Visit Wait Time Dataset",
+  "description": "Stated therapist-matching timelines, same-day therapy availability, and prescriber first-visit speeds across 57 US online mental health platforms.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/same-day-online-therapy",
+  "resources": [
+    {
+      "name": "25-online-therapy-first-visit-speed-and-waitlists-2027",
+      "path": "25-online-therapy-first-visit-speed-and-waitlists-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "same_day_therapy",
+            "type": "string"
+          },
+          {
+            "name": "same_day_prescriber",
+            "type": "string"
+          },
+          {
+            "name": "stated_speed",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

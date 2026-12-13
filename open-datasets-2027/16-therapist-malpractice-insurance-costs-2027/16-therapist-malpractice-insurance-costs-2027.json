@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Therapist Professional Liability & Malpractice Insurance Cost Benchmark",
+  "description": "Published annual premium ranges, coverage limits, and policy structures across 2 major US counselor, social worker, and psychologist malpractice insurers.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-10-30",
+  "url": "https://onlinetherapy.me/for-therapists/malpractice-insurance",
+  "recordCount": 2,
+  "rows": [
+    {
+      "insurer": "CPH Insurance",
+      "published_price_summary": "Its page for Colorado registered psychotherapists says a Counselor policy costs between $124 and $324 a year, depending on employment type (W-2 or 1099) and weekly hours; other states and licenses are priced in its online quote.",
+      "coverage_limits": "",
+      "policy_type": "Occurrence form: a claim is covered for life as long as the policy was in force when the services were given.",
+      "source_url": "https://cphins.com/colorado-association-of-psychotherapists/",
+      "canonical_page": "https://onlinetherapy.me/for-therapists/malpractice-insurance"
+    },
+    {
+      "insurer": "Berxi",
+      "published_price_summary": "Its therapist page says policies typically start at about $363 a year as a supplemental policy (on top of an employer's coverage) and about $765 a year as a primary policy, for occurrence policies at $1 million per claim and $3 million total.",
+      "coverage_limits": "",
+      "policy_type": "It offers both occurrence and claims-made policies.",
+      "source_url": "https://www.berxi.com/insurance/therapist/",
+      "canonical_page": "https://onlinetherapy.me/for-therapists/malpractice-insurance"
+    }
+  ]
+}

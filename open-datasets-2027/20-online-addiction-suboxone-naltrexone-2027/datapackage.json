@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "20-online-addiction-suboxone-naltrexone-2027",
+  "title": "2027 Online Suboxone (Buprenorphine) & Alcohol Naltrexone Telehealth Dataset",
+  "description": "Verified dataset of 38 US online addiction treatment providers prescribing Suboxone (buprenorphine) and alcohol use disorder medications, with Medicaid, insurance, and self-pay cost data.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-addiction-treatment",
+  "resources": [
+    {
+      "name": "20-online-addiction-suboxone-naltrexone-2027",
+      "path": "20-online-addiction-suboxone-naltrexone-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "prescribes_suboxone_buprenorphine",
+            "type": "string"
+          },
+          {
+            "name": "prescribes_alcohol_medication",
+            "type": "string"
+          },
+          {
+            "name": "names_medicaid",
+            "type": "string"
+          },
+          {
+            "name": "takes_insurance",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

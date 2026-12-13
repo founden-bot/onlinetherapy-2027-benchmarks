@@ -1,0 +1,54 @@
+{
+  "profile": "tabular-data-package",
+  "name": "22-online-teen-and-pediatric-therapy-2027",
+  "title": "2027 Online Teen, Child & Pediatric Therapy Cost and Insurance Dataset",
+  "description": "Verified comparison of 48 US online therapy and psychiatry services treating teens and children, including age groups, insurance coverage, and cash pricing.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-therapy-for-teens",
+  "resources": [
+    {
+      "name": "22-online-teen-and-pediatric-therapy-2027",
+      "path": "22-online-teen-and-pediatric-therapy-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "ages_served",
+            "type": "string"
+          },
+          {
+            "name": "psychiatry_for_youth",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

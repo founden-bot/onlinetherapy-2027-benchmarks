@@ -1,0 +1,54 @@
+{
+  "profile": "tabular-data-package",
+  "name": "27-employer-eap-and-small-business-mental-health-2027",
+  "title": "2027 Employer EAP & Small-Business Mental Health Benefits Pricing Dataset",
+  "description": "Comparison of 13 employer EAP and small-business mental health benefit platforms including published PEPM pricing, session models, and coverage structure.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/mental-health-benefits-small-business",
+  "resources": [
+    {
+      "name": "27-employer-eap-and-small-business-mental-health-2027",
+      "path": "27-employer-eap-and-small-business-mental-health-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "vendor",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "type": "string"
+          },
+          {
+            "name": "published_price",
+            "type": "string"
+          },
+          {
+            "name": "summary",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "canonical_page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

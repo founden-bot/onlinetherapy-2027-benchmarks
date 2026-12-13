@@ -1,0 +1,55 @@
+service_key,service_name,financial_aid,financial_aid_details,hsa_fsa_accepted,free_trial_or_intro,cash_price,service_url
+lifestance,LifeStance Health,payment-plan,"Its billing page, under ""Does LifeStance Health offer financial assistance?"", says it is committed to making quality care accessible to uninsured and underinsured people. The same page says it offers self-service payment",Yes,,"$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",https://onlinetherapy.me/services/lifestance-health
+mdlive,MDLIVE,None stated,,Yes,,"$179 initial, $140 follow-up (before insurance)",https://onlinetherapy.me/services/mdlive
+teladoc,Teladoc Health (Mental Health),None stated,,Yes,,$95 per therapy visit (its no-insurance page still says $119),https://onlinetherapy.me/services/teladoc-health-mental-health
+doctor-on-demand,Doctor On Demand,None stated,,Yes,,"$134 for a 25-minute visit, $184 for a 50-minute visit",https://onlinetherapy.me/services/doctor-on-demand
+wellnite,Wellnite,None stated,,Yes,,$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
+zencare,Zencare,None stated,,No,,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
+open-path,Open Path Psychotherapy Collective,sliding-scale,Its pricing page says therapists in its network offer members sliding-scale rates of $40-70 per individual session (US figures; its Canadian pages print Canadian dollar amounts). Its membership page says members pay a on,Yes,,$65 one-time lifetime membership fee,https://onlinetherapy.me/services/open-path-psychotherapy-collective
+headspace-care,Headspace Care,None stated,,Yes,,$149 per session,https://onlinetherapy.me/services/headspace-care
+meru-health,Meru Health,None stated,,Yes,,$79/week for the 12-week program,https://onlinetherapy.me/services/meru-health
+done-adhd,Done,None stated,,Yes,,$199 first month (includes initial evaluation),https://onlinetherapy.me/services/done
+circle-medical,Circle Medical,None stated,,Yes,,$120 per appointment (self-pay),https://onlinetherapy.me/services/circle-medical
+adhd-online,ADHD Online,payment-plan,Its homepage describes paying the $219 Diagnostic Evaluation in three payments of $73 with no fees and no interest. Its pricing page says Klarna is available as a payment option for Medical Treatment and Therapy appointm,Yes,,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
+nocd,NOCD,payment-plan,"Its billing resources page describes two interest-free payment plans of $95 per week or $50 per week that spread the balance over time without lowering the price of sessions. Its Intensive Treatment page, which is cash-p",Yes,,"$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",https://onlinetherapy.me/services/nocd
+equip,Equip,payment-plan,"Its insurance page says that for people without insurance, a financial counselor works through ways to make treatment more affordable, such as an HSA or FSA or zero-interest payment plans, and that Equip offers a number",Yes,,Not publicly disclosed; private pay arranged with a Financial Counselor,https://onlinetherapy.me/services/equip
+brightline,Brightline,None stated,,Yes,,"$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",https://onlinetherapy.me/services/brightline
+bend-health,Bend Health,None stated,,Yes,,$199.99 per month,https://onlinetherapy.me/services/bend-health
+monument,Monument,None stated,,No,,$100 per session without insurance,https://onlinetherapy.me/services/monument
+ria-health,Ria Health,payment-plan,"Its how-it-works page says people whose insurance does not cover the program, or who have no insurance, can use payment plans that make the program more affordable. Its insurance page says it offers affordable monthly pa",Yes,,"$175 to $449 per month (self-pay, varies by treatment plan)",https://onlinetherapy.me/services/ria-health
+workit-health,Workit Health,None stated,,Yes,,Not published,https://onlinetherapy.me/services/workit-health
+ophelia,Ophelia,None stated,,No,,Not published,https://onlinetherapy.me/services/ophelia
+boulder-care,Boulder Care,None stated,,Yes,,$400 a month,https://onlinetherapy.me/services/boulder-care
+quickmd,QuickMD,None stated,,Yes,,"$99 per visit (the first visit, then monthly follow-ups); medication separate",https://onlinetherapy.me/services/quickmd
+eleanor-health,Eleanor Health,None stated,,Yes,,Not published,https://onlinetherapy.me/services/eleanor-health
+oar-health,Oar Health,None stated,,Yes,,"$297 every 3 months ($99 a month), medication included, after a $50 consultation",https://onlinetherapy.me/services/oar-health
+betterhelp,BetterHelp,income-based,"Its pricing page, updated October 14, 2026, says eligible non-insured users may qualify for reduced rates based on income and employment status. A second BetterHelp page, updated October 2, 2026, says to apply at betterh",Yes,,$70 to $100/week,https://onlinetherapy.me/services/betterhelp
+talkspace,Talkspace,none,"Its help center (updated October 4, 2026) says it does not offer payment plans or financial assistance.",Yes,,$69/wk,https://onlinetherapy.me/services/talkspace
+cerebral,Cerebral,None stated,,Yes,,$150 per session,https://onlinetherapy.me/services/cerebral
+brightside,Brightside Health,None stated,,Yes,,$299/mo,https://onlinetherapy.me/services/brightside-health
+talkiatry,Talkiatry,None stated,,Yes,,Not published,https://onlinetherapy.me/services/talkiatry
+sesame,Sesame,None stated,,Yes,,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+grow-therapy,Grow Therapy,sliding-scale,"Its How it works page says it offers self-pay and sliding scale options for people not using insurance, and its help center says that when a provider does not accept the patient's insurance, sessions are automatically bi",Yes,,"Each provider's own self-pay rate, shown before you book",https://onlinetherapy.me/services/grow-therapy
+headway,Headway,payment-plan,"Its help center (updated 2026-06-23) says a client with an outstanding balance can use a Scheduled Payments feature to move the charge to a later date, up to one month after the original charge date. It describes this as",Yes,,Not published,https://onlinetherapy.me/services/headway
+alma,Alma,None stated,,Yes,,Not published,https://onlinetherapy.me/services/alma
+rula,Rula,financing,"Its help center says sliding scale or discounted rates are not offered at this time, and its payment plans article lists CareCredit financing as a way to resolve an existing balance.",Yes,,$150/session,https://onlinetherapy.me/services/rula
+sondermind,SonderMind,None stated,,Yes,,$100 to $250 per session (SonderMind says its self-pay costs track national averages),https://onlinetherapy.me/services/sondermind
+calmerry,Calmerry,income-based,"Its pricing page FAQ says it has financial aid options for people in need and may offer up to a 30% discount for 3 months of therapy on any plan, and asks people to contact its support team to apply.",Yes,,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
+online-therapy,Online-Therapy.com,income-based,"Its FAQ says students, veterans and people with a low income may apply for financial aid, and that people for whom affordability is a concern can apply during checkout. The FAQ does not state how much aid is given.",Yes,,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+7-cups,7 Cups,None stated,,No,,$159/mo,https://onlinetherapy.me/services/7-cups
+hims-hers,Hims & Hers,payment-plan,"Its help center says Klarna monthly payment plans are offered at checkout for eligible treatments. It does not say whether psychiatry plans are eligible, and this offer is general to the whole platform.",No,,Not published,https://onlinetherapy.me/services/hims-hers
+thriveworks,Thriveworks,None stated,,Yes,,$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
+circles,Circles,None stated,,No,,"Price shown only in its iPhone app: its App Store listing and website no longer state it (checked Nov 9, 2026)",https://onlinetherapy.me/services/circles
+two-chairs,Two Chairs,None stated,,Yes,,$226/session ($260 first),https://onlinetherapy.me/services/two-chairs
+octave,Octave,None stated,,Yes,,$170-$250 individual / $190-$275 couples/family,https://onlinetherapy.me/services/octave
+little-otter,Little Otter,None stated,,Yes,,$200/session ($350 assessment),https://onlinetherapy.me/services/little-otter
+prosper-health,Prosper Health,None stated,,Yes,,$125 per session,https://onlinetherapy.me/services/prosper-health
+charlie-health,Charlie Health,payment-plan,"Its employer and union page says financial assistance and payment plan options are available, without giving eligibility rules, amounts or how to apply. Its insurance page says clients can self-pay in select states and t",No,,Not published,https://onlinetherapy.me/services/charlie-health
+klarity,Klarity Health,None stated,,Yes,,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+plushcare,PlushCare,payment-plan,"Its billing policy says patients facing financial hardship can contact its billing department about assistance options and payment plans, and that monthly payment plans start as low as $25 per month. The policy is genera",Yes,,$169 per appointment,https://onlinetherapy.me/services/plushcare
+lemonaid-health,Lemonaid Health,None stated,,Yes,,Not published,https://onlinetherapy.me/services/lemonaid-health
+goodrx-care,GoodRx Care,None stated,,No,,Not published,https://onlinetherapy.me/services/goodrx-care
+mindbloom,Mindbloom,payment-plan,"Its help center says programs are billed in monthly installments, for example 3 payments of $430 for the 6-session program, and that a balance can be paid off early. It describes no income-based aid or sliding scale.",Yes,,Not published,https://onlinetherapy.me/services/mindbloom
+joyous,Joyous,income-based,"Its company page says it invests monthly in a fund that gives financial assistance to patients who cannot afford the full cost of treatment, and its provider information page says it offers financial assistance. Neither",Yes,,Not published,https://onlinetherapy.me/services/joyous
+nema-health,Nema Health,None stated,,Yes,,$275 (50 min),https://onlinetherapy.me/services/nema-health
+anywhere-clinic,Anywhere Clinic,None stated,,Yes,,$150 evaluation,https://onlinetherapy.me/services/anywhere-clinic

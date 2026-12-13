@@ -1,0 +1,54 @@
+{
+  "profile": "tabular-data-package",
+  "name": "21-online-couples-and-family-therapy-2027",
+  "title": "2027 Online Couples & Marriage Therapy Cost and Insurance Dataset",
+  "description": "Comparison of 22 US online couples and marriage therapy platforms, distinguishing dedicated couples programs, insurance coverage, and session pricing.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/online-couples-therapy",
+  "resources": [
+    {
+      "name": "21-online-couples-and-family-therapy-2027",
+      "path": "21-online-couples-and-family-therapy-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "dedicated_couples_program",
+            "type": "string"
+          },
+          {
+            "name": "insurance_access",
+            "type": "string"
+          },
+          {
+            "name": "typical_copay",
+            "type": "string"
+          },
+          {
+            "name": "cash_price",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

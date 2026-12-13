@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "28-online-therapy-clinical-outcomes-and-evidence-2027",
+  "title": "2027 Online Therapy Published Clinical Outcomes & Efficacy Dataset",
+  "description": "Peer-reviewed and platform-published clinical outcome benchmarks across 7 US digital mental health and online therapy platforms with full source citations.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/evidence",
+  "resources": [
+    {
+      "name": "28-online-therapy-clinical-outcomes-and-evidence-2027",
+      "path": "28-online-therapy-clinical-outcomes-and-evidence-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "study_scope",
+            "type": "string"
+          },
+          {
+            "name": "reported_outcome_pct",
+            "type": "string"
+          },
+          {
+            "name": "reported_outcome_label",
+            "type": "string"
+          },
+          {
+            "name": "study_citation",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

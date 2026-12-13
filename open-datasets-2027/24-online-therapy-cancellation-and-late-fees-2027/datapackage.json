@@ -1,0 +1,58 @@
+{
+  "profile": "tabular-data-package",
+  "name": "24-online-therapy-cancellation-and-late-fees-2027",
+  "title": "2027 Online Therapy Cancellation, No-Show Fee & Refund Policy Dataset",
+  "description": "Verified billing models, cancellation windows, late-cancellation / no-show fees, and refund rules across 73 US online therapy services.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/cancelling",
+  "resources": [
+    {
+      "name": "24-online-therapy-cancellation-and-late-fees-2027",
+      "path": "24-online-therapy-cancellation-and-late-fees-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "service_key",
+            "type": "string"
+          },
+          {
+            "name": "service_name",
+            "type": "string"
+          },
+          {
+            "name": "billing_model",
+            "type": "string"
+          },
+          {
+            "name": "late_cancel_fee",
+            "type": "string"
+          },
+          {
+            "name": "refund_policy",
+            "type": "string"
+          },
+          {
+            "name": "cancellation_summary",
+            "type": "string"
+          },
+          {
+            "name": "service_url",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}

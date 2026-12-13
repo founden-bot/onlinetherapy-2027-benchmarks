@@ -1,0 +1,587 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 Same-Day Online Therapy & First-Visit Wait Time Dataset",
+  "description": "Stated therapist-matching timelines, same-day therapy availability, and prescriber first-visit speeds across 57 US online mental health platforms.",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "OnlineTherapy.me",
+    "url": "https://onlinetherapy.me"
+  },
+  "dateModified": "2026-12-10",
+  "url": "https://onlinetherapy.me/same-day-online-therapy",
+  "recordCount": 57,
+  "rows": [
+    {
+      "service_key": "plushcare",
+      "service_name": "PlushCare",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$169 per appointment",
+      "service_url": "https://onlinetherapy.me/services/plushcare"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$299/mo",
+      "service_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service_key": "cerebral",
+      "service_name": "Cerebral",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 per session",
+      "service_url": "https://onlinetherapy.me/services/cerebral"
+    },
+    {
+      "service_key": "charlie-health",
+      "service_name": "Charlie Health",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/charlie-health"
+    },
+    {
+      "service_key": "mindful-care",
+      "service_name": "Mindful Care",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",
+      "service_url": "https://onlinetherapy.me/services/mindful-care"
+    },
+    {
+      "service_key": "spring-health",
+      "service_name": "Spring Health",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/spring-health"
+    },
+    {
+      "service_key": "thriveworks",
+      "service_name": "Thriveworks",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200-$240 intake / $160-$195 follow-up",
+      "service_url": "https://onlinetherapy.me/services/thriveworks"
+    },
+    {
+      "service_key": "klarity",
+      "service_name": "Klarity Health",
+      "same_day_therapy": "Yes",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From $51 per self-pay visit (each provider sets its price)",
+      "service_url": "https://onlinetherapy.me/services/klarity-health"
+    },
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150/session",
+      "service_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service_key": "affect-therapeutics",
+      "service_name": "Affect",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/affect"
+    },
+    {
+      "service_key": "doctor-on-demand",
+      "service_name": "Doctor On Demand",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$134 for a 25-minute visit, $184 for a 50-minute visit",
+      "service_url": "https://onlinetherapy.me/services/doctor-on-demand"
+    },
+    {
+      "service_key": "grow-therapy",
+      "service_name": "Grow Therapy",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Each provider's own self-pay rate, shown before you book",
+      "service_url": "https://onlinetherapy.me/services/grow-therapy"
+    },
+    {
+      "service_key": "headspace-care",
+      "service_name": "Headspace Care",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$149 per session",
+      "service_url": "https://onlinetherapy.me/services/headspace-care"
+    },
+    {
+      "service_key": "lifestance",
+      "service_name": "LifeStance Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$201 to $445 per session (LifeStance's typical self-pay range for a therapy session; varies by state; another version of the same page, served the same day, prints $200 to $445)",
+      "service_url": "https://onlinetherapy.me/services/lifestance-health"
+    },
+    {
+      "service_key": "sondermind",
+      "service_name": "SonderMind",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 to $250 per session (SonderMind says its self-pay costs track national averages)",
+      "service_url": "https://onlinetherapy.me/services/sondermind"
+    },
+    {
+      "service_key": "two-chairs",
+      "service_name": "Two Chairs",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$226/session ($260 first)",
+      "service_url": "https://onlinetherapy.me/services/two-chairs"
+    },
+    {
+      "service_key": "cerevity",
+      "service_name": "CEREVITY",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$225 a session",
+      "service_url": "https://onlinetherapy.me/services/cerevity"
+    },
+    {
+      "service_key": "lyra",
+      "service_name": "Lyra Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lyra-health"
+    },
+    {
+      "service_key": "modern-health",
+      "service_name": "Modern Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/modern-health"
+    },
+    {
+      "service_key": "alma",
+      "service_name": "Alma",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/alma"
+    },
+    {
+      "service_key": "amwell",
+      "service_name": "Amwell",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "~$142/session",
+      "service_url": "https://onlinetherapy.me/services/amwell"
+    },
+    {
+      "service_key": "anywhere-clinic",
+      "service_name": "Anywhere Clinic",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$150 evaluation",
+      "service_url": "https://onlinetherapy.me/services/anywhere-clinic"
+    },
+    {
+      "service_key": "array",
+      "service_name": "Array Behavioral Care",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",
+      "service_url": "https://onlinetherapy.me/services/array-behavioral-care"
+    },
+    {
+      "service_key": "bend-health",
+      "service_name": "Bend Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$199.99 per month",
+      "service_url": "https://onlinetherapy.me/services/bend-health"
+    },
+    {
+      "service_key": "daybreak-health",
+      "service_name": "Daybreak Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/daybreak-health"
+    },
+    {
+      "service_key": "mdlive",
+      "service_name": "MDLIVE",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$179 initial, $140 follow-up (before insurance)",
+      "service_url": "https://onlinetherapy.me/services/mdlive"
+    },
+    {
+      "service_key": "meru-health",
+      "service_name": "Meru Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$79/week for the 12-week program",
+      "service_url": "https://onlinetherapy.me/services/meru-health"
+    },
+    {
+      "service_key": "monument",
+      "service_name": "Monument",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$100 per session without insurance",
+      "service_url": "https://onlinetherapy.me/services/monument"
+    },
+    {
+      "service_key": "nema-health",
+      "service_name": "Nema Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$275 (50 min)",
+      "service_url": "https://onlinetherapy.me/services/nema-health"
+    },
+    {
+      "service_key": "octave",
+      "service_name": "Octave",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$170-$250 individual / $190-$275 couples/family",
+      "service_url": "https://onlinetherapy.me/services/octave"
+    },
+    {
+      "service_key": "teladoc",
+      "service_name": "Teladoc Health (Mental Health)",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$95 per therapy visit (its no-insurance page still says $119)",
+      "service_url": "https://onlinetherapy.me/services/teladoc-health-mental-health"
+    },
+    {
+      "service_key": "open-path",
+      "service_name": "Open Path Psychotherapy Collective",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$65 one-time lifetime membership fee",
+      "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective"
+    },
+    {
+      "service_key": "quickmd",
+      "service_name": "QuickMD",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$99 per visit (the first visit, then monthly follow-ups); medication separate",
+      "service_url": "https://onlinetherapy.me/services/quickmd"
+    },
+    {
+      "service_key": "brightline",
+      "service_name": "Brightline",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",
+      "service_url": "https://onlinetherapy.me/services/brightline"
+    },
+    {
+      "service_key": "prosper-health",
+      "service_name": "Prosper Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$125 per session",
+      "service_url": "https://onlinetherapy.me/services/prosper-health"
+    },
+    {
+      "service_key": "betterhelp",
+      "service_name": "BetterHelp",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$70 to $100/week",
+      "service_url": "https://onlinetherapy.me/services/betterhelp"
+    },
+    {
+      "service_key": "talkspace",
+      "service_name": "Talkspace",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$69/wk",
+      "service_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service_key": "little-otter",
+      "service_name": "Little Otter",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$200/session ($350 assessment)",
+      "service_url": "https://onlinetherapy.me/services/little-otter"
+    },
+    {
+      "service_key": "online-therapy",
+      "service_name": "Online-Therapy.com",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+      "service_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service_key": "calmerry",
+      "service_name": "Calmerry",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
+      "service_url": "https://onlinetherapy.me/services/calmerry"
+    },
+    {
+      "service_key": "bicycle-health",
+      "service_name": "Bicycle Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/bicycle-health"
+    },
+    {
+      "service_key": "boulder-care",
+      "service_name": "Boulder Care",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$400 a month",
+      "service_url": "https://onlinetherapy.me/services/boulder-care"
+    },
+    {
+      "service_key": "circle-medical",
+      "service_name": "Circle Medical",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$120 per appointment (self-pay)",
+      "service_url": "https://onlinetherapy.me/services/circle-medical"
+    },
+    {
+      "service_key": "eleanor-health",
+      "service_name": "Eleanor Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/eleanor-health"
+    },
+    {
+      "service_key": "wellnite",
+      "service_name": "Wellnite",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "$75 per individual session; $135 per couples session",
+      "service_url": "https://onlinetherapy.me/services/wellnite"
+    },
+    {
+      "service_key": "sesame",
+      "service_name": "Sesame",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "From about $79 per session for Costco members (set by each provider)",
+      "service_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service_key": "lemonaid-health",
+      "service_name": "Lemonaid Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/lemonaid-health"
+    },
+    {
+      "service_key": "done-adhd",
+      "service_name": "Done",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$199 first month (includes initial evaluation)",
+      "service_url": "https://onlinetherapy.me/services/done"
+    },
+    {
+      "service_key": "goodrx-care",
+      "service_name": "GoodRx Care",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "Yes",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/goodrx-care"
+    },
+    {
+      "service_key": "talkiatry",
+      "service_name": "Talkiatry",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service_key": "sunflower-clinic",
+      "service_name": "Sunflower Clinic",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/sunflower-clinic"
+    },
+    {
+      "service_key": "workit-health",
+      "service_name": "Workit Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/workit-health"
+    },
+    {
+      "service_key": "oar-health",
+      "service_name": "Oar Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$297 every 3 months ($99 a month), medication included, after a $50 consultation",
+      "service_url": "https://onlinetherapy.me/services/oar-health"
+    },
+    {
+      "service_key": "onir-health",
+      "service_name": "Onir Health",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/onir-health"
+    },
+    {
+      "service_key": "ophelia",
+      "service_name": "Ophelia",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "In-network (varies by plan)",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/ophelia"
+    },
+    {
+      "service_key": "adhd-online",
+      "service_name": "ADHD Online",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "$219 one-time online diagnostic evaluation",
+      "service_url": "https://onlinetherapy.me/services/adhd-online"
+    },
+    {
+      "service_key": "mindbloom",
+      "service_name": "Mindbloom",
+      "same_day_therapy": "No",
+      "same_day_prescriber": "No",
+      "stated_speed": "",
+      "typical_copay": "Self-pay only",
+      "cash_price": "Not published",
+      "service_url": "https://onlinetherapy.me/services/mindbloom"
+    }
+  ]
+}

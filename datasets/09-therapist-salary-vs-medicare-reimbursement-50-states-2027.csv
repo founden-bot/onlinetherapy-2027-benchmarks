@@ -1,0 +1,52 @@
+state_code,state_name,bls_lcsw_median_usd,bls_lpc_median_usd,bls_lmft_median_usd,bls_psychologist_median_usd,medicare_2027_90837_75pct_avg_usd,gross_24sess_48wk_usd
+NY,New York,,,,,146.45,168710
+CA,California,,,,,148.63,171226
+CT,Connecticut,,,,,141.80,163354
+MN,Minnesota,,,,,138.43,159471
+MD,Maryland,,,,,143.07,164817
+DC,District of Columbia,,,,,149.04,171694
+VT,Vermont,,,,,134.58,155036
+WA,Washington,,,,,147.12,169482
+OR,Oregon,,,,,139.96,161234
+NJ,New Jersey,,,,,146.97,169315
+NM,New Mexico,,,,,132.80,152986
+CO,Colorado,,,,,141.93,163503
+VA,Virginia,,,,,142.69,164379
+NH,New Hampshire,,,,,138.92,160036
+NV,Nevada,,,,,135.41,155992
+MA,Massachusetts,,,,,144.90,166925
+WI,Wisconsin,,,,,134.12,154506
+RI,Rhode Island,,,,,139.85,161107
+ND,North Dakota,,,,,134.78,155267
+MI,Michigan,,,,,133.14,153383
+DE,Delaware,,,,,136.76,157548
+WY,Wyoming,,,,,135.77,156407
+AR,Arkansas,,,,,126.51,145740
+NC,North Carolina,,,,,133.17,153412
+ME,Maine,,,,,132.69,152853
+AK,Alaska,,,,,187.49,215988
+KS,Kansas,,,,,130.07,149841
+HI,Hawaii,,,,,142.03,163619
+ID,Idaho,,,,,130.66,150520
+GA,Georgia,,,,,135.33,155900
+FL,Florida,,,,,137.15,157993
+UT,Utah,,,,,132.56,152709
+WV,West Virginia,,,,,128.99,148596
+IL,Illinois,,,,,135.55,156154
+MO,Missouri,,,,,131.12,151054
+MS,Mississippi,,,,,127.05,146362
+SD,South Dakota,,,,,135.16,155704
+IA,Iowa,,,,,130.61,150463
+IN,Indiana,,,,,132.07,152145
+PA,Pennsylvania,,,,,135.93,156591
+LA,Louisiana,,,,,131.75,151770
+TX,Texas,,,,,136.49,157239
+TN,Tennessee,,,,,130.95,150854
+AZ,Arizona,,,,,134.22,154621
+OH,Ohio,,,,,132.18,152271
+MT,Montana,,,,,134.45,154886
+NE,Nebraska,,,,,131.10,151027
+OK,Oklahoma,,,,,129.80,149530
+KY,Kentucky,,,,,129.86,149599
+AL,Alabama,,,,,130.03,149795
+SC,South Carolina,,,,,132.19,152283

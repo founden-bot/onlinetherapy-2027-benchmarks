@@ -1,0 +1,82 @@
+service_key,service_name,insurance_access,controlled_substance_policy,ages_served,source_url
+lifestance,LifeStance Health,in-network,Prescribed when appropriate,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/lifestance-health
+mdlive,MDLIVE,in-network,Not prescribed,"Adults, Teens, Children",https://onlinetherapy.me/services/mdlive
+teladoc,Teladoc Health (Mental Health),in-network,Not prescribed,"Adults, Teens",https://onlinetherapy.me/services/teladoc-health-mental-health
+included-health,Included Health,sponsored,Not prescribed,"Adults, Teens, Children",https://onlinetherapy.me/services/included-health
+doctor-on-demand,Doctor On Demand,in-network,Not prescribed,"Adults, Teens, Couples",https://onlinetherapy.me/services/doctor-on-demand
+wellnite,Wellnite,in-network,Not prescribed,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/wellnite
+k-health,K Health,none,Not prescribed,Adults,https://onlinetherapy.me/services/k-health
+zencare,Zencare,varies,Not disclosed,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/zencare
+array,Array Behavioral Care,in-network,Not disclosed,"Adults, Teens, Children, Families",https://onlinetherapy.me/services/array-behavioral-care
+modern-health,Modern Health,sponsored,Not prescribed,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/modern-health
+headspace-care,Headspace Care,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/headspace-care
+meru-health,Meru Health,in-network,Not prescribed,"Adults, Teens",https://onlinetherapy.me/services/meru-health
+done-adhd,Done,out-of-network,Prescribed when appropriate,Adults,https://onlinetherapy.me/services/done
+circle-medical,Circle Medical,in-network,Prescribed when appropriate,Adults,https://onlinetherapy.me/services/circle-medical
+adhd-online,ADHD Online,out-of-network,Prescribed when appropriate,"Children, Teens, Adults",https://onlinetherapy.me/services/adhd-online
+equip,Equip,in-network,Not disclosed,"Children, Teens, Adults, Families",https://onlinetherapy.me/services/equip
+within-health,Within Health,in-network,Not disclosed,"Adults, Teens, Families",https://onlinetherapy.me/services/within-health
+brightline,Brightline,in-network,Not disclosed,"Children, Teens, Families",https://onlinetherapy.me/services/brightline
+bend-health,Bend Health,in-network,Not disclosed,"Children, Teens, Adults, Families",https://onlinetherapy.me/services/bend-health
+monument,Monument,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/monument
+ria-health,Ria Health,in-network,Not disclosed,Adults,https://onlinetherapy.me/services/ria-health
+workit-health,Workit Health,in-network,Restricted,Adults,https://onlinetherapy.me/services/workit-health
+ophelia,Ophelia,in-network,Restricted,Adults,https://onlinetherapy.me/services/ophelia
+bicycle-health,Bicycle Health,in-network,Restricted,Adults,https://onlinetherapy.me/services/bicycle-health
+boulder-care,Boulder Care,in-network,Restricted,Adults,https://onlinetherapy.me/services/boulder-care
+quickmd,QuickMD,none,Restricted,Adults,https://onlinetherapy.me/services/quickmd
+eleanor-health,Eleanor Health,in-network,Restricted,Adults,https://onlinetherapy.me/services/eleanor-health
+oar-health,Oar Health,none,Not prescribed,Adults,https://onlinetherapy.me/services/oar-health
+affect-therapeutics,Affect,in-network,Restricted,Adults,https://onlinetherapy.me/services/affect
+betterhelp,BetterHelp,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/betterhelp
+talkspace,Talkspace,in-network,Not prescribed,"Adults, Teens, Couples",https://onlinetherapy.me/services/talkspace
+cerebral,Cerebral,in-network,Not prescribed,"Adults, Teens, Couples",https://onlinetherapy.me/services/cerebral
+brightside,Brightside Health,in-network,Restricted,"Adults, Teens",https://onlinetherapy.me/services/brightside-health
+talkiatry,Talkiatry,in-network,Prescribed when appropriate,"Adults, Teens, Children",https://onlinetherapy.me/services/talkiatry
+sesame,Sesame,out-of-network,Not prescribed,"Adults, Teens, Children, Couples",https://onlinetherapy.me/services/sesame
+grow-therapy,Grow Therapy,in-network,Prescribed when appropriate,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/grow-therapy
+headway,Headway,in-network,Prescribed when appropriate,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/headway
+alma,Alma,in-network,Not disclosed,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/alma
+rula,Rula,in-network,Restricted,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/rula
+sondermind,SonderMind,in-network,Prescribed when appropriate,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/sondermind
+lyra,Lyra Health,sponsored,Restricted,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/lyra-health
+spring-health,Spring Health,in-network,Not prescribed,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/spring-health
+amwell,Amwell,in-network,Not prescribed,"Adults, Teens, Children, Couples",https://onlinetherapy.me/services/amwell
+hims-hers,Hims & Hers,none,Not prescribed,Adults,https://onlinetherapy.me/services/hims-hers
+thriveworks,Thriveworks,in-network,Prescribed when appropriate,"Adults, Teens, Children, Couples, Families",https://onlinetherapy.me/services/thriveworks
+two-chairs,Two Chairs,in-network,Not disclosed,Adults,https://onlinetherapy.me/services/two-chairs
+little-otter,Little Otter,in-network,Prescribed when appropriate,"Children, Teens, Families, Adults, Couples",https://onlinetherapy.me/services/little-otter
+prosper-health,Prosper Health,in-network,Not disclosed,Adults,https://onlinetherapy.me/services/prosper-health
+charlie-health,Charlie Health,in-network,Restricted,"Children, Teens, Adults, Families",https://onlinetherapy.me/services/charlie-health
+klarity,Klarity Health,varies,Prescribed when appropriate,"Adults, Teens",https://onlinetherapy.me/services/klarity-health
+mindful-care,Mindful Care,in-network,Restricted,"Adults, Teens",https://onlinetherapy.me/services/mindful-care
+plushcare,PlushCare,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/plushcare
+lemonaid-health,Lemonaid Health,none,Not prescribed,Adults,https://onlinetherapy.me/services/lemonaid-health
+goodrx-care,GoodRx Care,none,Not prescribed,Adults,https://onlinetherapy.me/services/goodrx-care
+mindbloom,Mindbloom,out-of-network,Restricted,Adults,https://onlinetherapy.me/services/mindbloom
+joyous,Joyous,none,Restricted,Adults,https://onlinetherapy.me/services/joyous
+nema-health,Nema Health,in-network,Not disclosed,Adults,https://onlinetherapy.me/services/nema-health
+anywhere-clinic,Anywhere Clinic,in-network,Prescribed when appropriate,Adults,https://onlinetherapy.me/services/anywhere-clinic
+psychology-today,Psychology Today,varies,Not disclosed,"Adults, Teens, Children",https://onlinetherapy.me/services/psychology-today
+therapyden,TherapyDen,varies,Not disclosed,"Adults, Teens, Children",https://onlinetherapy.me/services/therapyden
+inclusive-therapists,Inclusive Therapists,varies,Not disclosed,"Adults, Teens, Children",https://onlinetherapy.me/services/inclusive-therapists
+timelycare,TimelyCare,sponsored,Not prescribed,"Adults, Teens, Children",https://onlinetherapy.me/services/timelycare
+uwill,Uwill,sponsored,Not disclosed,"Adults, Teens",https://onlinetherapy.me/services/uwill
+thriving-center-of-psychology,Thriving Center of Psychology,in-network,Not disclosed,"Adults, Teens, Children",https://onlinetherapy.me/services/thriving-center-of-psychology
+mindpath-health,Mindpath Health,in-network,Prescribed when appropriate,"Adults, Teens, Children",https://onlinetherapy.me/services/mindpath-health
+valera-health,Valera Health,in-network,Not disclosed,"Adults, Teens",https://onlinetherapy.me/services/valera-health
+groups-recover-together,Groups Recover Together,in-network,Restricted,Adults,https://onlinetherapy.me/services/groups-recover-together
+brave-health,Brave Health,in-network,Restricted,"Adults, Teens",https://onlinetherapy.me/services/brave-health
+ellie-mental-health,Ellie Mental Health,in-network,Not disclosed,"Adults, Children",https://onlinetherapy.me/services/ellie-mental-health
+mindful-therapy-group,Mindful Therapy Group,in-network,Not disclosed,"Adults, Couples, Families, Teens, Children",https://onlinetherapy.me/services/mindful-therapy-group
+cartwheel,Cartwheel,in-network,Not disclosed,"Teens, Children",https://onlinetherapy.me/services/cartwheel
+geode-health,Geode Health,in-network,Prescribed when appropriate,"Adults, Teens, Children",https://onlinetherapy.me/services/geode-health
+zocdoc,Zocdoc,varies,Not disclosed,Adults,https://onlinetherapy.me/services/zocdoc
+nurx,Nurx,none,Not prescribed,Adults,https://onlinetherapy.me/services/nurx
+better-u,Better U,out-of-network,Restricted,Adults,https://onlinetherapy.me/services/better-u
+lifebulb,Lifebulb,in-network,Not disclosed,"Adults, Teens, Children",https://onlinetherapy.me/services/lifebulb
+lifemd,LifeMD,varies,Not prescribed,Adults,https://onlinetherapy.me/services/lifemd
+blossom-health,Blossom Health,in-network,Prescribed when appropriate,Adults,https://onlinetherapy.me/services/blossom-health
+skyler-health,Skyler Health,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/skyler-health
+onir-health,Onir Health,none,Not disclosed,Adults,https://onlinetherapy.me/services/onir-health
+sunflower-clinic,Sunflower Clinic,in-network,Not prescribed,Adults,https://onlinetherapy.me/services/sunflower-clinic

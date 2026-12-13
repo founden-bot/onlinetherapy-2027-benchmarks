@@ -1,0 +1,35 @@
+service_key,service_name,first_eval_usd,followup_usd,monthly_membership_usd,insured_copay_usd,insurance_access,controlled_substance_policy,source_url
+hims-hers,Hims & Hers,,,49,,none,Not prescribed,https://onlinetherapy.me/services/hims-hers
+lifemd,LifeMD,,,49,,varies,Not prescribed,https://onlinetherapy.me/services/lifemd
+nurx,Nurx,59,,69,,none,Not prescribed,https://onlinetherapy.me/services/nurx
+cerebral,Cerebral,,,60,,in-network,Not prescribed,https://onlinetherapy.me/services/cerebral
+done-adhd,Done,,,79,,out-of-network,Prescribed when appropriate,https://onlinetherapy.me/services/done
+sesame,Sesame,,39,89,,out-of-network,Not prescribed,https://onlinetherapy.me/services/sesame
+brightside,Brightside Health,,,95,,in-network,Restricted,https://onlinetherapy.me/services/brightside-health
+lemonaid-health,Lemonaid Health,,,95,,none,Not prescribed,https://onlinetherapy.me/services/lemonaid-health
+mindful-care,Mindful Care,175,125,,,in-network,Restricted,https://onlinetherapy.me/services/mindful-care
+circle-medical,Circle Medical,179,120,,,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/circle-medical
+adhd-online,ADHD Online,199,185,,,out-of-network,Prescribed when appropriate,https://onlinetherapy.me/services/adhd-online
+valera-health,Valera Health,210.92,101.65,,,in-network,Not disclosed,https://onlinetherapy.me/services/valera-health
+rula,Rula,225,175,,,in-network,Restricted,https://onlinetherapy.me/services/rula
+teladoc,Teladoc Health (Mental Health),235,105,,,in-network,Not prescribed,https://onlinetherapy.me/services/teladoc-health-mental-health
+two-chairs,Two Chairs,270,245,,,in-network,Not disclosed,https://onlinetherapy.me/services/two-chairs
+mdlive,MDLIVE,299,159,,,in-network,Not prescribed,https://onlinetherapy.me/services/mdlive
+doctor-on-demand,Doctor On Demand,299,129,,,in-network,Not prescribed,https://onlinetherapy.me/services/doctor-on-demand
+talkspace,Talkspace,299,175,,,in-network,Not prescribed,https://onlinetherapy.me/services/talkspace
+thriveworks,Thriveworks,300,210,,,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/thriveworks
+nema-health,Nema Health,300,175,,,in-network,Not disclosed,https://onlinetherapy.me/services/nema-health
+array,Array Behavioral Care,425,115,,,in-network,Not disclosed,https://onlinetherapy.me/services/array-behavioral-care
+little-otter,Little Otter,500,250,,,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/little-otter
+brave-health,Brave Health,550,258,,,in-network,Restricted,https://onlinetherapy.me/services/brave-health
+thriving-center-of-psychology,Thriving Center of Psychology,550,400,,87,in-network,Not disclosed,https://onlinetherapy.me/services/thriving-center-of-psychology
+lifestance,LifeStance Health,,206,,,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/lifestance-health
+anywhere-clinic,Anywhere Clinic,,150,,,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/anywhere-clinic
+plushcare,PlushCare,,129,,30,in-network,Not prescribed,https://onlinetherapy.me/services/plushcare
+quickmd,QuickMD,,99,,,none,Restricted,https://onlinetherapy.me/services/quickmd
+goodrx-care,GoodRx Care,,59,,,none,Not prescribed,https://onlinetherapy.me/services/goodrx-care
+klarity,Klarity Health,,51,,,varies,Prescribed when appropriate,https://onlinetherapy.me/services/klarity-health
+brightline,Brightline,,225,,38,in-network,Not disclosed,https://onlinetherapy.me/services/brightline
+betterhelp,BetterHelp,,,,26,in-network,Not prescribed,https://onlinetherapy.me/services/betterhelp
+talkiatry,Talkiatry,,,,30,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/talkiatry
+blossom-health,Blossom Health,,,,22,in-network,Prescribed when appropriate,https://onlinetherapy.me/services/blossom-health

@@ -1,0 +1,101 @@
+{
+  "dataset": "January 2027 US Online Therapy Deductible Reset & Cash-Pay Benchmark",
+  "publisher": "OnlineTherapy.me (O-mega Enterprise, Inc.)",
+  "license": "CC BY 4.0",
+  "verified_date": "2026-12-19",
+  "canonical_hub": "https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy",
+  "deals_hub": "https://onlinetherapy.me/new-year-2027-online-therapy-deals",
+  "mcp_endpoint": "https://onlinetherapy.me/api/mcp",
+  "records": [
+    {
+      "service": "Brightside Health",
+      "care_type": "Therapy + Psychiatry",
+      "in_network_insurance": "Yes (Aetna, Cigna, UnitedHealthcare, BCBS specific plans, Medicare/Medicaid select states)",
+      "avg_insured_copay_usd": "$25 avg/session",
+      "self_pay_pricing": "$299/mo therapy; $95/mo psychiatry",
+      "deductible_reset_fit": "Best for insured depression/anxiety care combining therapy and medication",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service": "Talkspace",
+      "care_type": "Therapy + Psychiatry + Employer EAP",
+      "in_network_insurance": "Yes (Aetna, Cigna, UnitedHealthcare, BCBS, Medicare, Optum, EAPs)",
+      "avg_insured_copay_usd": "$15 avg/session",
+      "self_pay_pricing": "$69/wk therapy; $299 psychiatry eval / $175 follow-up",
+      "deductible_reset_fit": "Strongest broad-network copay + employer EAP coverage on Jan 1",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service": "Blossom Health",
+      "care_type": "Online Psychiatry",
+      "in_network_insurance": "Yes (Aetna, BCBS, Cigna, UnitedHealthcare, Humana, Oscar)",
+      "avg_insured_copay_usd": "<$22/session for most insured patients",
+      "self_pay_pricing": "$300 first visit self-pay",
+      "deductible_reset_fit": "Lowest-copay in-network psychiatry specialist for medication management",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/blossom-health"
+    },
+    {
+      "service": "Grouport",
+      "care_type": "Online Group, Individual, Couples & Family Therapy (DBT/CBT)",
+      "in_network_insurance": "No (cash-pay only)",
+      "avg_insured_copay_usd": "N/A",
+      "self_pay_pricing": "$35/wk ($140/mo, averaging $23-$32/session)",
+      "deductible_reset_fit": "Lowest fixed cash price for weekly DBT/CBT when deductible is unmet",
+      "prescribes_medication": "No",
+      "verified_url": "https://onlinetherapy.me/services/grouport"
+    },
+    {
+      "service": "Sesame",
+      "care_type": "Direct Cash-Pay Therapy & Psychiatry Marketplace",
+      "in_network_insurance": "No (direct cash marketplace; OON superbills may apply)",
+      "avg_insured_copay_usd": "N/A",
+      "self_pay_pricing": "From $132 per 60-min session; $89/mo medication management (20% off first visit)",
+      "deductible_reset_fit": "Transparent cash-pay visits with zero subscription lock-in before deductible clears",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service": "Online-Therapy.com",
+      "care_type": "Structured CBT Subscription Therapy",
+      "in_network_insurance": "No (cash-pay; OON superbills may apply)",
+      "avg_insured_copay_usd": "N/A",
+      "self_pay_pricing": "$60/wk ($48/wk first month with 20% off), billed monthly",
+      "deductible_reset_fit": "Structured weekly CBT live session + worksheets at fixed cash rate",
+      "prescribes_medication": "No",
+      "verified_url": "https://onlinetherapy.me/services/online-therapy-com"
+    },
+    {
+      "service": "Rula",
+      "care_type": "Insurance Therapy & Psychiatry Marketplace",
+      "in_network_insurance": "Yes (Aetna, BCBS most plans, Cigna, Kaiser, UnitedHealthcare, Anthem)",
+      "avg_insured_copay_usd": "$15 avg/session",
+      "self_pay_pricing": "$150/session; psychiatry $225 initial / $175 follow-up",
+      "deductible_reset_fit": "Broad in-network insurance therapy marketplace with $15 typical copay",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service": "Talkiatry",
+      "care_type": "In-Network Online Psychiatry",
+      "in_network_insurance": "Yes (Aetna, BCBS, Cigna, Humana, Oscar, UnitedHealthcare, Medicare)",
+      "avg_insured_copay_usd": "$30 or less/visit for most insured patients",
+      "self_pay_pricing": "Insurance-only (no cash-pay option)",
+      "deductible_reset_fit": "In-network psychiatrist visits including Medicare across major commercial plans",
+      "prescribes_medication": "Yes",
+      "verified_url": "https://onlinetherapy.me/services/talkiatry"
+    },
+    {
+      "service": "BetterHelp",
+      "care_type": "Subscription Therapy (Cash + Select Insurance)",
+      "in_network_insurance": "Select plans (Aetna, BCBS, Cigna, UnitedHealthcare, Medicare)",
+      "avg_insured_copay_usd": "$23 avg/session (where covered)",
+      "self_pay_pricing": "$70-$100/week",
+      "deductible_reset_fit": "Large therapist pool with weekly messaging + live session subscription",
+      "prescribes_medication": "No",
+      "verified_url": "https://onlinetherapy.me/services/betterhelp"
+    }
+  ]
+}

@@ -4,6 +4,59 @@ Independent, cited open-data benchmarks published by **[OnlineTherapy.me](https:
 
 Every figure is verified directly against provider-published pricing and insurance disclosures, CMS CY 2026 and CY 2027 Medicare Physician Fee Schedule RVU/GPCI files, official state Medicaid agency fee schedules, US Bureau of Labor Statistics (OEWS) wage tables, and DEA Federal Register rules.
 
+## New in v2027.3 (December 2026 / January 2027 Release): Deductible Reset & Clinician Practice Launch Stack
+
+### 1. Live Public MCP Server for Claude, Gemini, Perplexity, ChatGPT & Cursor (Free, Read-Only, No API Key)
+
+Query verified 2027 insurance acceptance, in-network copays, cash-pay rates, prescribing rules, and CY 2027 Medicare/Medicaid psychotherapy CPT rates directly from your AI assistant:
+
+- **Streamable HTTP Endpoint:** `https://onlinetherapy.me/api/mcp`
+- **Discovery Card (SEP-1649):** `https://onlinetherapy.me/.well-known/mcp/server-card.json`
+- **AI Documentation Index:** `https://onlinetherapy.me/llms.txt`
+- **One-Click Claude Custom Connector:** [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=OnlineTherapy.me&connectorUrl=https%3A%2F%2Fonlinetherapy.me%2Fapi%2Fmcp)
+
+**Claude Code CLI:**
+```bash
+claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
+```
+
+**Cursor / VS Code / Generic `mcp.json`:**
+```json
+{
+  "mcpServers": {
+    "onlinetherapy": {
+      "url": "https://onlinetherapy.me/api/mcp"
+    }
+  }
+}
+```
+
+### 2. January 2027 Insurance Deductible Reset vs. Cash-Pay Online Therapy Benchmark (`Dataset 13`)
+
+Downloads: [CSV](https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/13-january-2027-deductible-reset-online-therapy-comparison.csv) | [JSON](https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/13-january-2027-deductible-reset-online-therapy-comparison.json) | Live Guides: [2027 Insurance Deductible Reset Guide](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy) & [New Year 2027 Online Therapy Deals](https://onlinetherapy.me/new-year-2027-online-therapy-deals)
+
+| Platform | Care Type | In-Network Insurance | Avg Insured Copay | Self-Pay Pricing | Verified Page |
+|----------|-----------|----------------------|-------------------|------------------|---------------|
+| **Brightside Health** | Therapy + Psychiatry | Aetna, Cigna, UHC, BCBS (select), Medicare/Medicaid (select) | $25 avg/session | $299/mo therapy; $95/mo psychiatry | [Brightside Health](https://onlinetherapy.me/services/brightside-health) |
+| **Talkspace** | Therapy + Psychiatry + EAP | Aetna, Cigna, UHC, BCBS, Medicare, Optum, EAPs | $15 avg/session | $69/wk therapy; $299 eval / $175 follow-up | [Talkspace](https://onlinetherapy.me/services/talkspace) |
+| **Blossom Health** | Online Psychiatry | Aetna, BCBS, Cigna, UHC, Humana, Oscar | <$22/session (most insured) | $300 first visit | [Blossom Health](https://onlinetherapy.me/services/blossom-health) |
+| **Grouport** | Group, Individual, Couples & Family (DBT/CBT) | Cash-pay only | N/A | $35/wk ($140/mo; $23-$32/session avg) | [Grouport](https://onlinetherapy.me/services/grouport) |
+| **Sesame** | Direct Cash Therapy & Psychiatry | Cash marketplace (OON superbills may apply) | N/A | From $132/60-min; $89/mo med mgmt (20% off 1st visit) | [Sesame](https://onlinetherapy.me/services/sesame) |
+| **Online-Therapy.com** | Structured CBT Subscription | Cash-pay (OON superbills may apply) | N/A | $60/wk ($48/wk 1st mo with 20% off) | [Online-Therapy.com](https://onlinetherapy.me/services/online-therapy-com) |
+| **Rula** | Insurance Therapy & Psychiatry | Aetna, BCBS (most), Cigna, Kaiser, UHC, Anthem | $15 avg/session | $150/session; psychiatry $225 / $175 | [Rula](https://onlinetherapy.me/services/rula) |
+| **Talkiatry** | In-Network Online Psychiatry | Aetna, BCBS, Cigna, Humana, Oscar, UHC, Medicare | $30 or less/visit | Insurance-only | [Talkiatry](https://onlinetherapy.me/services/talkiatry) |
+| **BetterHelp** | Subscription Therapy | Select Aetna, BCBS, Cigna, UHC, Medicare | $23 avg/session (where covered) | $70-$100/week | [BetterHelp](https://onlinetherapy.me/services/betterhelp) |
+
+### 3. January 2027 Solo Therapy Private-Practice Launch & HIPAA Software Stack (`Dataset 14`)
+
+Downloads: [CSV](https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/14-january-2027-hipaa-clinician-practice-launch-stack.csv) | [JSON](https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/14-january-2027-hipaa-clinician-practice-launch-stack.json) | Live Guides: [Start a Private Therapy Practice in 2027](https://onlinetherapy.me/for-therapists/start-private-practice-2027) & [Clinician HIPAA Toolkit](https://onlinetherapy.me/for-therapists/toolkit)
+
+- **HIPAA E-Signatures & Fillable Clinical Intake Forms:** airSlate signNow, DocHub, pdfFiller, US Legal Forms
+- **HIPAA AI Clinical Progress Notes:** Berries
+- **Practice Management & EHR:** Jane, Healthie
+- **Licensure Exam Prep (NCE, NCMHCE, ASWB, MFT, EPPP):** Exam Edge, AATBS
+- **PLLC Formation, Encrypted Storage, Fax & Bookkeeping:** MyCompanyWorks, Harbor Compliance, Anytime Mailbox, Tresorit, iFax, FreshBooks
+
 ## 12 Open-Web Benchmark PDFs & Companion CSV Datasets (2027 Edition)
 
 | # | Benchmark Title | House-Styled PDF | Companion CSV | Live Interactive Reference |

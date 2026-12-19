@@ -1,0 +1,101 @@
+{
+  "dataset": "January 2027 US Solo Therapy Practice Launch & HIPAA Software Stack",
+  "publisher": "OnlineTherapy.me (O-mega Enterprise, Inc.)",
+  "license": "CC BY 4.0",
+  "verified_date": "2026-12-19",
+  "canonical_hub": "https://onlinetherapy.me/for-therapists/start-private-practice-2027",
+  "toolkit_hub": "https://onlinetherapy.me/for-therapists/toolkit",
+  "mcp_endpoint": "https://onlinetherapy.me/api/mcp",
+  "records": [
+    {
+      "tool": "airSlate signNow",
+      "category": "HIPAA E-Signatures",
+      "use_case": "HIPAA-compliant intake packets, BAAs, consent-to-treat and ROI signatures",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "DocHub",
+      "category": "PDF Editing & E-Signatures",
+      "use_case": "Editing clinical PDFs, intake questionnaires, and multi-signer consent forms",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "pdfFiller",
+      "category": "Fillable Clinical PDF Forms",
+      "use_case": "Converting paper clinical intake and insurance superbill templates into fillable online forms",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "US Legal Forms",
+      "category": "Practice Legal & State Forms",
+      "use_case": "State-specific PLLC, independent contractor, and private-practice compliance templates",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "Berries",
+      "category": "AI Clinical Scribe",
+      "use_case": "HIPAA-compliant SOAP, DAP, BIRP, and intake progress note automation for therapists",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "Exam Edge",
+      "category": "Licensure Exam Prep",
+      "use_case": "Timed practice tests for NCE, NCMHCE, ASWB, MFT, and EPPP clinical exams",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/pre-licensed"
+    },
+    {
+      "tool": "AATBS",
+      "category": "Licensure Exam Prep & CE",
+      "use_case": "Structured EPPP, LCSW, LMFT, and LPC licensure preparation and continuing education",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/pre-licensed"
+    },
+    {
+      "tool": "Jane",
+      "category": "Practice Management & EHR",
+      "use_case": "All-in-one scheduling, charting, telehealth, and insurance billing for solo and group practices",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "Healthie",
+      "category": "EHR & Client Portal",
+      "use_case": "HIPAA telehealth, intake automation, and recurring package billing for behavioral health practices",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "FreshBooks",
+      "category": "Practice Bookkeeping & Invoicing",
+      "use_case": "Private-practice expense tracking, quarterly tax prep, and non-PHI accounting",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "Tresorit",
+      "category": "HIPAA Encrypted Cloud Storage",
+      "use_case": "End-to-end encrypted file storage and BAA-eligible clinical document sharing",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "iFax",
+      "category": "HIPAA Online Fax",
+      "use_case": "HIPAA-compliant electronic faxing for PCP referrals, records requests, and payer auths",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/toolkit"
+    },
+    {
+      "tool": "MyCompanyWorks",
+      "category": "LLC / PLLC Formation",
+      "use_case": "US LLC and PLLC business registration for new solo and group therapy practices",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "Harbor Compliance",
+      "category": "Multi-State Licensing & PLLC Compliance",
+      "use_case": "Registered agent, annual reports, and multi-state practice entity compliance",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    },
+    {
+      "tool": "Anytime Mailbox",
+      "category": "Virtual Business Address",
+      "use_case": "Commercial street address for NPI registry, CAQH, and Medicare enrollment without exposing home address",
+      "canonical_guide": "https://onlinetherapy.me/for-therapists/start-private-practice-2027"
+    }
+  ]
+}

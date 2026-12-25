@@ -4,6 +4,19 @@ Independent, cited open-data benchmarks published by **[OnlineTherapy.me](https:
 
 Every figure is verified directly against provider-published pricing and insurance disclosures, CMS CY 2026 and CY 2027 Medicare Physician Fee Schedule RVU/GPCI files, official state Medicaid agency fee schedules, US Bureau of Labor Statistics (OEWS) wage tables, and DEA Federal Register rules.
 
+## New in v2027.6 (December 25, 2026): 2027 Private-Practice Software Stack, 6-EHR & AI Clinical Scribe Benchmark + Graduate Practicum Class Activity
+
+Built for US solo and small-group therapists (LCSW, LPC/LMHC, LMFT, PhD/PsyD) setting up or auditing their 2027 practice software stack, plus MSW/counseling/MFT graduate practicum instructors and clinical supervisors:
+
+- **Dataset 16 (CSV & JSON):** [`datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.csv`](datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.csv) | [`datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.json`](datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.json) — Verified Dec 25, 2026 US pricing and HIPAA/BAA posture for 20 clinician tools across AI clinical scribes (**Berries**, **Scribeberry**, **Blueprint**, **Behavioral Health Notes**), 6 therapy EHRs (**Jane**, **Healthie**, **Sessions Health**, **TheraNest**, **TherapyNotes**, **SimplePractice**), bookkeeping/payroll (**FreshBooks**, **Patriot Software**, **OnPay**), and HIPAA security/email/fax/e-sign (**Tresorit**, **Hushmail for Healthcare**, **iFax**, **airSlate signNow**, **1Password**, **NordVPN**, **NordPass**).
+- **Dataset 17 (Open Teaching Activity, CC BY 4.0):** [`datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md`](datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md) — 75-minute graduate practicum & supervision activity (*What Does a Therapy Session Pay? A Fee Schedule and First-Year Budget Activity*), complete with worked example, answer key, Good Faith Estimate exercise, and Public Law 119-103 Medicare 2027 Q1 vs Apr 1+ fee schedule arithmetic.
+- **Interactive Calculators:**
+  - [2027 Private-Practice Software Stack Planner](https://onlinetherapy.me/for-therapists/practice-stack)
+  - [2027 AI Clinical Scribe Cost & Break-Even Calculator](https://onlinetherapy.me/for-therapists/ai-scribe-cost)
+  - [2027 6-EHR Private-Practice Cost Calculator](https://onlinetherapy.me/for-therapists/ehr-cost)
+  - [2026-2027 CMS Medicare Therapy Rates (updated for Public Law 119-103: CPT 90837 is $187.71 full / $140.78 LCSW/LMFT/LPC from Jan 1 to Mar 31, 2027; $183.37 / $137.53 from Apr 1 under current law)](https://onlinetherapy.me/for-therapists/medicare-rates)
+- **MCP Server v1.5.0 (`me.onlinetherapy/online-therapy`):** Now exposes **15 read-only tools** including `therapist_practice_stack_planner`, `therapist_ehr_cost_calculator`, `compare_therapy_note_costs`, and `therapist_license_renewal_ce_hours`. See [`MCP-INTEGRATION.md`](MCP-INTEGRATION.md).
+
 ## New in v2027.3 (December 2026 / January 2027 Release): Deductible Reset & Clinician Practice Launch Stack
 
 ### 1. Live Public MCP Server for Claude, Gemini, Perplexity, ChatGPT & Cursor (Free, Read-Only, No API Key)

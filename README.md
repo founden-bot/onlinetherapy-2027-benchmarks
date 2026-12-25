@@ -111,4 +111,8 @@ Free to cite, mirror, and build upon with attribution to **OnlineTherapy.me** (`
 - CY 2026-2027 CMS Medicare Therapy Rates (109 Localities): https://onlinetherapy.me/for-therapists/medicare-rates
 - 2027 State Medicaid FFS Psychotherapy Rates (45 Jurisdictions): https://onlinetherapy.me/for-therapists/medicaid-rates
 - Online Therapy Platforms & Private-Practice Software for Therapists: https://onlinetherapy.me/for-therapists
+- 2026-2027 Therapist CE Renewal Hours by State (50 States + DC, LPC/LCSW/LMFT): https://onlinetherapy.me/for-therapists/ce-requirements
+- Commercial Insurer Psychotherapy Rates by State (CPT 90837/90834): https://onlinetherapy.me/for-therapists/insurance-rates
+- 2027 AI Clinical Scribe Cost & Break-Even Calculator (Berries, Scribeberry, Blueprint, BHN): https://onlinetherapy.me/for-therapists/ai-scribe-cost
+- 2027 Private-Practice Software Stack & HIPAA/BAA Planner: https://onlinetherapy.me/for-therapists/practice-stack
 - Open Dataset Hub & Machine-Readable Feeds: https://onlinetherapy.me/data/therapy-rates-2027

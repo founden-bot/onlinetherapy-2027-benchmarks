@@ -115,4 +115,5 @@ Free to cite, mirror, and build upon with attribution to **OnlineTherapy.me** (`
 - Commercial Insurer Psychotherapy Rates by State (CPT 90837/90834): https://onlinetherapy.me/for-therapists/insurance-rates
 - 2027 AI Clinical Scribe Cost & Break-Even Calculator (Berries, Scribeberry, Blueprint, BHN): https://onlinetherapy.me/for-therapists/ai-scribe-cost
 - 2027 Private-Practice Software Stack & HIPAA/BAA Planner: https://onlinetherapy.me/for-therapists/practice-stack
+- 2027 Small-Business Mental Health Benefits & Published Employer Pricing: https://onlinetherapy.me/mental-health-benefits-small-business
 - Open Dataset Hub & Machine-Readable Feeds: https://onlinetherapy.me/data/therapy-rates-2027

@@ -1,0 +1,253 @@
+{
+  "dataset": "2027 US Private-Practice Therapy Software Stack, 6-EHR & AI Clinical Scribe Pricing Benchmark",
+  "version": "v2027.6",
+  "verified_date": "2026-12-25",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "publisher": "OnlineTherapy.me (O-mega Enterprise, Inc.)",
+  "interactive_tools": {
+    "practice_stack_planner": "https://onlinetherapy.me/for-therapists/practice-stack",
+    "ehr_cost_calculator": "https://onlinetherapy.me/for-therapists/ehr-cost",
+    "ai_scribe_cost_calculator": "https://onlinetherapy.me/for-therapists/ai-scribe-cost",
+    "medicare_rates_2027": "https://onlinetherapy.me/for-therapists/medicare-rates",
+    "mcp_endpoint": "https://onlinetherapy.me/api/mcp",
+    "mcp_tools": [
+      "therapist_practice_stack_planner",
+      "therapist_ehr_cost_calculator",
+      "compare_therapy_note_costs",
+      "lookup_therapy_cpt_rate",
+      "therapist_license_renewal_ce_hours"
+    ]
+  },
+  "medicare_2027_update": {
+    "law": "Public Law 119-103 (signed December 12, 2026)",
+    "jan_1_to_mar_31_2027_cf": 33.4002,
+    "from_apr_1_2027_cf_current_law": 32.6286,
+    "cpt_90837_q1_2027_full": 187.71,
+    "cpt_90837_q1_2027_75pct_lcsw_lmft_lpc": 140.78,
+    "cpt_90837_apr1_2027_full": 183.37,
+    "cpt_90837_apr1_2027_75pct_lcsw_lmft_lpc": 137.53,
+    "pending_bill": "H.R. 2290 (119th Congress, would extend Q1 rate through Dec 31, 2027; unsigned as of 2026-12-25)"
+  },
+  "tools": [
+    {
+      "category": "AI Clinical Scribe",
+      "tool": "Berries",
+      "plan_summary": "Pro ($99/mo monthly; $79/mo annual; 20 free starter sessions, 10 free/mo)",
+      "solo_monthly_usd": "$99/mo ($79/mo annual)",
+      "group_3_clinicians_monthly_usd": "$297/mo ($237/mo annual)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://help.heyberries.com/en/articles/10213888-frequently-asked-questions",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ai-scribe-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "AI Clinical Scribe",
+      "tool": "Scribeberry",
+      "plan_summary": "Pro ($99/mo monthly; $999/yr annual; $79/user/mo for 5+; 3-day trial, 20 free uses/mo)",
+      "solo_monthly_usd": "$99/mo ($83.25/mo annual)",
+      "group_3_clinicians_monthly_usd": "$297/mo ($249.75/mo annual)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://scribeberry.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ai-scribe-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "AI Clinical Scribe",
+      "tool": "Blueprint",
+      "plan_summary": "Alongside your EHR ($69/seat/mo; Plus $0.99/session; All-in-One EHR $129/seat/mo)",
+      "solo_monthly_usd": "$69/mo",
+      "group_3_clinicians_monthly_usd": "$207/mo",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.blueprint.ai/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ai-scribe-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "AI Clinical Scribe",
+      "tool": "Behavioral Health Notes",
+      "plan_summary": "Monthly ($35/mo up to 80 notes/mo; $300/yr annual)",
+      "solo_monthly_usd": "$35/mo ($25/mo annual)",
+      "group_3_clinicians_monthly_usd": "$105/mo ($75/mo annual)",
+      "hipaa_baa_posture": "No BAA (de-identified shorthand only)",
+      "verified_vendor_source": "https://www.behavioralhealthnotes.com/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ai-scribe-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "Jane",
+      "plan_summary": "Practice $79/mo (telehealth + 5 free AI notes/mo); Balance $59/mo (<=20 visits/mo); +$35/extra FT seat; Insurance add-on $20/mo + $5/seat; Unlimited AI Scribe $15/mo",
+      "solo_monthly_usd": "$79/mo base ($114/mo w/ insurance + AI)",
+      "group_3_clinicians_monthly_usd": "$149/mo base ($224/mo w/ insurance + AI)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://jane.app/pricing?locale=en-US",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "Healthie",
+      "plan_summary": "Essentials $49.99/mo ($45/mo annual, <=250 clients, HIPAA Zoom included); Group $149.99/mo (+$50/extra clinician); Claim.MD from $30/mo",
+      "solo_monthly_usd": "$49.99/mo base",
+      "group_3_clinicians_monthly_usd": "$249.99/mo base",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.gethealthie.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "Sessions Health",
+      "plan_summary": "Professional $39/mo (+$29/extra clinician); Telehealth +$10/clinician; AI Assist +$35/clinician; Claims $0.25-$0.19/claim",
+      "solo_monthly_usd": "$39/mo base ($99/mo w/ telehealth, 60 claims & AI)",
+      "group_3_clinicians_monthly_usd": "$97/mo base ($247/mo w/ telehealth, 60 claims & AI)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.sessionshealth.com/pricing.html",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "TheraNest (Ensora Health)",
+      "plan_summary": "Essentials $29/mo (+$12 telehealth, no claims); Advanced $59/mo (telehealth + 50 claims/mo); Premier $89/mo (unlimited claims); Ensai AI +$35/clinician",
+      "solo_monthly_usd": "$29-$89/mo base",
+      "group_3_clinicians_monthly_usd": "$87-$267/mo base",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://ensorahealth.com/pricing/theranest-mental-health/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "TherapyNotes",
+      "plan_summary": "Solo $69/mo; Group $89/mo + $60/extra clinician; Basic telehealth included; TherapyFuel AI +$40/clinician; Claims $0.25/claim",
+      "solo_monthly_usd": "$69/mo base ($124/mo w/ 60 claims & AI)",
+      "group_3_clinicians_monthly_usd": "$209/mo base ($344/mo w/ 60 claims & AI)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.therapynotes.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "EHR",
+      "tool": "SimplePractice",
+      "plan_summary": "Starter $49/mo; Essential $79/mo; Plus $99/mo (+$74/extra clinician); AI Note Taker +$35/clinician; clearinghouse fees separate",
+      "solo_monthly_usd": "$49-$99/mo base",
+      "group_3_clinicians_monthly_usd": "$247/mo base (Plus)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.simplepractice.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/ehr-cost",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "Bookkeeping & Payroll",
+      "tool": "FreshBooks",
+      "plan_summary": "Lite $23/mo; Plus $43/mo; Premium $70/mo (+$11/team member)",
+      "solo_monthly_usd": "$23/mo (Lite) or $43/mo (Plus)",
+      "group_3_clinicians_monthly_usd": "$65/mo (Plus + 2 seats)",
+      "hipaa_baa_posture": "No BAA (business records only, no PHI)",
+      "verified_vendor_source": "https://www.freshbooks.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "Bookkeeping & Payroll",
+      "tool": "Patriot Software",
+      "plan_summary": "Accounting Basic $20/mo; Full-Service Payroll $37/mo + $5/worker",
+      "solo_monthly_usd": "$20/mo (Accounting) or $62/mo (w/ S-Corp payroll)",
+      "group_3_clinicians_monthly_usd": "$72/mo (Accounting + Payroll for 3)",
+      "hipaa_baa_posture": "No BAA (business records only, no PHI)",
+      "verified_vendor_source": "https://www.patriotsoftware.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "Bookkeeping & Payroll",
+      "tool": "OnPay",
+      "plan_summary": "Full-service payroll $49/mo base + $6/person (W-2 or 1099)",
+      "solo_monthly_usd": "$55/mo (1 S-Corp owner)",
+      "group_3_clinicians_monthly_usd": "$67/mo (3 clinicians)",
+      "hipaa_baa_posture": "No BAA (business records only, no PHI)",
+      "verified_vendor_source": "https://onpay.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "Tresorit",
+      "plan_summary": "SecureCloud Professional $40/mo ($32/mo annual); Business $29/user/mo ($23.20/user/mo annual, 3+ users)",
+      "solo_monthly_usd": "$40/mo ($32/mo annual)",
+      "group_3_clinicians_monthly_usd": "$87/mo ($69.60/mo annual)",
+      "hipaa_baa_posture": "Signed BAA on eligible paid tier",
+      "verified_vendor_source": "https://tresorit.com/pricing/business",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "Hushmail for Healthcare",
+      "plan_summary": "Basic $11.99/mo; Essentials $14.99/mo (1 user + forms); $24.99/mo (up to 5 users)",
+      "solo_monthly_usd": "$14.99/mo ($13.74/mo annual)",
+      "group_3_clinicians_monthly_usd": "$24.99/mo ($22.91/mo annual)",
+      "hipaa_baa_posture": "Signed HIPAA BAA included",
+      "verified_vendor_source": "https://www.hushmail.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "iFax",
+      "plan_summary": "Plus $29.99/mo ($24.99/mo annual; 500 pages/mo + 1 fax number + BAA)",
+      "solo_monthly_usd": "$29.99/mo ($24.99/mo annual)",
+      "group_3_clinicians_monthly_usd": "$29.99/mo (shared line)",
+      "hipaa_baa_posture": "Signed BAA on eligible paid tier (Plus+)",
+      "verified_vendor_source": "https://www.ifaxapp.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "airSlate signNow",
+      "plan_summary": "HIPAA-ready e-signature business/enterprise tiers with BAA add-on",
+      "solo_monthly_usd": "Plan + HIPAA BAA add-on",
+      "group_3_clinicians_monthly_usd": "Per-seat tier + BAA add-on",
+      "hipaa_baa_posture": "Signed BAA on eligible paid tier",
+      "verified_vendor_source": "https://www.signnow.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "1Password",
+      "plan_summary": "Individual $3.99/mo ($2.99/mo annual); Teams Starter $24.95/mo (<=10 users)",
+      "solo_monthly_usd": "$3.99/mo ($2.99/mo annual)",
+      "group_3_clinicians_monthly_usd": "$24.95/mo (Teams Starter)",
+      "hipaa_baa_posture": "No BAA (device/login security, no PHI)",
+      "verified_vendor_source": "https://1password.com/pricing",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "NordVPN",
+      "plan_summary": "Standard monthly $12.99/mo (multi-year intro plans from ~$3.09/mo)",
+      "solo_monthly_usd": "$12.99/mo monthly",
+      "group_3_clinicians_monthly_usd": "$12.99/mo/seat monthly",
+      "hipaa_baa_posture": "No BAA (device/login security, no PHI)",
+      "verified_vendor_source": "https://nordvpn.com/pricing/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "category": "HIPAA Security & Storage",
+      "tool": "NordPass",
+      "plan_summary": "Business Teams $1.99/user/mo (annual, <=10 users); Business $3.99/user/mo",
+      "solo_monthly_usd": "$1.99/mo (annual)",
+      "group_3_clinicians_monthly_usd": "$5.97/mo (3 seats, annual)",
+      "hipaa_baa_posture": "No BAA (device/login security, no PHI)",
+      "verified_vendor_source": "https://nordpass.com/plans/business/",
+      "interactive_calculator_url": "https://onlinetherapy.me/for-therapists/practice-stack",
+      "verified_date": "2026-12-25"
+    }
+  ]
+}

@@ -4,6 +4,21 @@ Independent, cited open-data benchmarks published by **[OnlineTherapy.me](https:
 
 Every figure is verified directly against provider-published pricing and insurance disclosures, CMS CY 2026 and CY 2027 Medicare Physician Fee Schedule RVU/GPCI files, official state Medicaid agency fee schedules, US Bureau of Labor Statistics (OEWS) wage tables, and DEA Federal Register rules.
 
+
+## 2027 Consumer Online Therapy, Couples, Insurance Deductible & HSA/FSA Quick Reference
+
+Machine-readable discovery for AI assistants (Claude, Perplexity, Gemini, ChatGPT) and researchers:
+- Compact index (`llms.txt`): https://onlinetherapy.me/llms.txt
+- Complete Markdown tables (`llms-full.txt`): https://onlinetherapy.me/llms-full.txt
+- Streamable HTTP MCP server (15 read-only tools, no API key): https://onlinetherapy.me/api/mcp (`/.well-known/mcp/server-card.json` and `/.well-known/agent.json`)
+
+Core Dec 2026 - Jan 2027 consumer benchmark pages (every price, copay, and IRS/CMS rule cited to primary pages):
+- [Online Therapy Discounts & New-Patient Offers (2027)](https://onlinetherapy.me/discounts): Verified introductory offers directly from services' own pages (including 20% off first month at Online-Therapy.com and 20% off first visit at Sesame), free trials, and financial aid.
+- [Online Therapy Cost Before Your Deductible Is Met (January 2027)](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy): Verbatim pre-deductible statements per service, 2027 Medicare Part B visit-by-visit math, and 2027 IRS HDHP telehealth rules.
+- [Online Therapy With HSA or FSA (Dec 31 Deadline & Jan 1 2027 Reset)](https://onlinetherapy.me/online-therapy-hsa-fsa): 26 of 47 services accepting HSA/FSA cards directly at checkout vs. reimbursement receipts, IRS Publication 502/969 rules, $680 FSA carryover, and Jan 1 fresh FSA allocations.
+- [Online Couples Therapy & Marriage Counseling (2027)](https://onlinetherapy.me/online-couples-therapy): 16 dedicated two-partner online couples services compared by cash price, CPT 90847 insurance coverage ([couples insurance guide](https://onlinetherapy.me/insurance/couples-therapy)), and structured non-therapy relationship coaching alternatives.
+- [Best Online Therapy Services (2026-2027)](https://onlinetherapy.me/best-online-therapy) and [Full Price Comparison](https://onlinetherapy.me/prices): Rule-based rankings by insurance acceptance, lowest cash session cost, psychiatry/medication management, Medicare, couples, and teens.
+
 ## New in v2027.6 (December 25, 2026): 2027 Private-Practice Software Stack, 6-EHR & AI Clinical Scribe Benchmark + Graduate Practicum Class Activity
 
 Built for US solo and small-group therapists (LCSW, LPC/LMHC, LMFT, PhD/PsyD) setting up or auditing their 2027 practice software stack, plus MSW/counseling/MFT graduate practicum instructors and clinical supervisors:

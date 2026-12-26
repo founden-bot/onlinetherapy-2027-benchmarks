@@ -65,3 +65,20 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 - [2027 6-EHR Private Practice Cost Calculator](https://onlinetherapy.me/for-therapists/ehr-cost)
 - [2026-2027 CMS Medicare & 45-State Medicaid Therapy Reimbursement Rates](https://onlinetherapy.me/for-therapists/medicare-rates)
 - [Open Datasets & GitHub Pages DataCatalog (v2027.6)](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/)
+
+
+### New Tool (v2027.7): `get_2027_cost_cards_and_qa`
+
+Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards (with 1200x630 landscape and 1000x1500 vertical PNG URLs) plus 16 cited New Year 2027 patient Q&A evidence items covering insured copays vs. self-pay rates, January 2027 deductible resets, HSA/FSA card acceptance (26 of 47 stated platforms), online psychiatry costs, couples therapy (CPT 90847), cheapest verified cash therapy, CY 2027 Medicare Part B & Medicaid, and major insurer networks.
+
+```json
+{
+  "jsonrpc": "2.0",
+  "id": 1,
+  "method": "tools/call",
+  "params": {
+    "name": "get_2027_cost_cards_and_qa",
+    "arguments": { "topic": "deductible" }
+  }
+}
+```

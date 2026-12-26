@@ -141,7 +141,7 @@
           <button type="button" class="chip active" data-freq="4">4x/mes (semanal)</button>
         </span>
       </div>
-      <div id="bench"></div>
+      <div id="rate-note"></div>
     </div>
 
     <div class="verdict">
@@ -158,6 +158,7 @@
     </div>
 
     <p id="verdict-line" style="margin:12px 0 0;font-size:13px;font-weight:600;color:var(--ink);"></p>
+    <p id="bench" style="margin:6px 0 0;font-size:12px;color:var(--muted);"></p>
 
     <div class="tbl-wrap">
       <table>
@@ -204,111 +205,115 @@ const stEl = document.getElementById("st");
 const careEl = document.getElementById("care");
 const dedEl = document.getElementById("ded");
 const copayEl = document.getElementById("copay");
-
-DATA.states.forEach((s) => {
-  const o = document.createElement("option");
-  o.value = s.stateCode;
-  o.textContent = s.stateName + " (" + s.stateCode + ")";
-  stEl.appendChild(o);
-});
-
-const initState = (params.get("state") || "CA").toUpperCase();
-stEl.value = DATA.states.some((s) => s.stateCode === initState) ? initState : "CA";
-const initCare = params.get("care") || "anxiety";
-if (["anxiety", "couples", "teen", "psychiatry", "adhd"].includes(initCare)) careEl.value = initCare;
-if (params.get("ded") !== null && !isNaN(Number(params.get("ded")))) dedEl.value = Math.max(0, Math.min(10000, Number(params.get("ded"))));
-if (params.get("copay") !== null && !isNaN(Number(params.get("copay")))) copayEl.value = Math.max(0, Math.min(250, Number(params.get("copay"))));
 let freq = [1, 2, 4].includes(Number(params.get("freq"))) ? Number(params.get("freq")) : 4;
+
+const stateKeys = Object.keys(DATA.states).sort((a, b) => DATA.states[a].stateName.localeCompare(DATA.states[b].stateName));
+const initState = (params.get("state") || "CA").toUpperCase();
+for (const k of stateKeys) {
+  const o = document.createElement("option");
+  o.value = k;
+  o.textContent = DATA.states[k].stateName + " (" + k + ")";
+  if (k === (DATA.states[initState] ? initState : "CA")) o.selected = true;
+  stEl.appendChild(o);
+}
+const initCare = (params.get("care") || "").toLowerCase();
+if (["anxiety", "couples", "teen", "psychiatry", "adhd"].includes(initCare)) careEl.value = initCare;
+if (params.has("ded") && Number.isFinite(Number(params.get("ded")))) dedEl.value = Math.max(0, Math.min(10000, Number(params.get("ded"))));
+if (params.has("copay") && Number.isFinite(Number(params.get("copay")))) copayEl.value = Math.max(0, Math.min(250, Number(params.get("copay"))));
 
 const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
 
-function cashSixMonth(o, f) {
-  if (o.monthlyUsd != null) return o.monthlyUsd * 6;
-  if (o.perSessionUsd != null) return o.perSessionUsd * f * 6;
-  return 99999;
+function cashEst(opt, spm) {
+  const totalSessions = spm * 6;
+  if (opt.firstVisitUsd != null && opt.followupUsd != null) {
+    const m1 = opt.firstVisitUsd + Math.max(0, spm - 1) * opt.followupUsd;
+    const ml = opt.followupUsd * spm;
+    return { six: opt.firstVisitUsd + Math.max(0, totalSessions - 1) * opt.followupUsd, m: (i) => i === 1 ? m1 : ml };
+  }
+  if (opt.perVisitUsd != null) {
+    const mc = opt.perVisitUsd * spm;
+    return { six: mc * 6, m: () => mc };
+  }
+  return { six: opt.monthlyUsdAt4 * 6, m: () => opt.monthlyUsdAt4 };
 }
 
 function render() {
   const st = stEl.value;
   const care = careEl.value;
-  const ded = Math.max(0, Number(dedEl.value) || 0);
-  const copay = Math.max(0, Number(copayEl.value) || 0);
-  const sr = DATA.states.find((s) => s.stateCode === st) || DATA.states[0];
+  const ded = Math.max(0, Math.min(10000, Number(dedEl.value) || 0));
+  const copay = Math.max(0, Math.min(250, Number(copayEl.value) || 0));
+  const sr = DATA.states[st];
+  const rate = sr.contractedRateUsd;
 
   document.querySelectorAll("#ded-presets .chip").forEach((b) => b.classList.toggle("active", Number(b.dataset.ded) === ded));
   document.querySelectorAll("#copay-presets .chip").forEach((b) => b.classList.toggle("active", Number(b.dataset.copay) === copay));
   document.querySelectorAll("#freq-presets .chip").forEach((b) => b.classList.toggle("active", Number(b.dataset.freq) === freq));
 
-  const contracted = care === "psychiatry" || care === "adhd"
-    ? Math.round((sr.contracted45Usd || 135) * 1.35)
-    : (sr.contracted45Usd || 135);
-
-  let remDed = ded;
-  let insCum = 0;
-  let metVisit = null;
-  const insMonthly = [];
-  let visitNum = 0;
-  for (let m = 0; m < 6; m++) {
-    let mCost = 0;
-    for (let v = 0; v < freq; v++) {
-      visitNum++;
-      if (remDed > 0) {
-        const toward = Math.min(remDed, contracted);
-        remDed -= toward;
-        mCost += toward;
-        if (remDed <= 0 && metVisit === null) metVisit = visitNum;
-      } else {
-        mCost += copay;
-      }
-    }
-    insCum += mCost;
-    insMonthly.push({ month: MONTHS[m], visits: freq, mCost, insCum });
-  }
+  document.getElementById("rate-note").innerHTML =
+    "Tarifa en red estimada (45 min) en " + sr.stateName + ": <strong>" + fmt(rate) + "/sesión</strong>";
 
   const cashList = DATA.cashOptions
-    .filter((o) => o.careTypes.includes(care))
-    .map((o) => ({ o, six: cashSixMonth(o, freq) }))
+    .filter((o) => o.care === care)
+    .map((o) => { const e = cashEst(o, freq); return { o, six: e.six, m: e.m }; })
     .sort((a, b) => a.six - b.six);
+  const bestCash = cashList[0] || null;
 
-  const bestCash = cashList[0];
+  let rem = ded, insCum = 0, cashCum = 0, cleared = rem === 0 ? 0 : null;
+  const tbody = document.getElementById("rows");
+  tbody.innerHTML = "";
+  for (let m = 1; m <= 6; m++) {
+    let insM = 0;
+    for (let s = 0; s < freq; s++) {
+      if (rem > 0) {
+        if (rem >= rate) { insM += rate; rem -= rate; }
+        else { insM += Math.min(rate, rem + copay); rem = 0; if (cleared === null) cleared = m; }
+      } else {
+        insM += copay;
+      }
+      if (rem === 0 && cleared === null) cleared = m;
+    }
+    insCum += insM;
+    const cm = bestCash ? bestCash.m(m) : 0;
+    cashCum += cm;
+    const tr = document.createElement("tr");
+    tr.innerHTML =
+      "<td>" + MONTHS[m - 1] + "</td>" +
+      "<td>" + freq + "</td>" +
+      "<td>" + fmt(insM) + "</td>" +
+      "<td>" + fmt(insCum) + "</td>" +
+      "<td>" + (bestCash ? fmt(cashCum) : "N/D") + "</td>";
+    tbody.appendChild(tr);
+  }
+
   const cashSix = bestCash ? bestCash.six : 0;
-  const cashPerMo = cashSix / 6;
-  const cashWins = bestCash && cashSix < insCum;
+  const cashWins = Boolean(bestCash && cashSix < insCum);
+  const diff = Math.abs(insCum - cashSix);
 
   document.getElementById("ins-total").textContent = fmt(insCum);
   document.getElementById("ins-sub").textContent =
-    "Tarifa en red estimada en " + sr.stateName + ": " + fmt(contracted) + "/sesión. " +
-    (ded === 0 ? "Sin deducible pendiente: solo copago desde la visita 1." : metVisit ? "Cumple deducible en la visita #" + metVisit + "." : "El deducible no se completa en 6 meses (quedan " + fmt(remDed) + ").");
+    ded === 0
+      ? "Sin deducible pendiente: solo copago de " + fmt(copay) + " desde la visita 1."
+      : cleared
+        ? "Cumple su deducible en el mes " + cleared + " y luego paga " + fmt(copay) + " de copago."
+        : "El deducible no se completa en 6 meses (quedan " + fmt(rem) + " pendientes).";
 
   document.getElementById("cash-total").textContent = bestCash ? fmt(cashSix) : "N/D";
   document.getElementById("cash-sub").textContent = bestCash
-    ? bestCash.o.name + " (~" + fmt(cashPerMo) + "/mes; " + bestCash.o.priceBasis + "). No cuenta hacia su deducible."
-    : "No hay precio directo publicado para esta categoría.";
+    ? bestCash.o.name + " (~" + fmt(cashSix / 6) + "/mes). No abona al deducible del seguro."
+    : "Compare las opciones de pago directo abajo.";
 
   document.getElementById("ins-box").classList.toggle("win", !cashWins);
-  document.getElementById("cash-box").classList.toggle("win", Boolean(cashWins));
+  document.getElementById("cash-box").classList.toggle("win", cashWins);
 
-  const diff = Math.abs(insCum - cashSix);
-  document.getElementById("verdict-line").textContent = cashWins
-    ? "En 6 meses en " + sr.stateName + ", el pago directo (" + bestCash.o.name + ") ahorra unos " + fmt(diff) + " frente a pagar su deducible de " + fmt(ded) + " con seguro."
-    : "En 6 meses en " + sr.stateName + ", usar su seguro dentro de la red ahorra unos " + fmt(diff) + " frente al pago directo y además abona a su deducible anual.";
-
-  const tbody = document.getElementById("rows");
-  tbody.innerHTML = "";
-  insMonthly.forEach((row, idx) => {
-    const tr = document.createElement("tr");
-    tr.innerHTML =
-      "<td>" + row.month + "</td>" +
-      "<td>" + row.visits + "</td>" +
-      "<td>" + fmt(row.mCost) + "</td>" +
-      "<td>" + fmt(row.insCum) + "</td>" +
-      "<td>" + fmt(cashPerMo * (idx + 1)) + "</td>";
-    tbody.appendChild(tr);
-  });
+  document.getElementById("verdict-line").textContent = !bestCash
+    ? "En 6 meses en " + sr.stateName + ", el gasto estimado dentro de la red es " + fmt(insCum) + "."
+    : cashWins
+      ? "En 6 meses en " + sr.stateName + ", el pago directo (" + bestCash.o.name + ") ahorra unos " + fmt(diff) + " frente a pagar su deducible de " + fmt(ded) + " con seguro."
+      : "En 6 meses en " + sr.stateName + ", usar su seguro dentro de la red ahorra unos " + fmt(diff) + " frente al pago directo y además abona a su deducible anual.";
 
   const bParts = [];
-  if (sr.medicare90837Usd) bParts.push("Medicare 2027 CPT 90837 (" + sr.stateCode + "): $" + sr.medicare90837Usd.toFixed(2));
-  if (sr.medicaid90837Usd) bParts.push((sr.medicaidProgram || "Medicaid estatal") + " 90837: $" + sr.medicaid90837Usd.toFixed(2));
+  if (sr.medicare90837Usd) bParts.push("Medicare CMS 2027 (60 min, CPT 90837) en " + sr.stateName + ": $" + sr.medicare90837Usd.toFixed(2) + " (20% tras deducible Parte B de $" + DATA.partBDeductibleUsd + ")");
+  if (sr.medicaid90837Usd) bParts.push((sr.medicaidProgram || "Medicaid estatal") + " CPT 90837: $" + sr.medicaid90837Usd.toFixed(2));
   document.getElementById("bench").textContent = bParts.join(" · ");
 
   const insList = DATA.insuredOptions.filter((o) => o.careTypes.includes(care));

@@ -1,5 +1,14 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## New in v2027.8: 2027 US Online Therapy Pricing & Insurance Coverage Open Answer Dataset (CC BY 4.0)
+
+- **Canonical Dataset Hub:** https://onlinetherapy.me/data/therapy-pricing-insurance-2027
+- **152 US Services Pricing CSV:** [`2027-consumer-pricing-insurance/providers-2027.csv`](2027-consumer-pricing-insurance/providers-2027.csv) (live: https://onlinetherapy.me/data/therapy-pricing-insurance-2027/providers.csv)
+- **10 Major Insurance Plans Matrix CSV:** [`2027-consumer-pricing-insurance/insurance-coverage-2027.csv`](2027-consumer-pricing-insurance/insurance-coverage-2027.csv) (live: https://onlinetherapy.me/data/therapy-pricing-insurance-2027/insurance-coverage.csv)
+- **24 Verifiable 2027 Consumer Q&As + Matrices (JSON):** [`2027-consumer-pricing-insurance/answers-2027.json`](2027-consumer-pricing-insurance/answers-2027.json) (live: https://onlinetherapy.me/data/therapy-pricing-insurance-2027/answers.json)
+- **LLM-Ready Fact Sheet (Markdown):** [`2027-consumer-pricing-insurance/answers-2027.md`](2027-consumer-pricing-insurance/answers-2027.md) (live: https://onlinetherapy.me/data/therapy-pricing-insurance-2027/answers.md)
+
+
 Independent, cited open-data benchmarks published by **[OnlineTherapy.me](https://onlinetherapy.me)** (O-mega Enterprise, Inc.) under **Creative Commons Attribution 4.0 (CC BY 4.0)**.
 
 Every figure is verified directly against provider-published pricing and insurance disclosures, CMS CY 2026 and CY 2027 Medicare Physician Fee Schedule RVU/GPCI files, official state Medicaid agency fee schedules, US Bureau of Labor Statistics (OEWS) wage tables, and DEA Federal Register rules.

@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>2027 US Online Therapy Deductible & Out-of-Pocket Cost Calculator (CC BY 4.0) | OnlineTherapy.me</title>
+<meta name="description" content="Free 51-state interactive 2027 online therapy insurance deductible vs. self-pay 6-month cost calculator powered by OnlineTherapy.me open data (CC BY 4.0)." />
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #475569;
+    --border: #e2e8f0;
+    --primary: #1d4ed8;
+    --primary-soft: #eff6ff;
+    --radius: 12px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 28px 16px 48px; }
+  .hero { margin-bottom: 20px; }
+  .eyebrow { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+  h1 { margin: 0 0 8px; font-size: clamp(22px, 4vw, 32px); line-height: 1.15; letter-spacing: -.02em; }
+  h2 { margin: 0 0 6px; font-size: 17px; line-height: 1.25; }
+  h3 { margin: 0 0 8px; font-size: 14px; }
+  .lede { margin: 0; font-size: 15px; color: var(--muted); max-width: 66ch; }
+  .hero-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; }
+  .embed-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+  .embed-brand { font-size: 12px; font-weight: 600; color: var(--muted); text-decoration: none; }
+  .embed-brand:hover { color: var(--primary); text-decoration: underline; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  label { display: block; font-size: 12px; font-weight: 600; margin-bottom: 4px; color: var(--ink); }
+  select, input[type=number] {
+    width: 100%; height: 38px; border: 1px solid var(--border); border-radius: 8px;
+    padding: 0 10px; font-size: 14px; color: var(--ink); background: #fff;
+  }
+  .presets { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+  .chip {
+    border: 1px solid var(--border); background: #fff; color: var(--ink); border-radius: 6px;
+    padding: 4px 8px; font-size: 11px; font-weight: 600; cursor: pointer;
+  }
+  .chip.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+  .bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); }
+  .verdict { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 14px; }
+  .box { border: 1px solid var(--border); border-radius: 10px; padding: 14px; background: #f8fafc; }
+  .box.win { border-color: var(--primary); background: var(--primary-soft); }
+  .box-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0; }
+  .box-num { font-size: 26px; font-weight: 700; margin: 4px 0; font-variant-numeric: tabular-nums; }
+  .box-sub { font-size: 12px; color: var(--muted); margin: 0; }
+  .tbl-wrap { overflow-x: auto; margin-top: 14px; border: 1px solid var(--border); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; min-width: 420px; }
+  th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+  th:first-child, td:first-child { text-align: left; }
+  thead th { background: #f8fafc; color: var(--muted); font-weight: 600; }
+  tbody tr:last-child td { border-bottom: none; }
+  .bench { margin-top: 12px; font-size: 12px; color: var(--muted); background: #f8fafc; border-radius: 8px; padding: 10px 12px; }
+  .list { list-style: none; margin: 10px 0 0; padding: 0; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .list li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--border); background: #fff; }
+  .list li:last-child { border-bottom: none; }
+  .p-name { font-weight: 700; font-size: 14px; }
+  .tag { display: inline-block; font-size: 10px; font-weight: 600; padding: 2px 6px; border-radius: 4px; background: #f1f5f9; color: var(--muted); margin-left: 6px; vertical-align: middle; }
+  .p-price { font-size: 12px; font-weight: 600; margin: 2px 0 0; }
+  .p-detail { font-size: 12px; color: var(--muted); margin: 2px 0 0; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    background: var(--primary); color: #fff; text-decoration: none; border: none;
+    border-radius: 8px; padding: 8px 13px; font-size: 12px; font-weight: 600; cursor: pointer; white-space: nowrap;
+  }
+  .btn:hover { opacity: .92; }
+  .btn-outline {
+    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    background: #fff; color: var(--ink); text-decoration: none; border: 1px solid var(--border);
+    border-radius: 8px; padding: 7px 12px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .btn-outline:hover { border-color: var(--primary); }
+  .cta-strip {
+    margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    background: var(--primary-soft); border: 1px solid #bfdbfe; border-radius: 10px; padding: 12px 14px;
+  }
+  .cta-strip p { margin: 0; font-size: 13px; }
+  .embed-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; margin-top: 10px; }
+  code { flex: 1 1 260px; display: block; background: #f8fafc; border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 11px; overflow-x: auto; word-break: break-all; }
+  .muted { font-size: 13px; color: var(--muted); margin: 0; }
+  .foot { font-size: 12px; color: var(--muted); padding: 4px 2px; }
+  .foot a { color: var(--primary); }
+  .disc { font-size: 11px; color: #64748b; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  
+    <header class="hero">
+      <p class="eyebrow">OPEN 2027 HEALTHCARE PRICING TOOL &middot; CC BY 4.0</p>
+      <h1>2027 Therapy Deductible Reset vs. Self-Pay Calculator</h1>
+      <p class="lede">Compare what 6 months of online therapy or psychiatry actually costs before your 2027 insurance deductible is met versus paying cash, using 51-state insurer transparency rates and 2027 CMS Medicare schedules.</p>
+      <div class="hero-links">
+        <a class="btn-outline" href="https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy?utm_source=ghpages&utm_medium=interactive_tool&utm_campaign=jan2027_calc" target="_blank" rel="noopener">Read full 2027 deductible guide &rarr;</a>
+        <a class="btn-outline" href="./">Browse all 30 open CSV/JSON datasets</a>
+      </div>
+    </header>
+    
+  <section class="card" aria-label="2027 Therapy Cost Calculator">
+    
+    <div class="grid">
+      <div>
+        <label for="st">Your state</label>
+        <select id="st"></select>
+      </div>
+      <div>
+        <label for="care">Type of care</label>
+        <select id="care">
+          <option value="anxiety">Individual therapy</option>
+          <option value="couples">Couples therapy</option>
+          <option value="teen">Teen therapy</option>
+          <option value="psychiatry">Online psychiatry</option>
+          <option value="adhd">ADHD evaluation</option>
+        </select>
+      </div>
+      <div>
+        <label for="ded">Remaining 2027 deductible ($)</label>
+        <input id="ded" type="number" min="0" max="10000" step="50" value="1750" />
+        <div class="presets" id="ded-presets">
+          <button type="button" class="chip" data-ded="0">$0</button>
+          <button type="button" class="chip" data-ded="500">$500</button>
+          <button type="button" class="chip active" data-ded="1750">$1,750</button>
+          <button type="button" class="chip" data-ded="3500">$3,500</button>
+        </div>
+      </div>
+      <div>
+        <label for="copay">Copay after deductible ($)</label>
+        <input id="copay" type="number" min="0" max="250" step="5" value="25" />
+        <div class="presets" id="copay-presets">
+          <button type="button" class="chip" data-copay="0">$0</button>
+          <button type="button" class="chip" data-copay="15">$15</button>
+          <button type="button" class="chip active" data-copay="25">$25</button>
+          <button type="button" class="chip" data-copay="40">$40</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="bar">
+      <div class="presets" id="freq-presets">
+        <span style="font-weight:600;color:var(--ink);margin-right:4px;">Visits / month:</span>
+        <button type="button" class="chip" data-freq="1">1x / mo</button>
+        <button type="button" class="chip" data-freq="2">2x / mo</button>
+        <button type="button" class="chip active" data-freq="4">4x / mo (weekly)</button>
+      </div>
+      <div id="rate-note"></div>
+    </div>
+
+    <div class="verdict">
+      <div class="box" id="box-ins">
+        <p class="box-label">With insurance (6 months)</p>
+        <p class="box-num" id="ins-total">$0</p>
+        <p class="box-sub" id="ins-sub"></p>
+      </div>
+      <div class="box" id="box-cash">
+        <p class="box-label">Lowest-cost self-pay (6 months)</p>
+        <p class="box-num" id="cash-total">$0</p>
+        <p class="box-sub" id="cash-sub"></p>
+      </div>
+    </div>
+
+    <div class="bench" id="bench"></div>
+
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Insurance / mo</th>
+            <th>Insurance total</th>
+            <th>Deductible left</th>
+            <th>Best self-pay total</th>
+          </tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+
+    <div style="margin-top:16px;">
+      <h3 id="list-title">Matched 2027 options</h3>
+      <ul class="list" id="providers"></ul>
+    </div>
+
+    <div class="cta-strip">
+      <p><strong>Comparing over a few days?</strong> Open your personalized side-by-side shortlist and email yourself a January 1 benefits reminder.</p>
+      <a id="shortlist-cta" class="btn" href="https://onlinetherapy.me/shortlist" target="_blank" rel="noopener">Save &amp; email shortlist &rarr;</a>
+    </div>
+  </section>
+
+  
+    <section class="card embed-box" id="embed">
+      <h2>Embed this free 2027 calculator on your HR, college wellness, or resource page</h2>
+      <p class="muted">Free under CC BY 4.0. Zero cookies, zero trackers, responsive down to 300px, and updated from primary 2027 insurer and CMS sources.</p>
+      <div class="embed-row">
+        <code id="embed-code">&lt;iframe src="https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget.html" title="2027 Online Therapy Deductible &amp; Out-of-Pocket Cost Calculator (OnlineTherapy.me)" width="100%" height="680" style="border:1px solid #e2e8f0;border-radius:12px;" loading="lazy"&gt;&lt;/iframe&gt;</code>
+        <button type="button" id="copy-embed" class="btn-outline">Copy iframe</button>
+      </div>
+    </section>
+    
+  
+    <footer class="foot">
+      <p>Data compiled from primary insurer transparency files, 2027 CMS Medicare fee schedules, verified state Medicaid schedules, and provider pricing pages (checked 2026-12-01). Published under CC BY 4.0 by <a href="https://onlinetherapy.me/?utm_source=ghpages&utm_medium=interactive_tool&utm_campaign=jan2027_calc" target="_blank" rel="noopener">OnlineTherapy.me</a>.</p>
+      <p class="disc">Some links on OnlineTherapy.me are from partners. We may earn a commission if you click one. Informational only, not medical or insurance advice. If you are in crisis, call or text 988.</p>
+    </footer>
+    
+</main>
+<script>
+const DATA = {"year":2027,"checkedAt":"2026-12-01","partBDeductibleUsd":292,"nationalUsualLowUsd":71,"nationalUsualHighUsd":123,"states":{"AL":{"state":"AL","stateName":"Alabama","contractedRateUsd":96,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Alabama, UnitedHealthcare)","medicare90837Usd":180.76,"medicaid90837Usd":64.06,"medicaidProgram":"Alabama Medicaid"},"AK":{"state":"AK","stateName":"Alaska","contractedRateUsd":189,"rateSourceLabel":"Insurer transparency median (Premera Blue Cross, UnitedHealthcare)","medicare90837Usd":255.9,"medicaid90837Usd":150.79,"medicaidProgram":"Alaska Medicaid"},"AZ":{"state":"AZ","stateName":"Arizona","contractedRateUsd":74,"rateSourceLabel":"Insurer transparency median (Blue Cross Blue Shield of Arizona, UnitedHealthcare)","medicare90837Usd":185.56,"medicaid90837Usd":129.15,"medicaidProgram":"AHCCCS"},"AR":{"state":"AR","stateName":"Arkansas","contractedRateUsd":71,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":179.51,"medicaid90837Usd":115.1,"medicaidProgram":"Arkansas Medicaid"},"CA":{"state":"CA","stateName":"California","contractedRateUsd":92,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":202.86,"medicaid90837Usd":131.97,"medicaidProgram":"Medi-Cal"},"CO":{"state":"CO","stateName":"Colorado","contractedRateUsd":80,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":193.72,"medicaid90837Usd":130.45,"medicaidProgram":"Colorado Medicaid"},"CT":{"state":"CT","stateName":"Connecticut","contractedRateUsd":89,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":193.53,"medicaid90837Usd":null,"medicaidProgram":null},"DE":{"state":"DE","stateName":"Delaware","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":186.67,"medicaid90837Usd":null,"medicaidProgram":"Delaware Medicaid"},"DC":{"state":"DC","stateName":"District of Columbia","contractedRateUsd":84,"rateSourceLabel":"Insurer transparency median (CareFirst BlueCross BlueShield, UnitedHealthcare)","medicare90837Usd":203.42,"medicaid90837Usd":null,"medicaidProgram":"DC Medicaid"},"FL":{"state":"FL","stateName":"Florida","contractedRateUsd":79,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare, Florida Blue)","medicare90837Usd":189.38,"medicaid90837Usd":129.89,"medicaidProgram":"Florida Medicaid"},"GA":{"state":"GA","stateName":"Georgia","contractedRateUsd":76,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":186.54,"medicaid90837Usd":144.96,"medicaidProgram":"Georgia Medicaid"},"HI":{"state":"HI","stateName":"Hawaii","contractedRateUsd":92,"rateSourceLabel":"Insurer transparency median (Blue Cross Blue Shield of Hawaii (HMSA), UnitedHealthcare)","medicare90837Usd":194.37,"medicaid90837Usd":135.59,"medicaidProgram":"Hawaii Medicaid"},"ID":{"state":"ID","stateName":"Idaho","contractedRateUsd":93,"rateSourceLabel":"Insurer transparency median (Blue Cross of Idaho, Regence)","medicare90837Usd":183.59,"medicaid90837Usd":129.38,"medicaidProgram":"Idaho Medicaid"},"IL":{"state":"IL","stateName":"Illinois","contractedRateUsd":85,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Illinois, UnitedHealthcare)","medicare90837Usd":186.56,"medicaid90837Usd":198.32,"medicaidProgram":"Illinois Medicaid"},"IN":{"state":"IN","stateName":"Indiana","contractedRateUsd":83,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":183.54,"medicaid90837Usd":112.72,"medicaidProgram":"Indiana Medicaid"},"IA":{"state":"IA","stateName":"Iowa","contractedRateUsd":97,"rateSourceLabel":"Insurer transparency median (Wellmark Blue Cross and Blue Shield, UnitedHealthcare)","medicare90837Usd":182.61,"medicaid90837Usd":118.97,"medicaidProgram":"Iowa Medicaid"},"KS":{"state":"KS","stateName":"Kansas","contractedRateUsd":80,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Kansas, UnitedHealthcare)","medicare90837Usd":181.86,"medicaid90837Usd":115.63,"medicaidProgram":"Kansas Medicaid"},"KY":{"state":"KY","stateName":"Kentucky","contractedRateUsd":70,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":182.11,"medicaid90837Usd":97.5,"medicaidProgram":"Kentucky Medicaid"},"LA":{"state":"LA","stateName":"Louisiana","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Louisiana, UnitedHealthcare)","medicare90837Usd":183.24,"medicaid90837Usd":88.1,"medicaidProgram":"Louisiana Medicaid"},"ME":{"state":"ME","stateName":"Maine","contractedRateUsd":82,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":184.58,"medicaid90837Usd":null,"medicaidProgram":null},"MD":{"state":"MD","stateName":"Maryland","contractedRateUsd":82,"rateSourceLabel":"Insurer transparency median (CareFirst BlueCross BlueShield, UnitedHealthcare)","medicare90837Usd":195.27,"medicaid90837Usd":101.07,"medicaidProgram":"Maryland Medicaid"},"MA":{"state":"MA","stateName":"Massachusetts","contractedRateUsd":99,"rateSourceLabel":"Insurer transparency median (Blue Cross Blue Shield of Massachusetts, UnitedHealthcare)","medicare90837Usd":197.76,"medicaid90837Usd":125.69,"medicaidProgram":"MassHealth"},"MI":{"state":"MI","stateName":"Michigan","contractedRateUsd":105,"rateSourceLabel":"Insurer transparency median (Blue Cross Blue Shield of Michigan, UnitedHealthcare)","medicare90837Usd":184.02,"medicaid90837Usd":95.85,"medicaidProgram":"Michigan Medicaid"},"MN":{"state":"MN","stateName":"Minnesota","contractedRateUsd":113,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Minnesota, UnitedHealthcare)","medicare90837Usd":189.07,"medicaid90837Usd":131.38,"medicaidProgram":"Minnesota Medicaid"},"MS":{"state":"MS","stateName":"Mississippi","contractedRateUsd":99,"rateSourceLabel":"Insurer transparency median (Blue Cross & Blue Shield of Mississippi, UnitedHealthcare)","medicare90837Usd":180.25,"medicaid90837Usd":null,"medicaidProgram":null},"MO":{"state":"MO","stateName":"Missouri","contractedRateUsd":68,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":183.04,"medicaid90837Usd":112.26,"medicaidProgram":"MO HealthNet"},"MT":{"state":"MT","stateName":"Montana","contractedRateUsd":97,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Montana, UnitedHealthcare)","medicare90837Usd":187.72,"medicaid90837Usd":null,"medicaidProgram":"Montana Medicaid"},"NE":{"state":"NE","stateName":"Nebraska","contractedRateUsd":112,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Nebraska, UnitedHealthcare)","medicare90837Usd":183.41,"medicaid90837Usd":187.33,"medicaidProgram":"Nebraska Medicaid"},"NV":{"state":"NV","stateName":"Nevada","contractedRateUsd":80,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":187.7,"medicaid90837Usd":108.15,"medicaidProgram":"Nevada Medicaid"},"NH":{"state":"NH","stateName":"New Hampshire","contractedRateUsd":89,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare, Anthem)","medicare90837Usd":190.27,"medicaid90837Usd":118.38,"medicaidProgram":"New Hampshire Medicaid"},"NJ":{"state":"NJ","stateName":"New Jersey","contractedRateUsd":90,"rateSourceLabel":"Insurer transparency median (Horizon Blue Cross Blue Shield, UnitedHealthcare)","medicare90837Usd":200.61,"medicaid90837Usd":null,"medicaidProgram":"NJ FamilyCare"},"NM":{"state":"NM","stateName":"New Mexico","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of New Mexico, UnitedHealthcare)","medicare90837Usd":183.76,"medicaid90837Usd":220.66,"medicaidProgram":"New Mexico Medicaid"},"NY":{"state":"NY","stateName":"New York","contractedRateUsd":99,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":200.12,"medicaid90837Usd":145.02,"medicaidProgram":"New York Medicaid"},"NC":{"state":"NC","stateName":"North Carolina","contractedRateUsd":90,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of North Carolina, UnitedHealthcare)","medicare90837Usd":184.12,"medicaid90837Usd":108.02,"medicaidProgram":"NC Medicaid"},"ND":{"state":"ND","stateName":"North Dakota","contractedRateUsd":90,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":187.24,"medicaid90837Usd":187.37,"medicaidProgram":"North Dakota Medicaid"},"OH":{"state":"OH","stateName":"Ohio","contractedRateUsd":79,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare, Anthem)","medicare90837Usd":183.04,"medicaid90837Usd":92.28,"medicaidProgram":"Ohio Medicaid"},"OK":{"state":"OK","stateName":"Oklahoma","contractedRateUsd":74,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Oklahoma, UnitedHealthcare)","medicare90837Usd":181.77,"medicaid90837Usd":152.21,"medicaidProgram":"SoonerCare"},"OR":{"state":"OR","stateName":"Oregon","contractedRateUsd":127,"rateSourceLabel":"Insurer transparency median (Regence, UnitedHealthcare)","medicare90837Usd":192.21,"medicaid90837Usd":184.66,"medicaidProgram":"Oregon Medicaid"},"PA":{"state":"PA","stateName":"Pennsylvania","contractedRateUsd":104,"rateSourceLabel":"Insurer transparency median (Capital Blue Cross, UnitedHealthcare)","medicare90837Usd":186.84,"medicaid90837Usd":null,"medicaidProgram":"Pennsylvania Medicaid"},"RI":{"state":"RI","stateName":"Rhode Island","contractedRateUsd":79,"rateSourceLabel":"Insurer transparency median (Blue Cross & Blue Shield of Rhode Island, UnitedHealthcare)","medicare90837Usd":190.87,"medicaid90837Usd":116.6,"medicaidProgram":"Rhode Island Medicaid"},"SC":{"state":"SC","stateName":"South Carolina","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":183.97,"medicaid90837Usd":142.63,"medicaidProgram":"South Carolina Healthy Connections Medicaid"},"SD":{"state":"SD","stateName":"South Dakota","contractedRateUsd":119,"rateSourceLabel":"Insurer transparency median (Wellmark Blue Cross and Blue Shield, UnitedHealthcare)","medicare90837Usd":187.23,"medicaid90837Usd":160.73,"medicaidProgram":"South Dakota Medicaid"},"TN":{"state":"TN","stateName":"Tennessee","contractedRateUsd":77,"rateSourceLabel":"Insurer transparency median (BlueCross BlueShield of Tennessee, UnitedHealthcare)","medicare90837Usd":183.07,"medicaid90837Usd":null,"medicaidProgram":null},"TX":{"state":"TX","stateName":"Texas","contractedRateUsd":78,"rateSourceLabel":"Insurer transparency median (Blue Cross and Blue Shield of Texas, UnitedHealthcare)","medicare90837Usd":186.95,"medicaid90837Usd":89.25,"medicaidProgram":"Texas Medicaid"},"UT":{"state":"UT","stateName":"Utah","contractedRateUsd":85,"rateSourceLabel":"Insurer transparency median (Regence, UnitedHealthcare)","medicare90837Usd":184.74,"medicaid90837Usd":null,"medicaidProgram":null},"VT":{"state":"VT","stateName":"Vermont","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":186.71,"medicaid90837Usd":107.22,"medicaidProgram":"Vermont Medicaid"},"VA":{"state":"VA","stateName":"Virginia","contractedRateUsd":88,"rateSourceLabel":"Insurer transparency median (Anthem, CareFirst BlueCross BlueShield)","medicare90837Usd":194.95,"medicaid90837Usd":115.25,"medicaidProgram":"Virginia Medicaid"},"WA":{"state":"WA","stateName":"Washington","contractedRateUsd":101,"rateSourceLabel":"Insurer transparency median (Premera Blue Cross, Regence)","medicare90837Usd":200.79,"medicaid90837Usd":122.51,"medicaidProgram":"Apple Health"},"WV":{"state":"WV","stateName":"West Virginia","contractedRateUsd":75,"rateSourceLabel":"Insurer transparency median (UnitedHealthcare)","medicare90837Usd":181.19,"medicaid90837Usd":null,"medicaidProgram":"West Virginia Medicaid"},"WI":{"state":"WI","stateName":"Wisconsin","contractedRateUsd":85,"rateSourceLabel":"Insurer transparency median (Anthem, UnitedHealthcare)","medicare90837Usd":184.9,"medicaid90837Usd":null,"medicaidProgram":null},"WY":{"state":"WY","stateName":"Wyoming","contractedRateUsd":122,"rateSourceLabel":"Insurer transparency median (Blue Cross Blue Shield of Wyoming, UnitedHealthcare)","medicare90837Usd":187.54,"medicaid90837Usd":138.27,"medicaidProgram":"Wyoming Medicaid"}},"cashOptions":[{"key":"betterhelp","slug":"betterhelp","name":"BetterHelp","href":"/go/betterhelp","care":"anxiety","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":280,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$70 to $100/week. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"brightside","slug":"brightside-health","name":"Brightside Health","href":"/go/brightside","care":"anxiety","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":299,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$299/mo. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"online-therapy","slug":"online-therapy-com","name":"Online-Therapy.com","href":"/go/online-therapy","care":"anxiety","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":360,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":"20% off the first month \u00b7 No code needed","priceBasis":"$90/wk ($72/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","care":"anxiety","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":396,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$99/wk. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","care":"anxiety","billingModel":"Per visit","monthlyUsdAt4":600,"perVisitUsd":150,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$150/session","hsaFsa":true},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","care":"couples","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":436,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$109/wk. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"online-therapy","slug":"online-therapy-com","name":"Online-Therapy.com","href":"/go/online-therapy","care":"couples","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":480,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":"20% off the first month \u00b7 No code needed","priceBasis":"$120/wk ($96/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"grouport","slug":"grouport","name":"Grouport","href":"/go/grouport","care":"couples","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":492,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$123/week ($492/month), averaging $114 per session. Regular rate before promotions. Check visit limits.","hsaFsa":false},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","care":"couples","billingModel":"Per visit","monthlyUsdAt4":660,"perVisitUsd":165,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$165/session","hsaFsa":true},{"key":"brightside","slug":"brightside-health","name":"Brightside Health","href":"/go/brightside","care":"teen","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":299,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$299/mo. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","care":"teen","billingModel":"Live session plan, 4-week billing estimate","monthlyUsdAt4":396,"perVisitUsd":null,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$99/wk. Regular rate before promotions. Check visit limits.","hsaFsa":true},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","care":"teen","billingModel":"Per visit","monthlyUsdAt4":600,"perVisitUsd":150,"firstVisitUsd":null,"followupUsd":null,"offerText":null,"priceBasis":"$150/session","hsaFsa":true},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","care":"psychiatry","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":708.33,"perVisitUsd":null,"firstVisitUsd":225,"followupUsd":175,"offerText":null,"priceBasis":"$225 first visit, $175 per follow-up","hsaFsa":true},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","care":"psychiatry","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":720.67,"perVisitUsd":null,"firstVisitUsd":299,"followupUsd":175,"offerText":null,"priceBasis":"$299 first visit, $175 per follow-up","hsaFsa":true},{"key":"blossom-health","slug":"blossom-health","name":"Blossom Health","href":"/go/blossom-health","care":"psychiatry","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":1008.33,"perVisitUsd":null,"firstVisitUsd":300,"followupUsd":250,"offerText":null,"priceBasis":"$300 first visit, $250 per follow-up","hsaFsa":false},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","care":"adhd","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":708.33,"perVisitUsd":null,"firstVisitUsd":225,"followupUsd":175,"offerText":null,"priceBasis":"$225 first visit, $175 per follow-up","hsaFsa":true},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","care":"adhd","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":720.67,"perVisitUsd":null,"firstVisitUsd":299,"followupUsd":175,"offerText":null,"priceBasis":"$299 first visit, $175 per follow-up","hsaFsa":true},{"key":"blossom-health","slug":"blossom-health","name":"Blossom Health","href":"/go/blossom-health","care":"adhd","billingModel":"Initial evaluation and follow-ups","monthlyUsdAt4":1008.33,"perVisitUsd":null,"firstVisitUsd":300,"followupUsd":250,"offerText":null,"priceBasis":"$300 first visit, $250 per follow-up","hsaFsa":false}],"insuredOptions":[{"key":"betterhelp","slug":"betterhelp","name":"BetterHelp","href":"/go/betterhelp","careTypes":["anxiety","psychiatry"],"copayLabel":"$23 average copay/session","cashFallback":"$70 to $100/week","firstVisitLabel":"Matched in 24 to 48 hours","hsaFsa":true,"offerText":null},{"key":"rula","slug":"rula","name":"Rula","href":"/go/rula","careTypes":["anxiety","couples","teen","psychiatry","adhd"],"copayLabel":"$15 average per session with insurance","cashFallback":"$150/session","firstVisitLabel":"Within 1 to 2 days","hsaFsa":true,"offerText":null},{"key":"brightside","slug":"brightside-health","name":"Brightside Health","href":"/go/brightside","careTypes":["anxiety","teen","psychiatry","adhd"],"copayLabel":"$25 average copay/session","cashFallback":"$299/mo","firstVisitLabel":"Same day","hsaFsa":true,"offerText":null},{"key":"talkspace","slug":"talkspace","name":"Talkspace","href":"/go/talkspace","careTypes":["anxiety","couples","teen","psychiatry","adhd"],"copayLabel":"$15 average copay/session","cashFallback":"$69/wk (messaging only)","firstVisitLabel":"Matched in ~48 hours","hsaFsa":true,"offerText":null},{"key":"blossom-health","slug":"blossom-health","name":"Blossom Health","href":"/go/blossom-health","careTypes":["psychiatry","adhd"],"copayLabel":"Most patients pay less than $22 in copay per session; some pay $0","cashFallback":"$300 for the first visit","firstVisitLabel":"Within a week","hsaFsa":false,"offerText":null},{"key":"talkiatry","slug":"talkiatry","name":"Talkiatry","href":"/go/talkiatry","careTypes":["psychiatry","adhd"],"copayLabel":"$30 or less per visit for most patients after insurance","cashFallback":null,"firstVisitLabel":"Within 1 to 2 days","hsaFsa":true,"offerText":null}]};
+const UTM = "utm_source=ghpages&utm_medium=interactive_tool&utm_campaign=jan2027_calc";
+const stEl = document.getElementById("st");
+const careEl = document.getElementById("care");
+const dedEl = document.getElementById("ded");
+const copayEl = document.getElementById("copay");
+let freq = 4;
+
+const stateKeys = Object.keys(DATA.states).sort((a, b) => DATA.states[a].stateName.localeCompare(DATA.states[b].stateName));
+for (const k of stateKeys) {
+  const o = document.createElement("option");
+  o.value = k;
+  o.textContent = DATA.states[k].stateName;
+  if (k === "CA") o.selected = true;
+  stEl.appendChild(o);
+}
+
+const fmt = (n) => "$" + Math.round(n).toLocaleString("en-US");
+
+function cashEst(opt, spm) {
+  const totalSessions = spm * 6;
+  if (opt.firstVisitUsd != null && opt.followupUsd != null) {
+    const m1 = opt.firstVisitUsd + Math.max(0, spm - 1) * opt.followupUsd;
+    const ml = opt.followupUsd * spm;
+    return { six: opt.firstVisitUsd + Math.max(0, totalSessions - 1) * opt.followupUsd, m: (i) => i === 1 ? m1 : ml };
+  }
+  if (opt.perVisitUsd != null) {
+    const mc = opt.perVisitUsd * spm;
+    return { six: mc * 6, m: () => mc };
+  }
+  return { six: opt.monthlyUsdAt4 * 6, m: () => opt.monthlyUsdAt4 };
+}
+
+function render() {
+  const st = stEl.value;
+  const care = careEl.value;
+  const ded = Math.max(0, Math.min(10000, Number(dedEl.value) || 0));
+  const copay = Math.max(0, Math.min(250, Number(copayEl.value) || 0));
+  const sr = DATA.states[st];
+  const rate = sr.contractedRateUsd;
+
+  document.getElementById("rate-note").innerHTML =
+    sr.stateName + " 45-min pre-deductible rate: <strong>" + fmt(rate) + "/session</strong> (" + sr.rateSourceLabel + ")";
+
+  const cashList = DATA.cashOptions
+    .filter((o) => o.care === care)
+    .map((o) => { const e = cashEst(o, freq); return { o, six: e.six, m: e.m }; })
+    .sort((a, b) => a.six - b.six);
+  const bestCash = cashList[0] || null;
+
+  let rem = ded, insCum = 0, cashCum = 0, cleared = rem === 0 ? 0 : null;
+  const tbody = document.getElementById("rows");
+  tbody.innerHTML = "";
+  for (let m = 1; m <= 6; m++) {
+    let insM = 0;
+    for (let s = 0; s < freq; s++) {
+      if (rem > 0) {
+        if (rem >= rate) { insM += rate; rem -= rate; }
+        else { insM += Math.min(rate, rem + copay); rem = 0; if (cleared === null) cleared = m; }
+      } else {
+        insM += copay;
+      }
+      if (rem === 0 && cleared === null) cleared = m;
+    }
+    insCum += insM;
+    const cm = bestCash ? bestCash.m(m) : 0;
+    cashCum += cm;
+    const tr = document.createElement("tr");
+    tr.innerHTML = "<td>Month " + m + "</td><td>" + fmt(insM) + "</td><td><strong>" + fmt(insCum) + "</strong></td><td>" + fmt(rem) + "</td><td><strong>" + (bestCash ? fmt(cashCum) : "-") + "</strong></td>";
+    tbody.appendChild(tr);
+  }
+
+  const ins6 = Math.round(insCum);
+  const cash6 = bestCash ? Math.round(bestCash.six) : null;
+  const cashWins = cash6 !== null && cash6 < ins6;
+  const diff = cash6 !== null ? Math.abs(ins6 - cash6) : 0;
+
+  document.getElementById("box-ins").className = "box" + (!cashWins ? " win" : "");
+  document.getElementById("box-cash").className = "box" + (cashWins ? " win" : "");
+  document.getElementById("ins-total").textContent = fmt(ins6);
+  document.getElementById("ins-sub").textContent =
+    cleared === 0 ? "No deductible left: " + fmt(copay) + "/visit across " + (freq * 6) + " sessions."
+    : cleared != null ? "Deductible clears in Month " + cleared + "; " + fmt(copay) + " copay after."
+    : "Deductible not cleared in 6 months (" + fmt(rem) + " left).";
+
+  document.getElementById("cash-total").textContent = cash6 !== null ? fmt(cash6) : "Varies";
+  document.getElementById("cash-sub").textContent = bestCash
+    ? bestCash.o.name + " (" + bestCash.o.priceBasis + ")." + (diff > 0 ? (cashWins ? " Saves " + fmt(diff) + " over 6 months." : " Insurance saves " + fmt(diff) + " over 6 months.") : "")
+    : "Compare self-pay plans below.";
+
+  const bParts = [];
+  if (sr.medicare90837Usd) bParts.push("2027 CMS Medicare 60-min (CPT 90837) in " + sr.stateName + ": $" + sr.medicare90837Usd.toFixed(2) + " (20% coinsurance after $" + DATA.partBDeductibleUsd + " Part B deductible)");
+  if (sr.medicaid90837Usd) bParts.push((sr.medicaidProgram || "State Medicaid") + " FFS 90837: $" + sr.medicaid90837Usd.toFixed(2));
+  document.getElementById("bench").textContent = bParts.join(" · ");
+
+  const insList = DATA.insuredOptions.filter((o) => o.careTypes.includes(care));
+  const combined = [];
+  const seen = new Set();
+  const pushIns = (i) => {
+    if (seen.has(i.key)) return;
+    seen.add(i.key);
+    combined.push({
+      key: i.key, slug: i.slug, name: i.name, badge: "In-network",
+      price: i.copayLabel, detail: i.firstVisitLabel ? "First visit: " + i.firstVisitLabel : "Counts toward deductible",
+      hsa: i.hsaFsa, cta: "Verify coverage"
+    });
+  };
+  const pushCash = (c) => {
+    if (seen.has(c.o.key)) return;
+    seen.add(c.o.key);
+    combined.push({
+      key: c.o.key, slug: c.o.slug, name: c.o.name, badge: "Self-pay",
+      price: fmt(c.six) + " est. / 6 mo (" + fmt(c.six / 6) + "/mo)", detail: c.o.offerText || c.o.priceBasis,
+      hsa: c.o.hsaFsa, cta: "See plan & offers"
+    });
+  };
+  if (cashWins) { cashList.slice(0, 3).forEach(pushCash); insList.slice(0, 2).forEach(pushIns); }
+  else { insList.slice(0, 3).forEach(pushIns); cashList.slice(0, 2).forEach(pushCash); }
+
+  const shown = combined.slice(0, 4);
+  document.getElementById("list-title").textContent =
+    (cashWins ? "Lowest-cost self-pay & in-network options in " : "Top in-network & self-pay options in ") + sr.stateName;
+
+  const ul = document.getElementById("providers");
+  ul.innerHTML = "";
+  for (const item of shown) {
+    const li = document.createElement("li");
+    const url = "https://onlinetherapy.me/services/" + item.slug + "?" + UTM + "#where-to-get-it";
+    li.innerHTML =
+      '<div><div class="p-name">' + item.name + '<span class="tag">' + item.badge + '</span>' + (item.hsa ? '<span class="tag">FSA/HSA</span>' : '') + '</div>' +
+      '<div class="p-price">' + item.price + '</div><div class="p-detail">' + item.detail + '</div></div>' +
+      '<a class="btn" href="' + url + '" target="_blank" rel="noopener">' + item.cta + ' &rarr;</a>';
+    ul.appendChild(li);
+  }
+
+  const keys = shown.map((x) => x.key).join(",");
+  const payer = cashWins ? "self-pay" : "any";
+  document.getElementById("shortlist-cta").href =
+    "https://onlinetherapy.me/shortlist?s=" + encodeURIComponent(keys) + "&state=" + st + "&payer=" + payer + "&care=" + care + "&" + UTM;
+}
+
+stEl.addEventListener("change", render);
+careEl.addEventListener("change", render);
+dedEl.addEventListener("input", () => {
+  document.querySelectorAll("#ded-presets .chip").forEach((b) => b.classList.toggle("active", Number(b.dataset.ded) === Number(dedEl.value)));
+  render();
+});
+copayEl.addEventListener("input", () => {
+  document.querySelectorAll("#copay-presets .chip").forEach((b) => b.classList.toggle("active", Number(b.dataset.copay) === Number(copayEl.value)));
+  render();
+});
+document.querySelectorAll("#ded-presets .chip").forEach((b) => b.addEventListener("click", () => {
+  dedEl.value = b.dataset.ded;
+  document.querySelectorAll("#ded-presets .chip").forEach((x) => x.classList.toggle("active", x === b));
+  render();
+}));
+document.querySelectorAll("#copay-presets .chip").forEach((b) => b.addEventListener("click", () => {
+  copayEl.value = b.dataset.copay;
+  document.querySelectorAll("#copay-presets .chip").forEach((x) => x.classList.toggle("active", x === b));
+  render();
+}));
+document.querySelectorAll("#freq-presets .chip").forEach((b) => b.addEventListener("click", () => {
+  freq = Number(b.dataset.freq);
+  document.querySelectorAll("#freq-presets .chip").forEach((x) => x.classList.toggle("active", x === b));
+  render();
+}));
+const copyBtn = document.getElementById("copy-embed");
+if (copyBtn) {
+  copyBtn.addEventListener("click", () => {
+    const txt = document.getElementById("embed-code").textContent;
+    navigator.clipboard && navigator.clipboard.writeText(txt).then(() => {
+      copyBtn.textContent = "Copied!";
+      setTimeout(() => copyBtn.textContent = "Copy iframe", 2000);
+    });
+  });
+}
+render();
+</script>
+</body>
+</html>

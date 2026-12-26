@@ -2,7 +2,7 @@
 
 - **Publisher:** OnlineTherapy.me (https://onlinetherapy.me)
 - **Canonical dataset page:** https://onlinetherapy.me/data/therapy-pricing-insurance-2027
-- **Last verified:** 2026-12-10
+- **Last verified:** 2026-12-23
 - **License:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 - **Machine-readable downloads:**
   - Providers CSV (152 services): https://onlinetherapy.me/data/therapy-pricing-insurance-2027/providers.csv
@@ -18,8 +18,8 @@
 | Services with self-pay sessions at or under $100 | 7 |
 | Typical in-network insured copay range | $0 to $36 |
 | Online psychiatry cash median (first visit / follow-up) | $240 / $159 |
-| Dedicated two-partner couples platforms (insured / total) | 9 of 16 |
-| HSA/FSA card accepted directly at checkout | 26 of 47 stated services |
+| Services that see couples: take insurance / total | 9 of 16 |
+| HSA/FSA card accepted (named alone, or as card or receipt) | 25 of the 47 services that mention HSA or FSA |
 
 ## 2027 Major Insurance Plan Coverage Matrix
 
@@ -54,8 +54,8 @@ Often yes. On calendar-year health plans, your deductible resets on January 1. U
 Self-pay wins in the short term when your plan requires full contracted rates ($105 to $181/session) before a high deductible you do not expect to meet, and a cash platform's weekly or per-session rate is lower. If you will hit your deductible anyway through other medical care, billing in-network therapy counts toward both your deductible and out-of-pocket maximum.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/insurance/session-price
 
-### Which online therapy platforms take an HSA or FSA card directly at checkout in 2027?
-26 of 47 online therapy services whose pages state their policy accept an HSA or FSA debit card directly at checkout, while 2 require paying with a regular card and submitting an itemized receipt for reimbursement.
+### Which online therapy platforms take an HSA or FSA card in 2027?
+Of 47 online therapy services whose own pages mention HSA or FSA money, 25 let you pay with the HSA or FSA card itself (17 name the card, 8 the card or a receipt), 3 by receipt only, 18 say they are eligible without saying how you pay and 1 says no.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/online-therapy-hsa-fsa
 
 ### Can I use my full 2027 health FSA election for therapy on January 1, and what happens to leftover 2026 funds?
@@ -71,7 +71,7 @@ Licensed online psychiatrists and psychiatric nurse practitioners routinely pres
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/online-psychiatry
 
 ### Does health insurance cover online couples therapy in 2027?
-Insurance rarely covers general marriage counseling on its own, but 9 of 16 dedicated online couples therapy platforms bill insurance directly when sessions are billed as family psychotherapy (CPT 90847) treating a diagnosed mental health condition of one partner.
+Rarely for marriage counseling on its own. Insurers generally pay for couples sessions billed as family psychotherapy (CPT 90847) that treat a diagnosed condition of one partner. Of 16 online services that see couples, 9 take insurance. Talkspace, Rula, Octave and Thriveworks say it can cover couples sessions, Grow Therapy when one partner has a diagnosis. Wellnite, Thriving Center of Psychology, Headway and Alma do not say, so ask before you book. BetterHelp takes insurance for one person but not for couples.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/online-couples-therapy
 
 ### What does online couples therapy cost without insurance in 2027?
@@ -87,7 +87,7 @@ Four verifiable routes deliver $0 sessions: employer Employee Assistance Program
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/free-online-therapy
 
 ### What does online therapy cost with Original Medicare Part B in January 2027?
-In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. For a 60-minute telehealth session with an LCSW, LPC, or LMFT, visit 1 costs about $131.77, the deductible clears around visit 3, and each subsequent session costs about $28.16 nationally (home telehealth for mental health is permanently covered).
+In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. With an LCSW, LPC, or LMFT, the first visit is an intake and costs about $131.77, the next 60-minute session costs $140.78, the deductible is met on visit 3 ($43.72), and each 60-minute session after that costs $28.16: $372.59 for the first 5 visits at national amounts (home telehealth for mental health is permanently covered).
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/medicare-therapy-cost
 
 ### Does Medicaid cover online therapy in 2027, and which platforms accept it?
@@ -131,7 +131,7 @@ Across 152 tracked US services, OnlineTherapy.me verifies named in-network accep
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/insurance
 
 ### Which online therapy platforms have verified self-pay discounts or new-patient offers in January 2027?
-As checked 2026-12-01 directly from providers' own pages (no third-party coupon aggregators), 6 services publish active new-patient offers: Online-Therapy.com (20% off the first month); Sesame (20% off a first visit); Lemonaid Health ($25 for the first month, then $95 per month); Calmerry ($30 to $65 off the first month, depending on plan, code CARE20); Circles ($50 off); PlushCare (First month of membership free ($19.99 per month after)). Self-pay therapy sessions across 31 services publishing per-session rates have a median of $150, online psychiatry cash medians are $240 initial / $159 follow-up, 9 of 16 dedicated couples platforms bill insurance directly, and 26 of 47 stated services take HSA/FSA cards at checkout.
+As checked 2026-12-01 directly from providers' own pages (no third-party coupon aggregators), 6 services publish active new-patient offers: Online-Therapy.com (20% off the first month); Sesame (20% off a first visit); Lemonaid Health ($25 for the first month, then $95 per month); Calmerry ($30 to $65 off the first month, depending on plan, code CARE20); Circles ($50 off); PlushCare (First month of membership free ($19.99 per month after)). Self-pay therapy sessions across 31 services publishing per-session rates have a median of $150, online psychiatry cash medians are $240 initial / $159 follow-up, 9 of 16 services that see couples take insurance, and 25 of the 47 services that mention HSA or FSA money let you pay with the card itself.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/discounts
 
 ## Priced Online Therapy, Psychiatry & Couples Services (Snapshot)

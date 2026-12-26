@@ -40,7 +40,7 @@
 | Alma | $20 average per session with insurance | Insurance-billed |
 
 ### HSA & FSA Online Therapy Cards (Dec 31 Deadline & Jan 1 Reset)
-- Direct Answer: 26 of 47 services accept an HSA/FSA card directly at checkout, 2 reimburse by receipt, and full 2027 FSA elections unlock on January 1.
+- Direct Answer: 25 of 47 services let you pay with the HSA or FSA card itself, 3 take a receipt only, and your full 2027 FSA election is usable from January 1.
 - Page: https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027
 - Landscape Visual Card (1200x630 PNG): https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/card.png
 - Vertical Visual Card (1000x1500 PNG): https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/pin.png
@@ -71,7 +71,7 @@
 | Mavida Health | $175 first | $175 follow-up |
 
 ### 2027 Online Couples Therapy: Insurance (CPT 90847) vs. Cash
-- Direct Answer: 9 of 16 dedicated online couples platforms bill insurance directly when medically necessary (CPT 90847); general marriage counseling without a diagnosis is self-pay.
+- Direct Answer: 9 of 16 online couples therapy services take insurance, and it generally pays only when the sessions treat a diagnosed condition (CPT 90847); marriage counseling without a diagnosis is self-pay.
 - Page: https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027
 - Landscape Visual Card (1200x630 PNG): https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/card.png
 - Vertical Visual Card (1000x1500 PNG): https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/pin.png
@@ -172,11 +172,11 @@
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027/card.png)
 - **Full Guide:** https://onlinetherapy.me/insurance/session-price
 
-### Q: Which online therapy platforms take an HSA or FSA card directly at checkout in 2027?
-**Answer:** 26 of 47 online therapy services whose pages state their policy accept an HSA or FSA debit card directly at checkout, while 2 require paying with a regular card and submitting an itemized receipt for reimbursement.
+### Q: Which online therapy platforms take an HSA or FSA card in 2027?
+**Answer:** Of 47 online therapy services whose own pages mention HSA or FSA money, 25 let you pay with the HSA or FSA card itself (17 name the card, 8 the card or a receipt), 3 by receipt only, 18 say they are eligible without saying how you pay and 1 says no.
 
-- **Accept HSA/FSA card at checkout:** 26 of 47 stated services
-- **Reimburse via itemized receipt:** 2 services
+- **Let you pay with the HSA/FSA card:** 25 of 47 stated services
+- **By itemized receipt only:** 3 services
 - **IRS medical expense authority:** IRS Publication 502 (therapy received as medical treatment & psychiatric care) (https://www.irs.gov/publications/p502)
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/card.png)
 - **Full Guide:** https://onlinetherapy.me/online-therapy-hsa-fsa
@@ -209,9 +209,9 @@
 - **Full Guide:** https://onlinetherapy.me/online-psychiatry
 
 ### Q: Does health insurance cover online couples therapy in 2027?
-**Answer:** Insurance rarely covers general marriage counseling on its own, but 9 of 16 dedicated online couples therapy platforms bill insurance directly when sessions are billed as family psychotherapy (CPT 90847) treating a diagnosed mental health condition of one partner.
+**Answer:** Rarely for marriage counseling on its own. Insurers generally pay for couples sessions billed as family psychotherapy (CPT 90847) that treat a diagnosed condition of one partner. Of 16 online services that see couples, 9 take insurance. Talkspace, Rula, Octave and Thriveworks say it can cover couples sessions, Grow Therapy when one partner has a diagnosis. Wellnite, Thriving Center of Psychology, Headway and Alma do not say, so ask before you book. BetterHelp takes insurance for one person but not for couples.
 
-- **Dedicated two-partner platforms:** 16 services (9 bill insurance directly)
+- **Dedicated two-partner platforms:** 16 services (9 take insurance)
 - **Insurance billing code:** CPT 90847 (family psychotherapy with patient present; requires medical necessity)
 - **HSA/FSA rule for marriage counseling:** IRS excludes general marital counseling unless treating a diagnosed condition (https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health)
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/card.png)
@@ -245,7 +245,7 @@
 - **Full Guide:** https://onlinetherapy.me/free-online-therapy
 
 ### Q: What does online therapy cost with Original Medicare Part B in January 2027?
-**Answer:** In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. For a 60-minute telehealth session with an LCSW, LPC, or LMFT, visit 1 costs about $131.77, the deductible clears around visit 3, and each subsequent session costs about $28.16 nationally (home telehealth for mental health is permanently covered).
+**Answer:** In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. With an LCSW, LPC, or LMFT, the first visit is an intake and costs about $131.77, the next 60-minute session costs $140.78, the deductible is met on visit 3 ($43.72), and each 60-minute session after that costs $28.16: $372.59 for the first 5 visits at national amounts (home telehealth for mental health is permanently covered).
 
 - **2027 Part B annual deductible:** $292 (CMS) (https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
 - **Visit 1 (counselor/LCSW intake):** $131.77 national amount

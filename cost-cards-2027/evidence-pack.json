@@ -177,7 +177,7 @@
       "kicker": "2027 Real-Cost Card 03",
       "title": "HSA & FSA Online Therapy Cards (Dec 31 Deadline & Jan 1 Reset)",
       "subtitle": "Direct card acceptance vs. receipt reimbursement across 47 stated services + IRS Pub 502/969 rules.",
-      "direct_answer": "26 of 47 services accept an HSA/FSA card directly at checkout, 2 reimburse by receipt, and full 2027 FSA elections unlock on January 1.",
+      "direct_answer": "25 of 47 services let you pay with the HSA or FSA card itself, 3 take a receipt only, and your full 2027 FSA election is usable from January 1.",
       "checked_date": "2026-12-23",
       "source_summary": "Service billing pages, IRS Pub 502 & Pub 969, IRS 2026-2027 limits (checked 2026-12-23)",
       "page_url": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027",
@@ -186,9 +186,9 @@
       "related_guide_url": "https://onlinetherapy.me/online-therapy-hsa-fsa",
       "highlights": [
         {
-          "label": "Direct Card Checkout",
-          "value": "26 of 47",
-          "note": "Pay directly with HSA/FSA debit card"
+          "label": "Pay With the Card",
+          "value": "25 of 47",
+          "note": "Services that take the HSA/FSA card itself"
         },
         {
           "label": "Max FSA Carryover",
@@ -339,7 +339,7 @@
       "kicker": "2027 Real-Cost Card 05",
       "title": "2027 Online Couples Therapy: Insurance (CPT 90847) vs. Cash",
       "subtitle": "16 dedicated two-partner clinical platforms compared on CPT 90847 insurance rules and cash cost.",
-      "direct_answer": "9 of 16 dedicated online couples platforms bill insurance directly when medically necessary (CPT 90847); general marriage counseling without a diagnosis is self-pay.",
+      "direct_answer": "9 of 16 online couples therapy services take insurance, and it generally pays only when the sessions treat a diagnosed condition (CPT 90847); marriage counseling without a diagnosis is self-pay.",
       "checked_date": "2026-12-10",
       "source_summary": "Provider couples pages, insurer CPT 90847 policies & IRS Pub 502 (checked 2026-12-10)",
       "page_url": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027",
@@ -353,9 +353,9 @@
           "note": "True two-partner joint sessions"
         },
         {
-          "label": "Bill Insurance",
+          "label": "Take Insurance",
           "value": "9",
-          "note": "Under CPT 90847 medical necessity"
+          "note": "Ask if it covers couples sessions"
         },
         {
           "label": "IRS HSA/FSA Rule",
@@ -773,16 +773,16 @@
     {
       "id": "qa-hsa-fsa-online-therapy-cards",
       "category": "HSA & FSA",
-      "question": "Which online therapy platforms take an HSA or FSA card directly at checkout in 2027?",
-      "short_answer": "26 of 47 online therapy services whose pages state their policy accept an HSA or FSA debit card directly at checkout, while 2 require paying with a regular card and submitting an itemized receipt for reimbursement.",
+      "question": "Which online therapy platforms take an HSA or FSA card in 2027?",
+      "short_answer": "Of 47 online therapy services whose own pages mention HSA or FSA money, 25 let you pay with the HSA or FSA card itself (17 name the card, 8 the card or a receipt), 3 by receipt only, 18 say they are eligible without saying how you pay and 1 says no.",
       "evidence_facts": [
         {
-          "label": "Accept HSA/FSA card at checkout",
-          "value": "26 of 47 stated services"
+          "label": "Let you pay with the HSA/FSA card",
+          "value": "25 of 47 stated services"
         },
         {
-          "label": "Reimburse via itemized receipt",
-          "value": "2 services"
+          "label": "By itemized receipt only",
+          "value": "3 services"
         },
         {
           "label": "IRS medical expense authority",
@@ -870,11 +870,11 @@
       "id": "qa-couples-therapy-insurance-2027",
       "category": "Couples Therapy",
       "question": "Does health insurance cover online couples therapy in 2027?",
-      "short_answer": "Insurance rarely covers general marriage counseling on its own, but 9 of 16 dedicated online couples therapy platforms bill insurance directly when sessions are billed as family psychotherapy (CPT 90847) treating a diagnosed mental health condition of one partner.",
+      "short_answer": "Rarely for marriage counseling on its own. Insurers generally pay for couples sessions billed as family psychotherapy (CPT 90847) that treat a diagnosed condition of one partner. Of 16 online services that see couples, 9 take insurance. Talkspace, Rula, Octave and Thriveworks say it can cover couples sessions, Grow Therapy when one partner has a diagnosis. Wellnite, Thriving Center of Psychology, Headway and Alma do not say, so ask before you book. BetterHelp takes insurance for one person but not for couples.",
       "evidence_facts": [
         {
           "label": "Dedicated two-partner platforms",
-          "value": "16 services (9 bill insurance directly)"
+          "value": "16 services (9 take insurance)"
         },
         {
           "label": "Insurance billing code",
@@ -963,7 +963,7 @@
       "id": "qa-medicare-therapy-2027-math",
       "category": "Medicare & Medicaid",
       "question": "What does online therapy cost with Original Medicare Part B in January 2027?",
-      "short_answer": "In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. For a 60-minute telehealth session with an LCSW, LPC, or LMFT, visit 1 costs about $131.77, the deductible clears around visit 3, and each subsequent session costs about $28.16 nationally (home telehealth for mental health is permanently covered).",
+      "short_answer": "In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. With an LCSW, LPC, or LMFT, the first visit is an intake and costs about $131.77, the next 60-minute session costs $140.78, the deductible is met on visit 3 ($43.72), and each 60-minute session after that costs $28.16: $372.59 for the first 5 visits at national amounts (home telehealth for mental health is permanently covered).",
       "evidence_facts": [
         {
           "label": "2027 Part B annual deductible",

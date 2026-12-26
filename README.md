@@ -19,6 +19,7 @@ Embed on any HR benefits guide, college student wellness page, or mental-health 
 ## New on December 26, 2026: which insurance each online therapy service lists, state by state
 
 - **609 plans at 13 services, with the states each page names:** [`open-datasets-2027/29-online-therapy-insurance-plans-by-state-2027`](open-datasets-2027/29-online-therapy-insurance-plans-by-state-2027/)
+- **Find your state:** [`BY-STATE.md`](open-datasets-2027/29-online-therapy-insurance-plans-by-state-2027/BY-STATE.md), one section per state, in plain words
 - **Look up one plan:** https://onlinetherapy.me/insurance?utm_source=github&utm_medium=dataset&utm_campaign=plans-by-state
 
 ## New in v2027.8: 2027 US Online Therapy Pricing & Insurance Coverage Open Answer Dataset (CC BY 4.0)

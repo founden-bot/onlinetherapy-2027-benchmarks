@@ -2,6 +2,7 @@
 
 A service can take a plan in one state and not in the next. BetterHelp, for example, lists Aetna in 35 states and DC, so "yes, it takes Aetna" is wrong for people in the other 15. These two tables keep the plans 13 US services print on their own pages, with the states where the page names them. All of it was read on December 26, 2026.
 
+- [BY-STATE.md](./BY-STATE.md): the same lists as a page to read, one section per state.
 - `plans-by-service.csv`: 609 rows, one per plan a service lists, with its states and the page it was read on.
 - `plans-by-state.csv`: the same list turned round, one row per state, service and plan. Filter on your state's two letters.
 

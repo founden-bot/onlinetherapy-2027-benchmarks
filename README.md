@@ -4,6 +4,7 @@
 
 - **Live interactive calculator (51 states + DC):** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/calculator.html
 - **Embeddable iframe widget (CC BY 4.0, zero cookies/trackers):** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget.html
+- **HR, college wellness & couples embed presets:** [EMBED-KIT.md](./EMBED-KIT.md)
 - **Raw 51-state JSON dataset:** `datasets/2027-calculator-data.json`
 - **Full 2027 deductible guide & return-buyer shortlist:** https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy
 

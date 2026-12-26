@@ -1,5 +1,18 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## Interactive 2027 Deductible Reset vs. Self-Pay Calculator (Free Embeddable Widget)
+
+- **Live interactive calculator (51 states + DC):** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/calculator.html
+- **Embeddable iframe widget (CC BY 4.0, zero cookies/trackers):** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget.html
+- **Raw 51-state JSON dataset:** `datasets/2027-calculator-data.json`
+- **Full 2027 deductible guide & return-buyer shortlist:** https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy
+
+Embed on any HR benefits guide, college student wellness page, or mental-health resource:
+
+```html
+<iframe src="https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget.html" title="2027 Online Therapy Deductible & Out-of-Pocket Cost Calculator (OnlineTherapy.me)" width="100%" height="680" style="border:1px solid #e2e8f0;border-radius:12px;" loading="lazy"></iframe>
+```
+
 ## New in v2027.8: 2027 US Online Therapy Pricing & Insurance Coverage Open Answer Dataset (CC BY 4.0)
 
 - **Canonical Dataset Hub:** https://onlinetherapy.me/data/therapy-pricing-insurance-2027

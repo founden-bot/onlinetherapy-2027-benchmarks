@@ -66,3 +66,18 @@ Pre-configured for couples counseling or psychiatry comparisons (`care=couples`,
 ## Data Sources
 
 All 51-state contracted 45-minute rates, 2027 CMS Medicare Physician Fee Schedule CPT 90837 rates, verified state Medicaid fee schedules, and provider cash/copay benchmarks are published in raw JSON at `datasets/2027-calculator-data.json` and documented at https://onlinetherapy.me/data/therapy-pricing-insurance-2027.
+
+## 4. US Spanish Edition (Terapia en línea en español, 51 estados)
+
+Full Spanish-language calculator (`calculadora-es.html`) and zero-tracker iframe widget (`widget-es.html`) linking directly to OnlineTherapy.me's Spanish guides (`/es/deducible-seguro-terapia-enero-2027`, `/es/rula-en-espanol`, `/es/betterhelp-en-espanol`, `/es/talkspace-en-espanol`):
+
+```html
+<iframe
+  src="https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget-es.html?state=CA&care=anxiety&ded=1750&copay=25&freq=4"
+  title="Calculadora de Deducible 2027 para Terapia en Línea (OnlineTherapy.me)"
+  width="100%"
+  height="680"
+  style="border:1px solid #e2e8f0;border-radius:12px;"
+  loading="lazy">
+</iframe>
+```

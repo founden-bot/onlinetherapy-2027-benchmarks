@@ -1,0 +1,1056 @@
+{
+  "schema": "onlinetherapy.2027-cost-evidence-pack.v1",
+  "publisher": "OnlineTherapy.me",
+  "canonical_hub": "https://onlinetherapy.me/2027-cost-cards",
+  "markdown_pack": "https://onlinetherapy.me/2027-cost-cards/evidence-pack.md",
+  "methodology_url": "https://onlinetherapy.me/methodology",
+  "license_url": "https://onlinetherapy.me/methodology",
+  "interactive_matcher": "https://onlinetherapy.me/#therapy-comparison",
+  "checked_date": "2026-12-23",
+  "cards_count": 8,
+  "qa_count": 16,
+  "visual_cards": [
+    {
+      "slug": "insured-vs-self-pay-2027",
+      "kicker": "2027 Real-Cost Card 01",
+      "title": "2027 Online Therapy: Insured Copay vs. Self-Pay Real Cost",
+      "subtitle": "Side-by-side verified pricing across 152 US online therapy & psychiatry platforms.",
+      "direct_answer": "Once a deductible is met, published insured copays range from $0 to $36 per session, compared to a $150 median self-pay session rate ($40 to $275).",
+      "checked_date": "2026-12-23",
+      "source_summary": "Provider pricing pages & Transparency in Coverage files (checked 2026-12-23)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/prices",
+      "highlights": [
+        {
+          "label": "Insured Copay Span",
+          "value": "$0-$36",
+          "note": "Published per-session insured figures"
+        },
+        {
+          "label": "Self-Pay Median",
+          "value": "$150",
+          "note": "Across 31 per-session platforms"
+        },
+        {
+          "label": "Services Verified",
+          "value": "152",
+          "note": "Cited directly to provider pages"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "Insured Copay",
+        "Self-Pay Rate"
+      ],
+      "rows": [
+        {
+          "label": "Talkspace",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "$15 average copay/session",
+          "secondary": "$69/wk (messaging only)",
+          "service_url": "https://onlinetherapy.me/services/talkspace",
+          "primary_source_url": null
+        },
+        {
+          "label": "Rula",
+          "sublabel": "Insurance marketplace",
+          "primary": "$15 average per session with insurance",
+          "secondary": "$150/session",
+          "service_url": "https://onlinetherapy.me/services/rula",
+          "primary_source_url": null
+        },
+        {
+          "label": "Brightside Health",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "$25 average copay/session",
+          "secondary": "$299/mo",
+          "service_url": "https://onlinetherapy.me/services/brightside-health",
+          "primary_source_url": null
+        },
+        {
+          "label": "BetterHelp",
+          "sublabel": "Subscription therapy",
+          "primary": "$23 average copay/session",
+          "secondary": "$70 to $100/week",
+          "service_url": "https://onlinetherapy.me/services/betterhelp",
+          "primary_source_url": null
+        },
+        {
+          "label": "Sesame",
+          "sublabel": "Cash marketplace",
+          "primary": "Out-of-network only",
+          "secondary": "From $132 per 60-minute session",
+          "service_url": "https://onlinetherapy.me/services/sesame",
+          "primary_source_url": null
+        }
+      ]
+    },
+    {
+      "slug": "january-deductible-reset-2027",
+      "kicker": "2027 Real-Cost Card 02",
+      "title": "January 2027 Deductible Reset: Pre-Deductible vs. Cash Math",
+      "subtitle": "What in-network therapy costs in January before your annual deductible resets to zero.",
+      "direct_answer": "Before your 2027 deductible is met, an in-network therapy hour typically costs $105 to $181 (your insurer's contracted rate), while Original Medicare Part B starts with a $292 deductible.",
+      "checked_date": "2026-12-16",
+      "source_summary": "Provider deductible policies, CMS CY 2027 Part B, IRS Rev. Proc. 2026-24 (checked 2026-12-16)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy",
+      "highlights": [
+        {
+          "label": "Pre-Deductible Hour",
+          "value": "$105-$181",
+          "note": "In-network contracted 60-min span"
+        },
+        {
+          "label": "2027 HDHP Floor",
+          "value": "$1,750",
+          "note": "IRS self-only min ($3,500 family)"
+        },
+        {
+          "label": "2027 Medicare Part B",
+          "value": "$292",
+          "note": "Met on ~visit 3 ($28.16 after)"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "After Deductible",
+        "Self-Pay Option"
+      ],
+      "rows": [
+        {
+          "label": "Blossom Health",
+          "sublabel": "Full plan rate until met",
+          "primary": "Most patients pay less than $22 in copay per session; some pay $0",
+          "secondary": "Insurance-billed",
+          "service_url": "https://onlinetherapy.me/services/blossom-health",
+          "primary_source_url": "https://www.joinblossomhealth.com/insurance/anthem"
+        },
+        {
+          "label": "BetterHelp",
+          "sublabel": "Depends on plan",
+          "primary": "$23 average copay/session",
+          "secondary": "$70 to $100/week",
+          "service_url": "https://onlinetherapy.me/services/betterhelp",
+          "primary_source_url": "https://www.betterhelp.com/advice/insurance/"
+        },
+        {
+          "label": "Rula",
+          "sublabel": "Full plan rate until met",
+          "primary": "$15 average per session with insurance",
+          "secondary": "$150/session",
+          "service_url": "https://onlinetherapy.me/services/rula",
+          "primary_source_url": "https://www.rula.com/find-a-aetna-therapist/"
+        },
+        {
+          "label": "Talkspace",
+          "sublabel": "Full plan rate until met",
+          "primary": "$15 average copay/session",
+          "secondary": "$69/wk",
+          "service_url": "https://onlinetherapy.me/services/talkspace",
+          "primary_source_url": "https://help.talkspace.com/hc/en-us/articles/27550380227099-Understanding-Your-Insurance-Policy-and-Cost-Share"
+        },
+        {
+          "label": "Talkiatry",
+          "sublabel": "Depends on plan",
+          "primary": "$30 or less per visit for most patients after insurance",
+          "secondary": "Insurance-billed",
+          "service_url": "https://onlinetherapy.me/services/talkiatry",
+          "primary_source_url": "https://www.talkiatry.com/insurance"
+        },
+        {
+          "label": "Alma",
+          "sublabel": "Full plan rate until met",
+          "primary": "$20 average per session with insurance",
+          "secondary": "Insurance-billed",
+          "service_url": "https://onlinetherapy.me/services/alma",
+          "primary_source_url": "https://support.helloalma.com/hc/en-us/articles/8531105531803-Using-Alma-s-Cost-Estimator-Tool"
+        }
+      ]
+    },
+    {
+      "slug": "hsa-fsa-therapy-2027",
+      "kicker": "2027 Real-Cost Card 03",
+      "title": "HSA & FSA Online Therapy Cards (Dec 31 Deadline & Jan 1 Reset)",
+      "subtitle": "Direct card acceptance vs. receipt reimbursement across 47 stated services + IRS Pub 502/969 rules.",
+      "direct_answer": "26 of 47 services accept an HSA/FSA card directly at checkout, 2 reimburse by receipt, and full 2027 FSA elections unlock on January 1.",
+      "checked_date": "2026-12-23",
+      "source_summary": "Service billing pages, IRS Pub 502 & Pub 969, IRS 2026-2027 limits (checked 2026-12-23)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/online-therapy-hsa-fsa",
+      "highlights": [
+        {
+          "label": "Direct Card Checkout",
+          "value": "26 of 47",
+          "note": "Pay directly with HSA/FSA debit card"
+        },
+        {
+          "label": "Max FSA Carryover",
+          "value": "$680",
+          "note": "Or 2.5-mo grace period; HSA never expires"
+        },
+        {
+          "label": "Jan 1 FSA Access",
+          "value": "100%",
+          "note": "Full annual election usable Day 1"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "HSA / FSA Method",
+        "Published Rate / Offer"
+      ],
+      "rows": [
+        {
+          "label": "Talkspace",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "Card or receipt",
+          "secondary": "$15 average copay/session",
+          "service_url": "https://onlinetherapy.me/services/talkspace",
+          "primary_source_url": "https://help.talkspace.com/hc/en-us/articles/360000286963-Forms-of-Payment-and-Coverage-Accepted-by-Talkspace"
+        },
+        {
+          "label": "Rula",
+          "sublabel": "Insurance marketplace",
+          "primary": "Card or receipt",
+          "secondary": "$15 average per session with insurance",
+          "service_url": "https://onlinetherapy.me/services/rula",
+          "primary_source_url": "https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients"
+        },
+        {
+          "label": "Brightside Health",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "Takes the HSA/FSA card",
+          "secondary": "$25 average copay/session",
+          "service_url": "https://onlinetherapy.me/services/brightside-health",
+          "primary_source_url": "https://www.brightside.com/faq/"
+        },
+        {
+          "label": "BetterHelp",
+          "sublabel": "Subscription therapy",
+          "primary": "Takes the HSA/FSA card",
+          "secondary": "$23 average copay/session",
+          "service_url": "https://onlinetherapy.me/services/betterhelp",
+          "primary_source_url": "https://www.betterhelp.com/advice/psychology/how-much-does-betterhelp-cost/"
+        },
+        {
+          "label": "Sesame",
+          "sublabel": "Cash marketplace",
+          "primary": "Takes the HSA/FSA card",
+          "secondary": "20% off a first visit",
+          "service_url": "https://onlinetherapy.me/services/sesame",
+          "primary_source_url": "https://sesamecare.com/join/insured"
+        }
+      ]
+    },
+    {
+      "slug": "online-psychiatry-cost-2027",
+      "kicker": "2027 Real-Cost Card 04",
+      "title": "2027 Online Psychiatrist Cost: Initial Eval vs. Follow-Up",
+      "subtitle": "Verified insured copays and self-pay medication evaluation prices across 45 psychiatry platforms.",
+      "direct_answer": "Self-pay online psychiatric evaluations carry a $240 median first-visit cost and $159 follow-up median, while in-network visits report $22 to $87.",
+      "checked_date": "2026-12-10",
+      "source_summary": "Published psychiatry fee schedules & CMS CPT 90792/99214 benchmarks (checked 2026-12-10)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/research/psychiatrist-cost",
+      "highlights": [
+        {
+          "label": "Cash Eval Median",
+          "value": "$240",
+          "note": "Full initial psychiatric evaluation"
+        },
+        {
+          "label": "Follow-Up Median",
+          "value": "$159",
+          "note": "Ongoing medication management visit"
+        },
+        {
+          "label": "Insured Copay Span",
+          "value": "$22-$87",
+          "note": "Published in-network visit range"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "Initial / Copay",
+        "Follow-Up / Model"
+      ],
+      "rows": [
+        {
+          "label": "Blossom Health",
+          "sublabel": "In-network psychiatry",
+          "primary": "under $22",
+          "secondary": "With accepted insurance",
+          "service_url": "https://onlinetherapy.me/services/blossom-health",
+          "primary_source_url": "https://www.joinblossomhealth.com/faq"
+        },
+        {
+          "label": "BetterHelp",
+          "sublabel": "In-network psychiatry",
+          "primary": "$26",
+          "secondary": "With accepted insurance",
+          "service_url": "https://onlinetherapy.me/services/betterhelp",
+          "primary_source_url": "https://www.betterhelp.com/psychiatry/"
+        },
+        {
+          "label": "Emora Health",
+          "sublabel": "In-network psychiatry",
+          "primary": "$26",
+          "secondary": "With accepted insurance",
+          "service_url": "https://onlinetherapy.me/services/emora-health",
+          "primary_source_url": "https://www.emorahealth.com/medication"
+        },
+        {
+          "label": "Klarity Health",
+          "sublabel": "Self-pay evaluation & follow-up",
+          "primary": "from $51 first",
+          "secondary": "from $51 follow-up",
+          "service_url": "https://onlinetherapy.me/services/klarity-health",
+          "primary_source_url": "https://www.helloklarity.com/service/adhd-treatment/"
+        },
+        {
+          "label": "Anywhere Clinic",
+          "sublabel": "Self-pay evaluation & follow-up",
+          "primary": "$150 first",
+          "secondary": "$150 follow-up",
+          "service_url": "https://onlinetherapy.me/services/anywhere-clinic",
+          "primary_source_url": "https://anywhereclinic.com/depression-treatment"
+        },
+        {
+          "label": "Mavida Health",
+          "sublabel": "Self-pay evaluation & follow-up",
+          "primary": "$175 first",
+          "secondary": "$175 follow-up",
+          "service_url": "https://onlinetherapy.me/services/mavida-health",
+          "primary_source_url": "https://www.mavidahealth.com/terms-of-use"
+        }
+      ]
+    },
+    {
+      "slug": "couples-therapy-cost-2027",
+      "kicker": "2027 Real-Cost Card 05",
+      "title": "2027 Online Couples Therapy: Insurance (CPT 90847) vs. Cash",
+      "subtitle": "16 dedicated two-partner clinical platforms compared on CPT 90847 insurance rules and cash cost.",
+      "direct_answer": "9 of 16 dedicated online couples platforms bill insurance directly when medically necessary (CPT 90847); general marriage counseling without a diagnosis is self-pay.",
+      "checked_date": "2026-12-10",
+      "source_summary": "Provider couples pages, insurer CPT 90847 policies & IRS Pub 502 (checked 2026-12-10)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/online-couples-therapy",
+      "highlights": [
+        {
+          "label": "Dedicated Platforms",
+          "value": "16",
+          "note": "True two-partner joint sessions"
+        },
+        {
+          "label": "Bill Insurance",
+          "value": "9",
+          "note": "Under CPT 90847 medical necessity"
+        },
+        {
+          "label": "IRS HSA/FSA Rule",
+          "value": "Diagnosis req.",
+          "note": "General marriage counseling excluded"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "Insurance Status",
+        "Published Cash Rate"
+      ],
+      "rows": [
+        {
+          "label": "Talkspace",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "$15 average copay/session",
+          "secondary": "$109 a week",
+          "service_url": "https://onlinetherapy.me/services/talkspace",
+          "primary_source_url": "https://www.talkspace.com/pricing"
+        },
+        {
+          "label": "Rula (Rula)",
+          "sublabel": "Insurance marketplace",
+          "primary": "$15 average per session with insurance",
+          "secondary": "$165 a session",
+          "service_url": "https://onlinetherapy.me/services/rula",
+          "primary_source_url": "https://www.rula.com/how-much-does-therapy-cost/"
+        },
+        {
+          "label": "Wellnite",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "Self-pay only",
+          "secondary": "$135 a session",
+          "service_url": "https://onlinetherapy.me/services/wellnite",
+          "primary_source_url": "https://www.wellnite.com/faq"
+        },
+        {
+          "label": "Thriving Center of Psychology",
+          "sublabel": "Therapy + psychiatry",
+          "primary": "$26 on average per therapy session with insurance",
+          "secondary": "$175 to $350 a session",
+          "service_url": "https://onlinetherapy.me/services/thriving-center-of-psychology",
+          "primary_source_url": "https://thrivingcenterofpsych.com/pricing-insurance/"
+        },
+        {
+          "label": "Octave (Octave)",
+          "sublabel": "Insurance marketplace",
+          "primary": "avg ~$28/session",
+          "secondary": "$190 to $275 a session",
+          "service_url": "https://onlinetherapy.me/services/octave",
+          "primary_source_url": "https://findoctave-patient.zendesk.com/hc/en-us/articles/40934833512333-How-much-do-Octave-s-services-cost"
+        },
+        {
+          "label": "OurRitual (Coaching)",
+          "sublabel": "Non-therapy relationship program",
+          "primary": "Not insurance-billed",
+          "secondary": "From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA.",
+          "service_url": null,
+          "primary_source_url": null
+        }
+      ]
+    },
+    {
+      "slug": "cheapest-cash-therapy-2027",
+      "kicker": "2027 Real-Cost Card 06",
+      "title": "Cheapest Verified Online Therapy Without Insurance (Jan 2027)",
+      "subtitle": "Lowest published self-pay rates and 6 verified January new-patient offers directly from provider pages.",
+      "direct_answer": "7 of 31 services publishing cash session prices start at or under $100/session (floor $40, median $150), plus 6 verified active intro offers.",
+      "checked_date": "2026-12-01",
+      "source_summary": "Direct provider pricing & promo pages, zero third-party coupon codes (checked 2026-12-01)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/discounts",
+      "highlights": [
+        {
+          "label": "Cash Session Floor",
+          "value": "$40",
+          "note": "Lowest published per-session rate"
+        },
+        {
+          "label": "At or Under $100",
+          "value": "7",
+          "note": "Of 31 services publishing cash rates"
+        },
+        {
+          "label": "Verified Jan Offers",
+          "value": "6",
+          "note": "Directly checked 2026-12-01"
+        }
+      ],
+      "table_headers": [
+        "Platform",
+        "Verified Offer / Rate",
+        "Regular Self-Pay"
+      ],
+      "rows": [
+        {
+          "label": "Online-Therapy.com",
+          "sublabel": "Subscription therapy",
+          "primary": "20% off the first month",
+          "secondary": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly (messaging only)",
+          "service_url": "https://onlinetherapy.me/services/online-therapy-com",
+          "primary_source_url": null
+        },
+        {
+          "label": "Sesame",
+          "sublabel": "Cash marketplace",
+          "primary": "20% off a first visit",
+          "secondary": "From $132 per 60-minute session",
+          "service_url": "https://onlinetherapy.me/services/sesame",
+          "primary_source_url": null
+        },
+        {
+          "label": "Lemonaid Health",
+          "sublabel": "Psychiatry",
+          "primary": "$25 for the first month, then $95 per month",
+          "secondary": "$95/month",
+          "service_url": "https://onlinetherapy.me/services/lemonaid-health",
+          "primary_source_url": null
+        },
+        {
+          "label": "Calmerry",
+          "sublabel": "Online therapy",
+          "primary": "$30 to $65 off the first month, depending on plan (code CARE20)",
+          "secondary": "Published self-pay",
+          "service_url": "https://onlinetherapy.me/services/calmerry",
+          "primary_source_url": null
+        },
+        {
+          "label": "Open Path Psychotherapy Collective",
+          "sublabel": "Published per-session cash rate",
+          "primary": "$40",
+          "secondary": "$40 to $70 per individual session",
+          "service_url": "https://onlinetherapy.me/services/open-path-psychotherapy-collective",
+          "primary_source_url": "https://openpathcollective.org/frequently-asked-questions-from-therapy-seekers/"
+        },
+        {
+          "label": "Array Behavioral Care",
+          "sublabel": "Published per-session cash rate",
+          "primary": "$75",
+          "secondary": "$60 , $75 or $107.50 per therapy session; $275 initial therapy evaluation",
+          "service_url": "https://onlinetherapy.me/services/array-behavioral-care",
+          "primary_source_url": "https://arraybc.com/get-care/billing-fees/"
+        }
+      ]
+    },
+    {
+      "slug": "medicare-medicaid-therapy-2027",
+      "kicker": "2027 Real-Cost Card 07",
+      "title": "2027 Medicare & Medicaid Online Therapy Real Cost",
+      "subtitle": "Exact CY 2027 Medicare Part B visit-by-visit math plus state Medicaid online therapy coverage.",
+      "direct_answer": "2027 Medicare Part B has a $292 deductible (cleared around visit 3 for an LCSW) followed by $28.16 per 60-minute session (20%); Medicaid covers online therapy at $0 to nominal copays.",
+      "checked_date": "2026-12-23",
+      "source_summary": "CMS CY 2027 Physician Fee Schedule & state Medicaid telehealth schedules (checked 2026-12-23)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/medicare-therapy-cost",
+      "highlights": [
+        {
+          "label": "2027 Part B Deductible",
+          "value": "$292",
+          "note": "CMS annual outpatient deductible"
+        },
+        {
+          "label": "After Deductible",
+          "value": "$28.16",
+          "note": "20% of 60-min CPT 90837 (LCSW)"
+        },
+        {
+          "label": "Medicaid Platforms",
+          "value": "40",
+          "note": "Tracked services naming Medicaid"
+        }
+      ],
+      "table_headers": [
+        "Program / Platform",
+        "2027 Patient Cost",
+        "Coverage Rule"
+      ],
+      "rows": [
+        {
+          "label": "Original Medicare Part B (Visit 1)",
+          "sublabel": "Counselor / LCSW intake (national)",
+          "primary": "$131.77",
+          "secondary": "Applies to $292 deductible",
+          "service_url": null,
+          "primary_source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
+        },
+        {
+          "label": "Original Medicare Part B (After Met)",
+          "sublabel": "60-min CPT 90837 (20% coinsurance)",
+          "primary": "$28.16",
+          "secondary": "Met on visit 3; $372.59 first 5 visits",
+          "service_url": null,
+          "primary_source_url": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
+        },
+        {
+          "label": "Geode Health (Medicare)",
+          "sublabel": "Takes Medicare",
+          "primary": "Depends on your plan",
+          "secondary": "Permanent home telehealth",
+          "service_url": "https://onlinetherapy.me/services/geode-health",
+          "primary_source_url": "https://geodehealth.com/insurances/"
+        },
+        {
+          "label": "Heading Health (Medicare)",
+          "sublabel": "Takes Medicare",
+          "primary": "Depends on your plan",
+          "secondary": "Permanent home telehealth",
+          "service_url": "https://onlinetherapy.me/services/heading-health",
+          "primary_source_url": "https://headinghealth.com/about-us/faq"
+        },
+        {
+          "label": "Rula (Medicaid)",
+          "sublabel": "Medicaid: managed Medicaid for select states and insurers; therapy only",
+          "primary": "$0 to low copay",
+          "secondary": "State Medicaid plans accepted",
+          "service_url": "https://onlinetherapy.me/services/rula",
+          "primary_source_url": "https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients"
+        },
+        {
+          "label": "Brightside Health (Medicaid)",
+          "sublabel": "Medicaid: some plans in Oregon, North Carolina, Nebraska and Washington",
+          "primary": "$0 to low copay",
+          "secondary": "State Medicaid plans accepted",
+          "service_url": "https://onlinetherapy.me/services/brightside-health",
+          "primary_source_url": "https://www.brightside.com/insurance/"
+        }
+      ]
+    },
+    {
+      "slug": "major-insurers-copay-2027",
+      "kicker": "2027 Real-Cost Card 08",
+      "title": "2027 Online Therapy by Major Insurer: Aetna, BCBS, Cigna, UHC",
+      "subtitle": "Verified in-network online therapy platform counts and typical copays across the 6 biggest US payers.",
+      "direct_answer": "Across tracked clinics, 74 name Aetna, 82 name BCBS, 72 name Cigna, and 77 name UnitedHealthcare in network, with published copays of $0 to $36.",
+      "checked_date": "2026-12-23",
+      "source_summary": "Service insurance acceptance pages across 10 US payers (checked 2026-12-23)",
+      "page_url": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027",
+      "card_image_png_1200x630": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/card.png",
+      "pin_image_png_1000x1500": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/pin.png",
+      "related_guide_url": "https://onlinetherapy.me/insurance",
+      "highlights": [
+        {
+          "label": "Aetna / BCBS",
+          "value": "74 / 82",
+          "note": "Tracked services naming each plan"
+        },
+        {
+          "label": "Cigna / UHC",
+          "value": "72 / 77",
+          "note": "Tracked services naming each plan"
+        },
+        {
+          "label": "Published Copays",
+          "value": "$0-$36",
+          "note": "Once annual deductible is satisfied"
+        }
+      ],
+      "table_headers": [
+        "Insurance Plan",
+        "Top In-Network Platforms",
+        "Typical Copay"
+      ],
+      "rows": [
+        {
+          "label": "Aetna",
+          "sublabel": "74 services name Aetna in network",
+          "primary": "Blossom Health, BetterHelp, Rula",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        },
+        {
+          "label": "Blue Cross Blue Shield",
+          "sublabel": "82 services name Blue Cross Blue Shield in network",
+          "primary": "Blossom Health, BetterHelp, Talkiatry",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        },
+        {
+          "label": "Cigna",
+          "sublabel": "72 services name Cigna in network",
+          "primary": "Blossom Health, BetterHelp, Rula",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        },
+        {
+          "label": "UnitedHealthcare",
+          "sublabel": "77 services name UnitedHealthcare in network",
+          "primary": "Blossom Health, BetterHelp, Rula",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        },
+        {
+          "label": "Medicare",
+          "sublabel": "51 services name Medicare in network",
+          "primary": "Rula, Brightside Health, Talkspace",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        },
+        {
+          "label": "Medicaid",
+          "sublabel": "40 services name Medicaid in network",
+          "primary": "Rula, Brightside Health",
+          "secondary": "$0 to $36 typical copay",
+          "service_url": null,
+          "primary_source_url": null
+        }
+      ]
+    }
+  ],
+  "structured_qa": [
+    {
+      "id": "qa-cost-2027-overview",
+      "category": "Insurance vs. Cash",
+      "question": "How much does online therapy actually cost in 2027 with vs. without insurance?",
+      "short_answer": "Across 152 tracked US services, published insured therapy copays span $0 to $36 per session once the deductible is met, while self-pay sessions carry a median published price of $150 ($40 to $275 across 31 services publishing per-session cash rates).",
+      "evidence_facts": [
+        {
+          "label": "Insured copay range (published)",
+          "value": "$0 to $36 per session"
+        },
+        {
+          "label": "Self-pay per-session median",
+          "value": "$150 (7 services at or under $100)"
+        },
+        {
+          "label": "Services tracked & verified",
+          "value": "152 US online therapy & psychiatry platforms"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/prices"
+    },
+    {
+      "id": "qa-talkspace-rula-betterhelp-2027",
+      "category": "Insurance vs. Cash",
+      "question": "Which is cheaper in 2027: Talkspace, Rula, Brightside, or BetterHelp?",
+      "short_answer": "With in-network commercial insurance and a copay plan, Talkspace ($15 average copay/session), Rula ($15 average per session with insurance), and Brightside ($25 average copay/session) cost far less per session than BetterHelp's cash subscription ($70 to $100/week). Without insurance, cash-pay options like Online-Therapy.com, Grouport, and BetterHelp often beat full pre-deductible in-network rates.",
+      "evidence_facts": [
+        {
+          "label": "Talkspace (insured)",
+          "value": "$15 average copay/session"
+        },
+        {
+          "label": "Rula (insured)",
+          "value": "$15 average per session with insurance"
+        },
+        {
+          "label": "BetterHelp (self-pay)",
+          "value": "$70 to $100/week"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/compare/betterhelp-vs-talkspace"
+    },
+    {
+      "id": "qa-january-deductible-full-price",
+      "category": "Deductible Reset",
+      "question": "Do I pay full price for online therapy in January 2027 before my deductible is met?",
+      "short_answer": "Often yes. On calendar-year health plans, your deductible resets on January 1. Until it is met, an in-network therapy hour typically bills at your insurer's contracted rate ($105 to $181 across US states and carriers) unless your specific plan covers mental health visits for a flat copay before the deductible.",
+      "evidence_facts": [
+        {
+          "label": "Typical pre-deductible in-network hour",
+          "value": "$105 to $181 (Transparency in Coverage files)"
+        },
+        {
+          "label": "2027 IRS HDHP minimum deductible",
+          "value": "$1,750 individual / $3,500 family (IRS Rev. Proc. 2026-24)",
+          "sourceUrl": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf"
+        },
+        {
+          "label": "HDHP pre-deductible telehealth rule",
+          "value": "Plans are permitted (not required) to cover telehealth before deductible without losing HSA eligibility",
+          "sourceUrl": "https://www.irs.gov/pub/irs-drop/n-26-05.pdf"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy"
+    },
+    {
+      "id": "qa-cash-cheaper-than-deductible",
+      "category": "Deductible Reset",
+      "question": "When is self-pay online therapy cheaper than using insurance before my deductible is met?",
+      "short_answer": "Self-pay wins in the short term when your plan requires full contracted rates ($105 to $181/session) before a high deductible you do not expect to meet, and a cash platform's weekly or per-session rate is lower. If you will hit your deductible anyway through other medical care, billing in-network therapy counts toward both your deductible and out-of-pocket maximum.",
+      "evidence_facts": [
+        {
+          "label": "In-network pre-deductible span",
+          "value": "$105 to $181 per 45-60 min hour"
+        },
+        {
+          "label": "Cash per-session median",
+          "value": "$150"
+        },
+        {
+          "label": "Out-of-pocket max credit",
+          "value": "Only covered in-network sessions count toward annual deductible & OOP max"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/insurance/session-price"
+    },
+    {
+      "id": "qa-hsa-fsa-online-therapy-cards",
+      "category": "HSA & FSA",
+      "question": "Which online therapy platforms take an HSA or FSA card directly at checkout in 2027?",
+      "short_answer": "26 of 47 online therapy services whose pages state their policy accept an HSA or FSA debit card directly at checkout, while 2 require paying with a regular card and submitting an itemized receipt for reimbursement.",
+      "evidence_facts": [
+        {
+          "label": "Accept HSA/FSA card at checkout",
+          "value": "26 of 47 stated services"
+        },
+        {
+          "label": "Reimburse via itemized receipt",
+          "value": "2 services"
+        },
+        {
+          "label": "IRS medical expense authority",
+          "value": "IRS Publication 502 (therapy received as medical treatment & psychiatric care)",
+          "sourceUrl": "https://www.irs.gov/publications/p502"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/online-therapy-hsa-fsa"
+    },
+    {
+      "id": "qa-fsa-dec31-jan1-rules",
+      "category": "HSA & FSA",
+      "question": "Can I use my full 2027 health FSA election for therapy on January 1, and what happens to leftover 2026 funds?",
+      "short_answer": "Yes. Under IRS Publication 969 uniform-coverage rules, your entire 2027 health FSA election is available on day one of the plan year (January 1 for calendar-year plans) before payroll deductions accrue. Unused 2026 FSA funds generally expire Dec 31 unless your employer offers up to a 2.5-month grace period or up to a $680 carryover; HSA balances never expire.",
+      "evidence_facts": [
+        {
+          "label": "Jan 1 full FSA election access",
+          "value": "Full annual election available on Day 1 (IRS Pub. 969)",
+          "sourceUrl": "https://www.irs.gov/publications/p969"
+        },
+        {
+          "label": "Max 2026 FSA carryover into 2027",
+          "value": "$680 (or up to 2.5-month grace period if offered)",
+          "sourceUrl": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+        },
+        {
+          "label": "HSA rollover rule",
+          "value": "No expiration; funds stay in account even across job changes",
+          "sourceUrl": "https://www.irs.gov/publications/p969"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/online-therapy-hsa-fsa"
+    },
+    {
+      "id": "qa-online-psychiatrist-cost-2027",
+      "category": "Psychiatry & Medication",
+      "question": "How much does an online psychiatrist cost in 2027 without insurance vs. with insurance?",
+      "short_answer": "Without insurance, a full initial psychiatric evaluation carries a published median cost of $240 and follow-up visits carry a median of $159. With in-network insurance, platforms publishing copays report typical visits from $22 to $87.",
+      "evidence_facts": [
+        {
+          "label": "First psychiatric eval cash median",
+          "value": "$240 (19 general services)"
+        },
+        {
+          "label": "Follow-up visit cash median",
+          "value": "$159 (21 general services)"
+        },
+        {
+          "label": "Insured psychiatry copay range",
+          "value": "$22 to $87"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/research/psychiatrist-cost"
+    },
+    {
+      "id": "qa-online-psychiatry-prescribing-2027",
+      "category": "Psychiatry & Medication",
+      "question": "Can an online psychiatrist prescribe antidepressants or ADHD medication in 2027?",
+      "short_answer": "Licensed online psychiatrists and psychiatric nurse practitioners routinely prescribe non-controlled medications such as SSRIs, SNRIs, and Wellbutrin across all 50 states. Controlled stimulants (like Adderall or Vyvanse) depend on state telehealth rules and each clinic's DEA prescribing policy, with many major online therapy platforms offering non-stimulant ADHD care only.",
+      "evidence_facts": [
+        {
+          "label": "Non-controlled meds (SSRIs/SNRIs)",
+          "value": "Broadly prescribed online across Brightside, Talkspace, Rula, Sesame, Mindpath"
+        },
+        {
+          "label": "Controlled stimulants & benzos",
+          "value": "Clinic- and state-restricted under DEA telehealth rules"
+        },
+        {
+          "label": "Fastest cash medication visits",
+          "value": "Short visits from $39 to $129"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/online-psychiatry"
+    },
+    {
+      "id": "qa-couples-therapy-insurance-2027",
+      "category": "Couples Therapy",
+      "question": "Does health insurance cover online couples therapy in 2027?",
+      "short_answer": "Insurance rarely covers general marriage counseling on its own, but 9 of 16 dedicated online couples therapy platforms bill insurance directly when sessions are billed as family psychotherapy (CPT 90847) treating a diagnosed mental health condition of one partner.",
+      "evidence_facts": [
+        {
+          "label": "Dedicated two-partner platforms",
+          "value": "16 services (9 bill insurance directly)"
+        },
+        {
+          "label": "Insurance billing code",
+          "value": "CPT 90847 (family psychotherapy with patient present; requires medical necessity)"
+        },
+        {
+          "label": "HSA/FSA rule for marriage counseling",
+          "value": "IRS excludes general marital counseling unless treating a diagnosed condition",
+          "sourceUrl": "https://www.irs.gov/individuals/frequently-asked-questions-about-medical-expenses-related-to-nutrition-wellness-and-general-health"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/online-couples-therapy"
+    },
+    {
+      "id": "qa-couples-therapy-cash-cost-2027",
+      "category": "Couples Therapy",
+      "question": "What does online couples therapy cost without insurance in 2027?",
+      "short_answer": "Self-pay online couples therapy generally runs $65 to $100+ per week on subscription brands (such as BetterHelp/ReGain or Online-Therapy.com Couples) or $120 to $250+ per individual joint session on marketplace clinics, while structured non-therapy relationship coaching (such as OurRitual) offers a lower-cost self-pay alternative without clinical diagnosis.",
+      "evidence_facts": [
+        {
+          "label": "Cheapest insured couples option",
+          "value": "Talkspace ($15 average copay/session (most insured members pay $0))"
+        },
+        {
+          "label": "Dedicated couples billing code",
+          "value": "CPT 90847 pre-deductible rates vary by state and carrier"
+        },
+        {
+          "label": "Non-therapy coaching option",
+          "value": "OurRitual: From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA."
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/insurance/couples-therapy-cost"
+    },
+    {
+      "id": "qa-cheapest-cash-therapy-2027",
+      "category": "Self-Pay & Discounts",
+      "question": "What is the cheapest verified online therapy without insurance in January 2027?",
+      "short_answer": "Among 31 services publishing per-session self-pay prices, 7 start at or under $100 per session (lowest $40, median $150). Therapist-led online group therapy (Grouport) and verified January new-patient discounts (6 active directly on services' own pages as of 2026-12-01) lower first-month cash costs further.",
+      "evidence_facts": [
+        {
+          "label": "Published per-session floor",
+          "value": "$40 (Open Path Psychotherapy Collective)"
+        },
+        {
+          "label": "Services at or under $100/session",
+          "value": "7 of 31 publishing session rates"
+        },
+        {
+          "label": "Active verified new-patient offers",
+          "value": "6 offers verified directly on provider pages (2026-12-01)"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/discounts"
+    },
+    {
+      "id": "qa-free-therapy-new-year-2027",
+      "category": "Self-Pay & Discounts",
+      "question": "How can I get free or $0-copay online therapy in January 2027?",
+      "short_answer": "Four verifiable routes deliver $0 sessions: employer Employee Assistance Programs (typically 3 to 8 free sessions per issue that reset with the new year), state Medicaid plans ($0 or nominal copays at Medicaid-accepting online clinics), $0-copay employer or Medicare Advantage telehealth benefits, and sliding-scale/community mental health clinics.",
+      "evidence_facts": [
+        {
+          "label": "Employer EAP benefit",
+          "value": "Usually 3 to 8 free short-term sessions (29 CFR 2590.732)"
+        },
+        {
+          "label": "Medicaid online therapy",
+          "value": "40 services name Medicaid in eligible states"
+        },
+        {
+          "label": "Crisis & veteran support",
+          "value": "988 Lifeline (free 24/7) and VA Vet Centers / Military OneSource"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/free-online-therapy"
+    },
+    {
+      "id": "qa-medicare-therapy-2027-math",
+      "category": "Medicare & Medicaid",
+      "question": "What does online therapy cost with Original Medicare Part B in January 2027?",
+      "short_answer": "In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. For a 60-minute telehealth session with an LCSW, LPC, or LMFT, visit 1 costs about $131.77, the deductible clears around visit 3, and each subsequent session costs about $28.16 nationally (home telehealth for mental health is permanently covered).",
+      "evidence_facts": [
+        {
+          "label": "2027 Part B annual deductible",
+          "value": "$292 (CMS)",
+          "sourceUrl": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles"
+        },
+        {
+          "label": "Visit 1 (counselor/LCSW intake)",
+          "value": "$131.77 national amount"
+        },
+        {
+          "label": "After deductible (60-min CPT 90837)",
+          "value": "$28.16 (20% coinsurance; $372.59 total across first 5 visits)"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/medicare-therapy-cost"
+    },
+    {
+      "id": "qa-medicaid-online-therapy-2027",
+      "category": "Medicare & Medicaid",
+      "question": "Does Medicaid cover online therapy in 2027, and which platforms accept it?",
+      "short_answer": "Yes. State Medicaid programs cover outpatient telehealth therapy in all 50 states and DC, typically with $0 to $3 copays, though coverage is administered state by state through managed care plans. 40 tracked online therapy and psychiatry platforms explicitly list Medicaid in eligible states.",
+      "evidence_facts": [
+        {
+          "label": "Platforms naming Medicaid",
+          "value": "40 services in eligible states"
+        },
+        {
+          "label": "Typical patient copay",
+          "value": "$0 in most states (nominal copay in a few adult plans)"
+        },
+        {
+          "label": "Coverage verification",
+          "value": "Check both state and exact Medicaid MCO (e.g., Molina, Centene, Amerigroup)"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/does-medicaid-cover-therapy"
+    },
+    {
+      "id": "qa-major-insurers-2027",
+      "category": "Major Insurance Plans",
+      "question": "Which online therapy platforms take Aetna, BCBS, Cigna, or UnitedHealthcare in 2027?",
+      "short_answer": "Across our verified catalog, 74 services name Aetna in network, 82 name Blue Cross Blue Shield, 72 name Cigna, and 77 name UnitedHealthcare. National multi-payer platforms like Talkspace, Rula, Brightside, and Grow Therapy verify your exact 2027 copay online before your first session.",
+      "evidence_facts": [
+        {
+          "label": "Aetna / BCBS in-network counts",
+          "value": "74 Aetna | 82 Blue Cross Blue Shield"
+        },
+        {
+          "label": "Cigna / UHC in-network counts",
+          "value": "72 Cigna | 77 UnitedHealthcare"
+        },
+        {
+          "label": "Before booking step",
+          "value": "Run instant eligibility check to confirm whether copay applies before or after deductible"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/insurance"
+    },
+    {
+      "id": "qa-betterhelp-insurance-2027",
+      "category": "Major Insurance Plans",
+      "question": "Does BetterHelp take insurance in 2027, or only HSA/FSA cards?",
+      "short_answer": "BetterHelp has historically operated as a self-pay subscription platform accepting HSA/FSA cards and now participates with select health plans in limited states/employers; if you want broad in-network billing for Aetna, BCBS, Cigna, or UnitedHealthcare with a typical $0 to $30 copay, compare Talkspace, Rula, Brightside, or Grow Therapy first.",
+      "evidence_facts": [
+        {
+          "label": "BetterHelp HSA/FSA acceptance",
+          "value": "Accepts HSA and FSA cards at checkout"
+        },
+        {
+          "label": "Broad commercial in-network peers",
+          "value": "Talkspace, Rula, Brightside Health, Grow Therapy, Headway"
+        },
+        {
+          "label": "Employer EAP coverage",
+          "value": "Check whether your employer funds free sessions before paying cash"
+        }
+      ],
+      "visual_card_url": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027",
+      "visual_card_png": "https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/card.png",
+      "deep_guide_url": "https://onlinetherapy.me/blog/does-betterhelp-take-insurance-2027"
+    }
+  ]
+}

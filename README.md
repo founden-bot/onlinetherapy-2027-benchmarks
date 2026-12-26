@@ -162,3 +162,21 @@ Free to cite, mirror, and build upon with attribution to **OnlineTherapy.me** (`
 - 2027 Private-Practice Software Stack & HIPAA/BAA Planner: https://onlinetherapy.me/for-therapists/practice-stack
 - 2027 Small-Business Mental Health Benefits & Published Employer Pricing: https://onlinetherapy.me/mental-health-benefits-small-business
 - Open Dataset Hub & Machine-Readable Feeds: https://onlinetherapy.me/data/therapy-rates-2027
+
+## 2027 AI Clinical Scribe & EHR Note-Taker Cost Benchmark (Verified Dec 26, 2026)
+
+| Tool / Stack | Standard Solo Monthly Price (US) | Free Tier / Trial | Monthly Note Cap | HIPAA BAA & Audio Posture |
+| --- | --- | --- | --- | --- |
+| **Berries** | $99/mo ($79/mo billed annually) | 20 free starter + 10 free/mo | Unlimited (Pro) | Automatic BAA at signup; zero audio stored |
+| **Blueprint** | $69/mo alongside EHR | 5 free sessions | Unlimited | Built-in HIPAA BAA at signup; optional all-in-one EHR |
+| **Behavioral Health Notes** | $35/mo ($300/yr annual) | 1 free trial note | 80 notes/mo | Typed shorthand only; zero audio; no PHI stored |
+| **Scribeberry (US Pro)** | $99/mo ($999/yr annual) | 3-day trial + 20 free/mo | Unlimited (Pro) | HIPAA & signed BAA for US clinics |
+| **Upheal AI Notes** | $39/mo ($99/mo EHR Pro; $1/session PAYG) | Free basic plan | Unlimited (AI Notes) | HIPAA-compliant telehealth & notes |
+| **Mentalyc** | $19.99 Mini / $39.99 Basic / $69.99 Pro | 14-day free trial | 40 / 100 / 160 notes | HIPAA BAA on all plans; couples/EMDR on Pro |
+| **SimplePractice + Note Taker** | $84-$134/mo ($49-$99 EHR + $35 add-on) | 30-day add-on trial | Native EHR | Single EHR BAA ($98-$148/mo with Care Aide) |
+
+- Interactive Break-Even Calculator: https://onlinetherapy.me/for-therapists/ai-scribe-cost
+- Berries AI 2027 Review & ROI: https://onlinetherapy.me/blog/berries-ai-review-for-therapists-pricing-hipaa-2027
+- Berries vs. Upheal vs. Mentalyc (2027): https://onlinetherapy.me/blog/berries-vs-upheal-vs-mentalyc-therapist-ai-notes-2027
+- SimplePractice AI Note Taker vs. Standalone Scribes (2027): https://onlinetherapy.me/blog/simplepractice-ai-note-taker-vs-berries-blueprint-2027
+- Permanent Zenodo Open-Data Archive (2027 Cost Cards & Q&A Pack, CC BY 4.0): https://doi.org/10.5281/zenodo.25646154 (Concept DOI: https://doi.org/10.5281/zenodo.25646153)

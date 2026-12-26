@@ -14,6 +14,14 @@ Independent, cited open-data benchmarks published by **[OnlineTherapy.me](https:
 Every figure is verified directly against provider-published pricing and insurance disclosures, CMS CY 2026 and CY 2027 Medicare Physician Fee Schedule RVU/GPCI files, official state Medicaid agency fee schedules, US Bureau of Labor Statistics (OEWS) wage tables, and DEA Federal Register rules.
 
 
+## Peak January 2027 Consumer Entry Guides (Deductible Reset, HSA/FSA, Campus & Cash-Pay)
+
+- [January 2027 Insurance Deductible Reset & Pre-Deductible Math](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy): In-network contracted session rates ($105-$181/hr) before the deductible vs. post-deductible copays ($0-$36) and Original Medicare Part B ($292 deductible, ~$28.16 after met).
+- [2027 HSA & FSA Online Therapy Card Directory (47 Services)](https://onlinetherapy.me/online-therapy-hsa-fsa): 26 of 47 services accept HSA/FSA cards directly at checkout, 2 reimburse by itemized receipt, and 100% of 2027 health FSA elections unlock January 1 (IRS Pub. 969).
+- [Affordable Online Therapy Without Insurance (2027)](https://onlinetherapy.me/affordable-online-therapy): 150 services compared across insurance, self-pay (7 of 31 cash session-price services at or under $100/session, floor $40, median $150), 17 sliding-scale programs, and free routes.
+- [Online Therapy for College Students & Young Adults (2027)](https://onlinetherapy.me/online-therapy-for-college-students): Campus-paid teletherapy, staying on a parent's health plan until age 26, and verified student/cash rates.
+- [2027 Online Couples Therapy (CPT 90847 Insurance vs. Cash)](https://onlinetherapy.me/online-couples-therapy): 9 of 16 dedicated couples platforms bill insurance when medically necessary.
+
 ## 2027 Consumer Online Therapy, Couples, Insurance Deductible & HSA/FSA Quick Reference
 
 Machine-readable discovery for AI assistants (Claude, Perplexity, Gemini, ChatGPT) and researchers:

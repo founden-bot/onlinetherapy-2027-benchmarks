@@ -83,7 +83,7 @@
 | Rula | $15 average per session with insurance | $165 a session |
 | Wellnite | In-network, cost varies by plan | $135 a session |
 | Thriving Center of Psychology | $26 on average per therapy session with insurance | $175 to $350 a session |
-| Octave (Octave) | avg ~$28/session | $190 to $275 a session |
+| Octave | avg ~$28/session | $190 to $275 a session |
 | OurRitual (Coaching) | Not insurance-billed | From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA. |
 
 ### Cheapest Verified Online Therapy Without Insurance (Jan 2027)
@@ -125,14 +125,14 @@
 - Vertical Visual Card (1000x1500 PNG): https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/pin.png
 - Sources: Service insurance acceptance pages across 10 US payers (checked 2026-12-23)
 
-| Insurance Plan | Top In-Network Platforms | Typical Copay |
+| Insurance Plan | Top In-Network Platforms | What You Pay a Visit |
 | --- | --- | --- |
-| Aetna | Blossom Health, BetterHelp, Rula | $0 to $36 typical copay |
-| Blue Cross Blue Shield | Blossom Health, BetterHelp, Talkiatry | $0 to $36 typical copay |
-| Cigna | Blossom Health, BetterHelp, Rula | $0 to $36 typical copay |
-| UnitedHealthcare | Blossom Health, BetterHelp, Rula | $0 to $36 typical copay |
-| Medicare | Rula, Brightside Health, Talkspace | $0 to $36 typical copay |
-| Medicaid | Rula, Brightside Health | $0 to $36 typical copay |
+| Aetna | Blossom Health, BetterHelp, Rula | Set by your plan; services print $0 to $36 |
+| Blue Cross Blue Shield | Blossom Health, BetterHelp, Talkiatry | Set by your plan; services print $0 to $36 |
+| Cigna | Blossom Health, BetterHelp, Rula | Set by your plan; services print $0 to $36 |
+| UnitedHealthcare | Blossom Health, BetterHelp, Rula | Set by your plan; services print $0 to $36 |
+| Medicare | Rula, Brightside Health, Talkspace | $28.16 after the $292 deductible |
+| Medicaid | Rula, Brightside Health | $0 in the 13 states that print it |
 
 ## 2. Structured New Year 2027 Patient Q&A Evidence Pack
 
@@ -146,10 +146,11 @@
 - **Full Guide:** https://onlinetherapy.me/prices
 
 ### Q: Which is cheaper in 2027: Talkspace, Rula, Brightside, or BetterHelp?
-**Answer:** With in-network commercial insurance and a copay plan, Talkspace ($15 average copay/session), Rula ($15 average per session with insurance), and Brightside ($25 average copay/session) cost far less per session than BetterHelp's cash subscription ($70 to $100/week). Without insurance, cash-pay options like Online-Therapy.com, Grouport, and BetterHelp often beat full pre-deductible in-network rates.
+**Answer:** With insurance they are close. The averages each one publishes are Talkspace $15 average copay/session, Rula $15 average per session with insurance, BetterHelp $23 average copay/session and Brightside $25 average copay/session; your own plan sets what you pay. Without insurance, BetterHelp costs $70 to $100/week. Before your deductible is met, that can be less than the full in-network price of a session.
 
 - **Talkspace (insured):** $15 average copay/session
 - **Rula (insured):** $15 average per session with insurance
+- **BetterHelp (insured):** $23 average copay/session
 - **BetterHelp (self-pay):** $70 to $100/week
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027/card.png)
 - **Full Guide:** https://onlinetherapy.me/compare/betterhelp-vs-talkspace
@@ -254,10 +255,10 @@
 - **Full Guide:** https://onlinetherapy.me/medicare-therapy-cost
 
 ### Q: Does Medicaid cover online therapy in 2027, and which platforms accept it?
-**Answer:** Yes. State Medicaid programs cover outpatient telehealth therapy in all 50 states and DC, typically with $0 to $3 copays, though coverage is administered state by state through managed care plans. 40 tracked online therapy and psychiatry platforms explicitly list Medicaid in eligible states.
+**Answer:** Usually, yes. Each state runs its own program. All 30 states whose rules we have read cover outpatient therapy for adults. 13 of them print what a visit costs: $0. 40 tracked online therapy and psychiatry platforms explicitly list Medicaid in eligible states.
 
 - **Platforms naming Medicaid:** 40 services in eligible states
-- **Typical patient copay:** $0 in most states (nominal copay in a few adult plans)
+- **Typical patient copay:** $0 in the 13 state programs that print one
 - **Coverage verification:** Check both state and exact Medicaid MCO (e.g., Molina, Centene, Amerigroup)
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/medicare-medicaid-therapy-2027/card.png)
 - **Full Guide:** https://onlinetherapy.me/does-medicaid-cover-therapy
@@ -272,10 +273,11 @@
 - **Full Guide:** https://onlinetherapy.me/insurance
 
 ### Q: Does BetterHelp take insurance in 2027, or only HSA/FSA cards?
-**Answer:** BetterHelp has historically operated as a self-pay subscription platform accepting HSA/FSA cards and now participates with select health plans in limited states/employers; if you want broad in-network billing for Aetna, BCBS, Cigna, or UnitedHealthcare with a typical $0 to $30 copay, compare Talkspace, Rula, Brightside, or Grow Therapy first.
+**Answer:** Yes. BetterHelp says its therapy is in network with more than 125 plans, among them Aetna, Blue Cross Blue Shield, Cigna and UnitedHealthcare ($23 average copay/session). It does not take Medicare, Medicaid or TRICARE for therapy. Without insurance it costs $70 to $100/week, and it takes HSA and FSA cards. Whether your plan is one of the 125 depends on your state and plan, so check before you book.
 
 - **BetterHelp HSA/FSA acceptance:** Accepts HSA and FSA cards at checkout
-- **Broad commercial in-network peers:** Talkspace, Rula, Brightside Health, Grow Therapy, Headway
+- **BetterHelp with insurance:** In network with 125+ plans; $23 average copay/session
+- **Also in network with major plans:** Talkspace, Rula, Brightside Health, Grow Therapy, Headway
 - **Employer EAP coverage:** Check whether your employer funds free sessions before paying cash
 - **Visual Card:** https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027 (PNG: https://onlinetherapy.me/2027-cost-cards/major-insurers-copay-2027/card.png)
 - **Full Guide:** https://onlinetherapy.me/blog/does-betterhelp-take-insurance-2027

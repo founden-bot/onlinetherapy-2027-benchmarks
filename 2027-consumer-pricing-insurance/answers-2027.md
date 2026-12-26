@@ -43,7 +43,7 @@ Across 152 tracked US services, published insured therapy copays span $0 to $36 
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/prices
 
 ### Which is cheaper in 2027: Talkspace, Rula, Brightside, or BetterHelp?
-With in-network commercial insurance and a copay plan, Talkspace ($15 average copay/session), Rula ($15 average per session with insurance), and Brightside ($25 average copay/session) cost far less per session than BetterHelp's cash subscription ($70 to $100/week). Without insurance, cash-pay options like Online-Therapy.com, Grouport, and BetterHelp often beat full pre-deductible in-network rates.
+With insurance they are close. The averages each one publishes are Talkspace $15 average copay/session, Rula $15 average per session with insurance, BetterHelp $23 average copay/session and Brightside $25 average copay/session; your own plan sets what you pay. Without insurance, BetterHelp costs $70 to $100/week. Before your deductible is met, that can be less than the full in-network price of a session.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/compare/betterhelp-vs-talkspace
 
 ### Do I pay full price for online therapy in January 2027 before my deductible is met?
@@ -91,7 +91,7 @@ In 2027, Original Medicare Part B requires meeting a $292 annual deductible firs
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/medicare-therapy-cost
 
 ### Does Medicaid cover online therapy in 2027, and which platforms accept it?
-Yes. State Medicaid programs cover outpatient telehealth therapy in all 50 states and DC, typically with $0 to $3 copays, though coverage is administered state by state through managed care plans. 40 tracked online therapy and psychiatry platforms explicitly list Medicaid in eligible states.
+Usually, yes. Each state runs its own program. All 30 states whose rules we have read cover outpatient therapy for adults. 13 of them print what a visit costs: $0. 40 tracked online therapy and psychiatry platforms explicitly list Medicaid in eligible states.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/does-medicaid-cover-therapy
 
 ### Which online therapy platforms take Aetna, BCBS, Cigna, or UnitedHealthcare in 2027?
@@ -99,7 +99,7 @@ Across our verified catalog, 74 services name Aetna in network, 82 name Blue Cro
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/insurance
 
 ### Does BetterHelp take insurance in 2027, or only HSA/FSA cards?
-BetterHelp has historically operated as a self-pay subscription platform accepting HSA/FSA cards and now participates with select health plans in limited states/employers; if you want broad in-network billing for Aetna, BCBS, Cigna, or UnitedHealthcare with a typical $0 to $30 copay, compare Talkspace, Rula, Brightside, or Grow Therapy first.
+Yes. BetterHelp says its therapy is in network with more than 125 plans, among them Aetna, Blue Cross Blue Shield, Cigna and UnitedHealthcare ($23 average copay/session). It does not take Medicare, Medicaid or TRICARE for therapy. Without insurance it costs $70 to $100/week, and it takes HSA and FSA cards. Whether your plan is one of the 125 depends on your state and plan, so check before you book.
 - **Verified:** 2026-12-23 | **Cite:** https://onlinetherapy.me/blog/does-betterhelp-take-insurance-2027
 
 ### How much does BetterHelp cost in 2027 and does it take insurance?

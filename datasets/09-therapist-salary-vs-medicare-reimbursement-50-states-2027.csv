@@ -1,52 +1,52 @@
-state_code,state_name,bls_lcsw_median_usd,bls_lpc_median_usd,bls_lmft_median_usd,bls_psychologist_median_usd,medicare_2027_90837_75pct_avg_usd,gross_24sess_48wk_usd
-NY,New York,,,,,146.45,168710
-CA,California,,,,,148.63,171226
-CT,Connecticut,,,,,141.80,163354
-MN,Minnesota,,,,,138.43,159471
-MD,Maryland,,,,,143.07,164817
-DC,District of Columbia,,,,,149.04,171694
-VT,Vermont,,,,,134.58,155036
-WA,Washington,,,,,147.12,169482
-OR,Oregon,,,,,139.96,161234
-NJ,New Jersey,,,,,146.97,169315
-NM,New Mexico,,,,,132.80,152986
-CO,Colorado,,,,,141.93,163503
-VA,Virginia,,,,,142.69,164379
-NH,New Hampshire,,,,,138.92,160036
-NV,Nevada,,,,,135.41,155992
-MA,Massachusetts,,,,,144.90,166925
-WI,Wisconsin,,,,,134.12,154506
-RI,Rhode Island,,,,,139.85,161107
-ND,North Dakota,,,,,134.78,155267
-MI,Michigan,,,,,133.14,153383
-DE,Delaware,,,,,136.76,157548
-WY,Wyoming,,,,,135.77,156407
-AR,Arkansas,,,,,126.51,145740
-NC,North Carolina,,,,,133.17,153412
-ME,Maine,,,,,132.69,152853
-AK,Alaska,,,,,187.49,215988
-KS,Kansas,,,,,130.07,149841
-HI,Hawaii,,,,,142.03,163619
-ID,Idaho,,,,,130.66,150520
-GA,Georgia,,,,,135.33,155900
-FL,Florida,,,,,137.15,157993
-UT,Utah,,,,,132.56,152709
-WV,West Virginia,,,,,128.99,148596
-IL,Illinois,,,,,135.55,156154
-MO,Missouri,,,,,131.12,151054
-MS,Mississippi,,,,,127.05,146362
-SD,South Dakota,,,,,135.16,155704
-IA,Iowa,,,,,130.61,150463
-IN,Indiana,,,,,132.07,152145
-PA,Pennsylvania,,,,,135.93,156591
-LA,Louisiana,,,,,131.75,151770
-TX,Texas,,,,,136.49,157239
-TN,Tennessee,,,,,130.95,150854
-AZ,Arizona,,,,,134.22,154621
-OH,Ohio,,,,,132.18,152271
-MT,Montana,,,,,134.45,154886
-NE,Nebraska,,,,,131.10,151027
-OK,Oklahoma,,,,,129.80,149530
-KY,Kentucky,,,,,129.86,149599
-AL,Alabama,,,,,130.03,149795
-SC,South Carolina,,,,,132.19,152283
+state_code,state_name,bls_lcsw_median_usd,bls_lpc_median_usd,bls_lmft_median_usd,bls_psychologist_median_usd,medicare_2027_90837_75pct_avg_usd,from_april_1_2027_90837_75pct_avg_usd,gross_24sess_48wk_usd
+NY,New York,,,,,150.09,146.45,169759
+CA,California,,,,,152.15,148.63,172236
+CT,Connecticut,,,,,145.15,141.80,164318
+MN,Minnesota,,,,,141.80,138.43,160442
+MD,Maryland,,,,,146.46,143.07,165793
+DC,District of Columbia,,,,,152.57,149.04,172711
+VT,Vermont,,,,,140.03,134.58,156606
+WA,Washington,,,,,150.59,147.12,170482
+OR,Oregon,,,,,144.16,139.96,162444
+NJ,New Jersey,,,,,150.45,146.97,170312
+NM,New Mexico,,,,,137.82,132.80,154431
+CO,Colorado,,,,,145.29,141.93,164471
+VA,Virginia,,,,,146.22,142.69,165396
+NH,New Hampshire,,,,,142.70,138.92,161124
+NV,Nevada,,,,,140.78,135.41,157539
+MA,Massachusetts,,,,,148.32,144.90,167910
+WI,Wisconsin,,,,,138.68,134.12,155820
+RI,Rhode Island,,,,,143.15,139.85,162058
+ND,North Dakota,,,,,140.43,134.78,156894
+MI,Michigan,,,,,138.01,133.14,154780
+DE,Delaware,,,,,140.00,136.76,158481
+WY,Wyoming,,,,,140.66,135.77,157815
+AR,Arkansas,,,,,134.63,126.51,148078
+NC,North Carolina,,,,,138.09,133.17,154829
+ME,Maine,,,,,138.44,132.69,154515
+AK,Alaska,,,,,191.93,187.49,217267
+KS,Kansas,,,,,136.40,130.07,151664
+HI,Hawaii,,,,,145.78,142.03,164699
+ID,Idaho,,,,,137.69,130.66,152545
+GA,Georgia,,,,,139.91,135.33,157219
+FL,Florida,,,,,142.04,137.15,159405
+UT,Utah,,,,,138.56,132.56,154437
+WV,West Virginia,,,,,135.89,128.99,150584
+IL,Illinois,,,,,139.92,135.55,157412
+MO,Missouri,,,,,137.28,131.12,152824
+MS,Mississippi,,,,,135.19,127.05,148706
+SD,South Dakota,,,,,140.42,135.16,157219
+IA,Iowa,,,,,136.96,130.61,152292
+IN,Indiana,,,,,137.66,132.07,153755
+PA,Pennsylvania,,,,,140.13,135.93,157801
+LA,Louisiana,,,,,137.43,131.75,153412
+TX,Texas,,,,,140.21,136.49,158308
+TN,Tennessee,,,,,137.30,130.95,152683
+AZ,Arizona,,,,,139.17,134.22,156047
+OH,Ohio,,,,,137.28,132.18,153740
+MT,Montana,,,,,140.79,134.45,156712
+NE,Nebraska,,,,,137.56,131.10,152888
+OK,Oklahoma,,,,,136.33,129.80,151410
+KY,Kentucky,,,,,136.58,129.86,151534
+AL,Alabama,,,,,135.57,130.03,151390
+SC,South Carolina,,,,,137.98,132.19,153950

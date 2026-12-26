@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "14-medicare-2027-cpt-90853-group-by-locality",
   "title": "2027 Medicare CPT 90853 (Group Psychotherapy) Rates Across All 109 US MAC Localities",
-  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90853 (Group Psychotherapy) across all 109 US Medicare MAC localities, including non-facility telehealth rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes.",
+  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90853 (Group Psychotherapy) across all 109 US Medicare MAC localities, including non-facility telehealth rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes. Amounts in the year_2027 columns apply January 1 to March 31, 2027 (Public Law 119-103, signed December 12, 2026). The from_april_1_2027 columns are what current law sets after that; a bill passed by Congress (H.R. 2290) would keep the higher amounts all year and was not signed when checked on December 25, 2026. The national amounts are $34.07 ($25.55 for an LCSW, LPC or LMFT) and, from April 1, $33.28 ($24.96).",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -65,6 +65,18 @@
           },
           {
             "name": "yoy_change_pct",
+            "type": "string"
+          },
+          {
+            "name": "from_april_1_2027_nonfacility_usd",
+            "type": "string"
+          },
+          {
+            "name": "from_april_1_2027_facility_usd",
+            "type": "string"
+          },
+          {
+            "name": "from_april_1_2027_lcsw_lpc_lmft_75pct_usd",
             "type": "string"
           },
           {

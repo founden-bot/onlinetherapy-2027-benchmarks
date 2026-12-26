@@ -4,9 +4,13 @@ Complete CMS Physician Fee Schedule dataset for 2027 CPT 90791 (Psychiatric Diag
 
 - **Records:** 109
 - **Category:** Therapist Reimbursement & Pay
-- **Last Verified:** 2026-11-17
+- **Last Verified:** 2026-12-26
 - **Interactive Web Version:** https://onlinetherapy.me/for-therapists/medicare-rates/code/90791
 - **License:** CC BY 4.0 (attribution to OnlineTherapy.me)
+
+## Which 2027 amount
+
+Amounts in the year_2027 columns apply January 1 to March 31, 2027 (Public Law 119-103, signed December 12, 2026). The from_april_1_2027 columns are what current law sets after that; a bill passed by Congress (H.R. 2290) would keep the higher amounts all year and was not signed when checked on December 25, 2026. The national amounts are $175.69 ($131.77 for an LCSW, LPC or LMFT) and, from April 1, $171.63 ($128.72).
 
 ## Files
 - `12-medicare-2027-cpt-90791-intake-by-locality.csv` (UTF-8 RFC-4180 CSV)

@@ -246,7 +246,7 @@
 - **Full Guide:** https://onlinetherapy.me/free-online-therapy
 
 ### Q: What does online therapy cost with Original Medicare Part B in January 2027?
-**Answer:** In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. With an LCSW, LPC, or LMFT, the first visit is an intake and costs about $131.77, the next 60-minute session costs $140.78, the deductible is met on visit 3 ($43.72), and each 60-minute session after that costs $28.16: $372.59 for the first 5 visits at national amounts (home telehealth for mental health is permanently covered).
+**Answer:** In 2027, Original Medicare Part B requires meeting a $292 annual deductible first, then paying 20% coinsurance per session. With an LCSW, LPC, or LMFT, the first visit is an intake and costs about $131.77, the next 60-minute session costs $140.78, the deductible is met on visit 3 ($43.72), and each 60-minute session after that costs $28.16: $372.59 for the first 5 visits at Medicare's national amounts, which move up or down by area (home telehealth for mental health is permanently covered).
 
 - **2027 Part B annual deductible:** $292 (CMS) (https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles)
 - **Visit 1 (counselor/LCSW intake):** $131.77 national amount

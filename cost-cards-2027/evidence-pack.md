@@ -80,8 +80,8 @@
 | Platform | Insurance Status | Published Cash Rate |
 | --- | --- | --- |
 | Talkspace | $15 average copay/session | $109 a week |
-| Rula (Rula) | $15 average per session with insurance | $165 a session |
-| Wellnite | Self-pay only | $135 a session |
+| Rula | $15 average per session with insurance | $165 a session |
+| Wellnite | In-network, cost varies by plan | $135 a session |
 | Thriving Center of Psychology | $26 on average per therapy session with insurance | $175 to $350 a session |
 | Octave (Octave) | avg ~$28/session | $190 to $275 a session |
 | OurRitual (Coaching) | Not insurance-billed | From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA. |

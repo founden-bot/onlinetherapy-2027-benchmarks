@@ -20,7 +20,7 @@ Comparison of 22 US online couples and marriage therapy platforms, distinguishin
 | lifestance | LifeStance Health | No | In-network, cost varies by plan | In-network (varies by plan) |
 | doctor-on-demand | Doctor On Demand | No | In-network, cost varies by plan | In-network (varies by plan) |
 | wellnite | Wellnite | No | In-network, cost varies by plan | In-network (varies by plan) |
-| zencare | Zencare | No | Varies by therapist | Self-pay only |
+| zencare | Zencare | No | Varies by therapist | Varies by therapist |
 | open-path | Open Path Psychotherapy Collective | No | Cash only | Self-pay only |
 
 ## Citation

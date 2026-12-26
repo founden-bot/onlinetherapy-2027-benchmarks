@@ -117,7 +117,7 @@
       "service_name": "Zencare",
       "direct_spanish_therapist_selection": "Yes",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Free for clients to search, filter, and book consultations",
       "service_url": "https://onlinetherapy.me/services/zencare"
     },
@@ -126,7 +126,7 @@
       "service_name": "Modern Health",
       "direct_spanish_therapist_selection": "Yes",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Employer or plan benefit",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/modern-health"
     },
@@ -135,7 +135,7 @@
       "service_name": "Calmerry",
       "direct_spanish_therapist_selection": "Yes",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
       "service_url": "https://onlinetherapy.me/services/calmerry"
     },
@@ -198,7 +198,7 @@
       "service_name": "Online-Therapy.com",
       "direct_spanish_therapist_selection": "No",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
       "service_url": "https://onlinetherapy.me/services/online-therapy-com"
     },
@@ -207,7 +207,7 @@
       "service_name": "Sesame",
       "direct_spanish_therapist_selection": "No",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "From about $79 per session for Costco members (set by each provider)",
       "service_url": "https://onlinetherapy.me/services/sesame"
     },
@@ -252,7 +252,7 @@
       "service_name": "Klarity Health",
       "direct_spanish_therapist_selection": "No",
       "takes_insurance": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "From $51 per self-pay visit (each provider sets its price)",
       "service_url": "https://onlinetherapy.me/services/klarity-health"
     },

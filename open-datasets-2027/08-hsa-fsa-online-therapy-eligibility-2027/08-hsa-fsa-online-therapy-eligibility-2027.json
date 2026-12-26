@@ -30,7 +30,7 @@
       "hsa_fsa_method": "card",
       "card_at_checkout": "Yes",
       "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "Online-Therapy.com says it accepts HSA and FSA cards, though your card issuer can still authorize or decline the payment as with any other card.",
       "service_url": "https://onlinetherapy.me/services/online-therapy-com",
       "source_url": "https://www.online-therapy.com/faq"
@@ -41,7 +41,7 @@
       "hsa_fsa_method": "card",
       "card_at_checkout": "Yes",
       "cash_price": "From about $79 per session for Costco members (set by each provider)",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "Sesame says you can pay for its services with HSA, FSA or HRA funds by entering your health-account card details at checkout.",
       "service_url": "https://onlinetherapy.me/services/sesame",
       "source_url": "https://sesamecare.com/join/insured"
@@ -96,7 +96,7 @@
       "hsa_fsa_method": "card",
       "card_at_checkout": "Yes",
       "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "Calmerry does not bill insurance, and its New York page says many clients can successfully use their HSA or FSA cards for payment.",
       "service_url": "https://onlinetherapy.me/services/calmerry",
       "source_url": "https://calmerry.com/service-areas/new-york/"
@@ -236,10 +236,10 @@
     {
       "service_key": "adhd-online",
       "service_name": "ADHD Online",
-      "hsa_fsa_method": "card-or-receipt",
+      "hsa_fsa_method": "receipt",
       "card_at_checkout": "No",
       "cash_price": "$219 one-time online diagnostic evaluation",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "ADHD Online (Mentavi Health) says FSA and HSA funds may cover its services depending on your plan, and you may need to submit payment and itemized receipts for reimbursement.",
       "service_url": "https://onlinetherapy.me/services/adhd-online",
       "source_url": "https://adhdonline.com/pricing/"
@@ -272,7 +272,7 @@
       "hsa_fsa_method": "card-or-receipt",
       "card_at_checkout": "No",
       "cash_price": "Not published",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "Mindbloom says you can pay directly with your HSA or FSA card, or submit a Superbill for reimbursement.",
       "service_url": "https://onlinetherapy.me/services/mindbloom",
       "source_url": "https://help-center.mindbloom.com/en/articles/12263325-can-i-use-insurance-hsa-or-fsa-to-pay-for-mindbloom-treatment"
@@ -371,7 +371,7 @@
       "hsa_fsa_method": "eligible-unspecified",
       "card_at_checkout": "No",
       "cash_price": "$199 first month (includes initial evaluation)",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Out-of-network only",
       "policy_summary": "Done says it accepts FSA and HSA payments.",
       "service_url": "https://onlinetherapy.me/services/done",
       "source_url": "https://www.donefirst.com"
@@ -415,7 +415,7 @@
       "hsa_fsa_method": "eligible-unspecified",
       "card_at_checkout": "No",
       "cash_price": "From $51 per self-pay visit (each provider sets its price)",
-      "insured_copay": "Self-pay only",
+      "insured_copay": "Varies by therapist",
       "policy_summary": "Klarity says it accepts HSA/FSA payments, without saying how to pay.",
       "service_url": "https://onlinetherapy.me/services/klarity-health",
       "source_url": "https://www.helloklarity.com/service/adhd-treatment/"

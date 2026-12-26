@@ -25,15 +25,15 @@ sondermind,SonderMind,Yes,Yes,In-network (varies by plan),$100 to $250 per sessi
 thriveworks,Thriveworks,Yes,Yes,In-network (varies by plan),$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
 wellnite,Wellnite,No,No,In-network (varies by plan),$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
 within-health,Within Health,No,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/within-health
-online-therapy,Online-Therapy.com,No,No,Self-pay only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
-sesame,Sesame,No,No,Self-pay only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+online-therapy,Online-Therapy.com,No,No,Out-of-network only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+sesame,Sesame,No,No,Out-of-network only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
 plushcare,PlushCare,No,No,In-network (varies by plan),$169 per appointment,https://onlinetherapy.me/services/plushcare
-calmerry,Calmerry,Yes,No,Self-pay only,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
+calmerry,Calmerry,Yes,No,Out-of-network only,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
 grouport,Grouport,Yes,No,Self-pay only,"$35/week ($140/month), averaging $23-$32 per session",https://onlinetherapy.me/services/grouport
 hims-hers,Hims & Hers,No,No,Self-pay only,Not published,https://onlinetherapy.me/services/hims-hers
 joyous,Joyous,No,No,Self-pay only,Not published,https://onlinetherapy.me/services/joyous
-klarity,Klarity Health,No,No,Self-pay only,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
-zencare,Zencare,Yes,No,Self-pay only,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
+klarity,Klarity Health,No,No,Varies by therapist,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+zencare,Zencare,Yes,No,Varies by therapist,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
 affect-therapeutics,Affect,No,No,In-network (varies by plan),Not published,https://onlinetherapy.me/services/affect
 array,Array Behavioral Care,No,No,In-network (varies by plan),"$60 (30 min), $75 (45 min) or $107.50 (60 min) per therapy session; $275 initial therapy evaluation",https://onlinetherapy.me/services/array-behavioral-care
 boulder-care,Boulder Care,No,No,In-network (varies by plan),$400 a month,https://onlinetherapy.me/services/boulder-care
@@ -48,10 +48,10 @@ prosper-health,Prosper Health,No,No,In-network (varies by plan),$125 per session
 ria-health,Ria Health,No,No,In-network (varies by plan),"$175 to $449 per month (self-pay, varies by treatment plan)",https://onlinetherapy.me/services/ria-health
 spring-health,Spring Health,No,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/spring-health
 two-chairs,Two Chairs,No,Yes,In-network (varies by plan),$226/session ($260 first),https://onlinetherapy.me/services/two-chairs
-adhd-online,ADHD Online,No,No,Self-pay only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
-mindbloom,Mindbloom,No,No,Self-pay only,Not published,https://onlinetherapy.me/services/mindbloom
+adhd-online,ADHD Online,No,No,Out-of-network only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
+mindbloom,Mindbloom,No,No,Out-of-network only,Not published,https://onlinetherapy.me/services/mindbloom
 open-path,Open Path Psychotherapy Collective,No,Yes,Self-pay only,$65 one-time lifetime membership fee,https://onlinetherapy.me/services/open-path-psychotherapy-collective
-included-health,Included Health,No,Yes,Self-pay only,Not published,https://onlinetherapy.me/services/included-health
-learn-to-live,Learn to Live,No,No,Self-pay only,$149 per program subscription,https://onlinetherapy.me/services/learn-to-live
-lyra,Lyra Health,No,Yes,Self-pay only,Not published,https://onlinetherapy.me/services/lyra-health
-modern-health,Modern Health,No,No,Self-pay only,Not published,https://onlinetherapy.me/services/modern-health
+included-health,Included Health,No,Yes,Employer or plan benefit,Not published,https://onlinetherapy.me/services/included-health
+learn-to-live,Learn to Live,No,No,Employer or plan benefit,$149 per program subscription,https://onlinetherapy.me/services/learn-to-live
+lyra,Lyra Health,No,Yes,Employer or plan benefit,Not published,https://onlinetherapy.me/services/lyra-health
+modern-health,Modern Health,No,No,Employer or plan benefit,Not published,https://onlinetherapy.me/services/modern-health

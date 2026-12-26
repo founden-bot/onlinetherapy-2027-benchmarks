@@ -89,7 +89,7 @@
       "same_day_therapy": "Yes",
       "same_day_prescriber": "Yes",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "From $51 per self-pay visit (each provider sets its price)",
       "service_url": "https://onlinetherapy.me/services/klarity-health"
     },
@@ -189,7 +189,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Employer or plan benefit",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/lyra-health"
     },
@@ -199,7 +199,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Employer or plan benefit",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/modern-health"
     },
@@ -399,7 +399,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
       "service_url": "https://onlinetherapy.me/services/online-therapy-com"
     },
@@ -409,7 +409,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$57/wk ($49.50/wk with the first-month discount)",
       "service_url": "https://onlinetherapy.me/services/calmerry"
     },
@@ -469,7 +469,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "Yes",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "From about $79 per session for Costco members (set by each provider)",
       "service_url": "https://onlinetherapy.me/services/sesame"
     },
@@ -489,7 +489,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "Yes",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$199 first month (includes initial evaluation)",
       "service_url": "https://onlinetherapy.me/services/done"
     },
@@ -569,7 +569,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$219 one-time online diagnostic evaluation",
       "service_url": "https://onlinetherapy.me/services/adhd-online"
     },
@@ -579,7 +579,7 @@
       "same_day_therapy": "No",
       "same_day_prescriber": "No",
       "stated_speed": "",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/mindbloom"
     }

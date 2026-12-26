@@ -6,7 +6,7 @@ charlie-health,Charlie Health,Yes,No,,In-network (varies by plan),Not published,
 mindful-care,Mindful Care,Yes,Yes,,In-network (varies by plan),"$150 initial evaluation, then $100 per 40-minute session ($50 for 20 minutes)",https://onlinetherapy.me/services/mindful-care
 spring-health,Spring Health,Yes,Yes,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/spring-health
 thriveworks,Thriveworks,Yes,Yes,,In-network (varies by plan),$200-$240 intake / $160-$195 follow-up,https://onlinetherapy.me/services/thriveworks
-klarity,Klarity Health,Yes,Yes,,Self-pay only,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+klarity,Klarity Health,Yes,Yes,,Varies by therapist,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
 rula,Rula,No,No,,In-network (varies by plan),$150/session,https://onlinetherapy.me/services/rula
 affect-therapeutics,Affect,No,No,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/affect
 doctor-on-demand,Doctor On Demand,No,No,,In-network (varies by plan),"$134 for a 25-minute visit, $184 for a 50-minute visit",https://onlinetherapy.me/services/doctor-on-demand
@@ -16,8 +16,8 @@ lifestance,LifeStance Health,No,No,,In-network (varies by plan),"$201 to $445 pe
 sondermind,SonderMind,No,No,,In-network (varies by plan),$100 to $250 per session (SonderMind says its self-pay costs track national averages),https://onlinetherapy.me/services/sondermind
 two-chairs,Two Chairs,No,No,,In-network (varies by plan),$226/session ($260 first),https://onlinetherapy.me/services/two-chairs
 cerevity,CEREVITY,No,No,,Self-pay only,$225 a session,https://onlinetherapy.me/services/cerevity
-lyra,Lyra Health,No,No,,Self-pay only,Not published,https://onlinetherapy.me/services/lyra-health
-modern-health,Modern Health,No,No,,Self-pay only,Not published,https://onlinetherapy.me/services/modern-health
+lyra,Lyra Health,No,No,,Employer or plan benefit,Not published,https://onlinetherapy.me/services/lyra-health
+modern-health,Modern Health,No,No,,Employer or plan benefit,Not published,https://onlinetherapy.me/services/modern-health
 alma,Alma,No,No,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/alma
 amwell,Amwell,No,No,,In-network (varies by plan),~$142/session,https://onlinetherapy.me/services/amwell
 anywhere-clinic,Anywhere Clinic,No,No,,In-network (varies by plan),$150 evaluation,https://onlinetherapy.me/services/anywhere-clinic
@@ -37,16 +37,16 @@ prosper-health,Prosper Health,No,No,,In-network (varies by plan),$125 per sessio
 betterhelp,BetterHelp,No,No,,In-network (varies by plan),$70 to $100/week,https://onlinetherapy.me/services/betterhelp
 talkspace,Talkspace,No,No,,In-network (varies by plan),$69/wk,https://onlinetherapy.me/services/talkspace
 little-otter,Little Otter,No,No,,In-network (varies by plan),$200/session ($350 assessment),https://onlinetherapy.me/services/little-otter
-online-therapy,Online-Therapy.com,No,No,,Self-pay only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
-calmerry,Calmerry,No,No,,Self-pay only,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
+online-therapy,Online-Therapy.com,No,No,,Out-of-network only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+calmerry,Calmerry,No,No,,Out-of-network only,$57/wk ($49.50/wk with the first-month discount),https://onlinetherapy.me/services/calmerry
 bicycle-health,Bicycle Health,No,Yes,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/bicycle-health
 boulder-care,Boulder Care,No,Yes,,In-network (varies by plan),$400 a month,https://onlinetherapy.me/services/boulder-care
 circle-medical,Circle Medical,No,Yes,,In-network (varies by plan),$120 per appointment (self-pay),https://onlinetherapy.me/services/circle-medical
 eleanor-health,Eleanor Health,No,Yes,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/eleanor-health
 wellnite,Wellnite,No,Yes,,In-network (varies by plan),$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
-sesame,Sesame,No,Yes,,Self-pay only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+sesame,Sesame,No,Yes,,Out-of-network only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
 lemonaid-health,Lemonaid Health,No,Yes,,Self-pay only,Not published,https://onlinetherapy.me/services/lemonaid-health
-done-adhd,Done,No,Yes,,Self-pay only,$199 first month (includes initial evaluation),https://onlinetherapy.me/services/done
+done-adhd,Done,No,Yes,,Out-of-network only,$199 first month (includes initial evaluation),https://onlinetherapy.me/services/done
 goodrx-care,GoodRx Care,No,Yes,,Self-pay only,Not published,https://onlinetherapy.me/services/goodrx-care
 talkiatry,Talkiatry,No,No,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/talkiatry
 sunflower-clinic,Sunflower Clinic,No,No,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/sunflower-clinic
@@ -54,5 +54,5 @@ workit-health,Workit Health,No,No,,In-network (varies by plan),Not published,htt
 oar-health,Oar Health,No,No,,Self-pay only,"$297 every 3 months ($99 a month), medication included, after a $50 consultation",https://onlinetherapy.me/services/oar-health
 onir-health,Onir Health,No,No,,Self-pay only,Not published,https://onlinetherapy.me/services/onir-health
 ophelia,Ophelia,No,No,,In-network (varies by plan),Not published,https://onlinetherapy.me/services/ophelia
-adhd-online,ADHD Online,No,No,,Self-pay only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
-mindbloom,Mindbloom,No,No,,Self-pay only,Not published,https://onlinetherapy.me/services/mindbloom
+adhd-online,ADHD Online,No,No,,Out-of-network only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
+mindbloom,Mindbloom,No,No,,Out-of-network only,Not published,https://onlinetherapy.me/services/mindbloom

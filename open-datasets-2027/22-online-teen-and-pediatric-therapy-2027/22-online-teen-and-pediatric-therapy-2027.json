@@ -261,7 +261,7 @@
       "service_name": "Online-Therapy.com",
       "ages_served": "Adults; Teens; Couples",
       "psychiatry_for_youth": "No",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
       "service_url": "https://onlinetherapy.me/services/online-therapy-com"
     },
@@ -270,7 +270,7 @@
       "service_name": "Sesame",
       "ages_served": "Adults; Teens; Children; Couples",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "From about $79 per session for Costco members (set by each provider)",
       "service_url": "https://onlinetherapy.me/services/sesame"
     },
@@ -288,7 +288,7 @@
       "service_name": "Inclusive Therapists",
       "ages_served": "Adults; Teens; Children",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Free",
       "service_url": "https://onlinetherapy.me/services/inclusive-therapists"
     },
@@ -297,7 +297,7 @@
       "service_name": "Klarity Health",
       "ages_served": "Adults; Teens",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "From $51 per self-pay visit (each provider sets its price)",
       "service_url": "https://onlinetherapy.me/services/klarity-health"
     },
@@ -315,7 +315,7 @@
       "service_name": "Psychology Today",
       "ages_served": "Adults; Teens; Children",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Estimated price shown on each therapist's profile, set by the therapist",
       "service_url": "https://onlinetherapy.me/services/psychology-today"
     },
@@ -324,7 +324,7 @@
       "service_name": "TherapyDen",
       "ages_served": "Adults; Teens; Children",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Always free",
       "service_url": "https://onlinetherapy.me/services/therapyden"
     },
@@ -333,7 +333,7 @@
       "service_name": "Zencare",
       "ages_served": "Adults; Teens; Children; Couples; Families",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Free for clients to search, filter, and book consultations",
       "service_url": "https://onlinetherapy.me/services/zencare"
     },
@@ -432,7 +432,7 @@
       "service_name": "ADHD Online",
       "ages_served": "Children; Teens; Adults",
       "psychiatry_for_youth": "Yes",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$219 one-time online diagnostic evaluation",
       "service_url": "https://onlinetherapy.me/services/adhd-online"
     },

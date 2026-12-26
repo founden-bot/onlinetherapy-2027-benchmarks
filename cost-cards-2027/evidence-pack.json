@@ -378,7 +378,7 @@
           "primary_source_url": "https://www.talkspace.com/pricing"
         },
         {
-          "label": "Rula (Rula)",
+          "label": "Rula",
           "sublabel": "Insurance marketplace",
           "primary": "$15 average per session with insurance",
           "secondary": "$165 a session",
@@ -388,7 +388,7 @@
         {
           "label": "Wellnite",
           "sublabel": "Therapy + psychiatry",
-          "primary": "Self-pay only",
+          "primary": "In-network, cost varies by plan",
           "secondary": "$135 a session",
           "service_url": "https://onlinetherapy.me/services/wellnite",
           "primary_source_url": "https://www.wellnite.com/faq"

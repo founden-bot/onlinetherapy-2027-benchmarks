@@ -45,7 +45,7 @@
       "service_name": "Zencare",
       "dedicated_couples_program": "No",
       "insurance_access": "Varies by therapist",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Varies by therapist",
       "cash_price": "Free for clients to search, filter, and book consultations",
       "service_url": "https://onlinetherapy.me/services/zencare"
     },
@@ -63,7 +63,7 @@
       "service_name": "Modern Health",
       "dedicated_couples_program": "No",
       "insurance_access": "Employer or plan benefit",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Employer or plan benefit",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/modern-health"
     },
@@ -90,7 +90,7 @@
       "service_name": "Sesame",
       "dedicated_couples_program": "No",
       "insurance_access": "Out-of-network only",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "From about $79 per session for Costco members (set by each provider)",
       "service_url": "https://onlinetherapy.me/services/sesame"
     },
@@ -144,7 +144,7 @@
       "service_name": "Lyra Health",
       "dedicated_couples_program": "No",
       "insurance_access": "Employer or plan benefit",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Employer or plan benefit",
       "cash_price": "Not published",
       "service_url": "https://onlinetherapy.me/services/lyra-health"
     },
@@ -162,7 +162,7 @@
       "service_name": "Online-Therapy.com",
       "dedicated_couples_program": "No",
       "insurance_access": "Out-of-network only",
-      "typical_copay": "Self-pay only",
+      "typical_copay": "Out-of-network only",
       "cash_price": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
       "service_url": "https://onlinetherapy.me/services/online-therapy-com"
     },

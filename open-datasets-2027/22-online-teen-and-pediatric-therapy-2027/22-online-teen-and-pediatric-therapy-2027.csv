@@ -26,15 +26,15 @@ thriveworks,Thriveworks,Adults; Teens; Children; Couples; Families,Yes,In-networ
 thriving-center-of-psychology,Thriving Center of Psychology,Adults; Teens; Children,Yes,In-network (varies by plan),$150 - 275 / session,https://onlinetherapy.me/services/thriving-center-of-psychology
 valera-health,Valera Health,Adults; Teens,Yes,In-network (varies by plan),"Follow-up 30-minute visit, LMSW/LCSW $71.00; MD $114.77; MD (child) $118.05; NP $101.65",https://onlinetherapy.me/services/valera-health
 wellnite,Wellnite,Adults; Teens; Children; Couples; Families,Yes,In-network (varies by plan),$75 per individual session; $135 per couples session,https://onlinetherapy.me/services/wellnite
-online-therapy,Online-Therapy.com,Adults; Teens; Couples,No,Self-pay only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
-sesame,Sesame,Adults; Teens; Children; Couples,Yes,Self-pay only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
+online-therapy,Online-Therapy.com,Adults; Teens; Couples,No,Out-of-network only,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",https://onlinetherapy.me/services/online-therapy-com
+sesame,Sesame,Adults; Teens; Children; Couples,Yes,Out-of-network only,From about $79 per session for Costco members (set by each provider),https://onlinetherapy.me/services/sesame
 grouport,Grouport,Adults; Teens,No,Self-pay only,"$35/week ($140/month), averaging $23-$32 per session",https://onlinetherapy.me/services/grouport
-inclusive-therapists,Inclusive Therapists,Adults; Teens; Children,Yes,Self-pay only,Free,https://onlinetherapy.me/services/inclusive-therapists
-klarity,Klarity Health,Adults; Teens,Yes,Self-pay only,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
+inclusive-therapists,Inclusive Therapists,Adults; Teens; Children,Yes,Varies by therapist,Free,https://onlinetherapy.me/services/inclusive-therapists
+klarity,Klarity Health,Adults; Teens,Yes,Varies by therapist,From $51 per self-pay visit (each provider sets its price),https://onlinetherapy.me/services/klarity-health
 open-path,Open Path Psychotherapy Collective,Adults; Teens; Children; Couples; Families,No,Self-pay only,$65 one-time lifetime membership fee,https://onlinetherapy.me/services/open-path-psychotherapy-collective
-psychology-today,Psychology Today,Adults; Teens; Children,Yes,Self-pay only,"Estimated price shown on each therapist's profile, set by the therapist",https://onlinetherapy.me/services/psychology-today
-therapyden,TherapyDen,Adults; Teens; Children,Yes,Self-pay only,Always free,https://onlinetherapy.me/services/therapyden
-zencare,Zencare,Adults; Teens; Children; Couples; Families,Yes,Self-pay only,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
+psychology-today,Psychology Today,Adults; Teens; Children,Yes,Varies by therapist,"Estimated price shown on each therapist's profile, set by the therapist",https://onlinetherapy.me/services/psychology-today
+therapyden,TherapyDen,Adults; Teens; Children,Yes,Varies by therapist,Always free,https://onlinetherapy.me/services/therapyden
+zencare,Zencare,Adults; Teens; Children; Couples; Families,Yes,Varies by therapist,"Free for clients to search, filter, and book consultations",https://onlinetherapy.me/services/zencare
 bend-health,Bend Health,Children; Teens; Adults; Families,Yes,In-network (varies by plan),$199.99 per month,https://onlinetherapy.me/services/bend-health
 brightline,Brightline,Children; Teens; Families,Yes,In-network (varies by plan),"$200 to $350 per session (its FAQ: $350 for the first session, then $200 to $275 for each ongoing one)",https://onlinetherapy.me/services/brightline
 cartwheel,Cartwheel,Teens; Children,Yes,In-network (varies by plan),Families with Medicaid: there is no out-of-pocket cost for care.,https://onlinetherapy.me/services/cartwheel
@@ -45,5 +45,5 @@ little-otter,Little Otter,Children; Teens; Families; Adults; Couples,Yes,In-netw
 manatee,Manatee,Children; Teens,No,In-network (varies by plan),$220,https://onlinetherapy.me/services/manatee
 nocd,NOCD,Children; Teens; Adults,No,In-network (varies by plan),"$120 (30 min), $180 (45 min), $240 (60 min) per session self-pay",https://onlinetherapy.me/services/nocd
 within-health,Within Health,Adults; Teens; Families,Yes,In-network (varies by plan),Not published,https://onlinetherapy.me/services/within-health
-adhd-online,ADHD Online,Children; Teens; Adults,Yes,Self-pay only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
+adhd-online,ADHD Online,Children; Teens; Adults,Yes,Out-of-network only,$219 one-time online diagnostic evaluation,https://onlinetherapy.me/services/adhd-online
 neuroclarity,NeuroClarity,Adults; Teens; Children,No,Self-pay only,"$890 flat fee, intake through the signed Evaluation Report (after a Screening, $600 more)",https://onlinetherapy.me/services/neuroclarity

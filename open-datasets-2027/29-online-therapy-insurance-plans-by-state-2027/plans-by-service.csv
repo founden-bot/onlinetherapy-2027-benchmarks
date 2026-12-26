@@ -1,0 +1,610 @@
+service,plan_as_the_service_prints_it,states_stated,state_count_with_dc,states,read_on,source
+BetterHelp,Aetna,yes,36,AK AZ AR CA CO CT DE DC FL GA ID IL IA LA ME MD MA MI MS MO NE NV NJ NM NY NC OH OK OR PA TN TX UT VA WA WV,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Anthem,yes,12,CA CO CT GA IN KY ME MO NH NY OH VA,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Blue Cross Blue Shield,yes,20,AL AR CA HI ID IL KS MA MI MO MT NE NM NC OK RI TN TX VT WY,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Cigna,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,CareFirst,yes,3,DC MD VA,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Curative,no,,,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Highmark,yes,4,DE NY PA WV,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,UnitedHealthcare,yes,48,AL AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO NE NV NH NJ NM NY NC OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.betterhelp.com/insurance/
+BetterHelp,Optum,no,,,2026-12-26,https://www.betterhelp.com/insurance/
+Rula,Aetna,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,All Savers,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Allegiance,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Allied,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Anthem,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Ascension SmartHealth,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Benefit and Risk Management,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Blue Cross Blue Shield,yes,44,AL AK AR CA CO CT DE DC FL GA HI ID IL IN KS KY LA ME MD MA MI MN MO MT NE NV NH NJ NM NY NC OH OK OR PA RI SC TN TX UT VA WA WV WI,2026-12-26,https://www.rula.com/directory-sitemap.xml
+Rula,Carelon Behavioral Health,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Centivo,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Cigna,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Coastal TPA,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Curative,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Decent Health Plan,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,EBMS,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,First Health Network,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,GEHA,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,GPA,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Health Alliance,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Health Net of California,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,HealthEZ,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Highmark,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Kaiser Permanente (various regions including Kaiser NCAL),no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Luminare Health,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Medica,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Medical Mutual,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Meritain,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Nippon Life Insurance,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Optum,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Oscar,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Oxford,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Pinnacle Claims Management,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Premera,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Regence,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Select Health,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Sierra Health and Life,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Surest,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,TRICARE West,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,UMR,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,UnitedHealthcare (including Student Resources),no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,UPMC Health Plan,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,WebTPA,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Western Growers,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Rula,Western Health Advantage,no,,,2026-12-26,https://patientsupport.rula.com/hc/en-us/articles/26987254839067-Does-Rula-Accept-My-Insurance-A-Complete-Guide-for-Patients
+Talkspace,Aetna,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Anthem,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Blue Cross Blue Shield,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,TRICARE,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Optum,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Cigna,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Carelon,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Regence,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,Medicare,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkspace,UMR,no,,,2026-12-26,https://www.talkspace.com/coverage/insurance
+Talkiatry,Aetna,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,Blue Cross Blue Shield,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,Cigna,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,Humana,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,Oscar,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,UnitedHealthcare,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,Optum,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Talkiatry,ComPsych,no,,,2026-12-26,https://www.talkiatry.com/help-center-articles/does-talkiatry-take-my-insurance
+Blossom Health,UnitedHealthcare,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Blossom Health,Anthem,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Blossom Health,Aetna,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Blossom Health,Blue Cross Blue Shield,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Blossom Health,Cigna,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Blossom Health,Oscar,no,,,2026-12-26,https://www.joinblossomhealth.com/insurance
+Brightside Health,Cigna,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Aetna,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,UnitedHealthcare,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield,yes,28,AL AZ CA CO CT DE DC FL ID IL IN KY ME MD MI MO NV NH NC OH OR PA TX UT VA WA WV WI,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Medicare,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Medicaid,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Allied,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Ambetter,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,AmeriHealth Administrators,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Alabama,yes,1,AL,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Arizona,yes,1,AZ,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Illinois,yes,1,IL,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Indiana,yes,1,IN,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Kentucky,yes,1,KY,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Michigan,yes,1,MI,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Missouri,yes,1,MO,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of North Carolina,yes,1,NC,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Ohio,yes,1,OH,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Pennsylvania,yes,1,PA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Texas,yes,1,TX,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Cross Blue Shield of Virginia,yes,1,VA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Blue Shield of California,yes,1,CA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Florida Blue,yes,1,FL,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Highmark Delaware,yes,1,DE,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Highmark West Virginia,yes,1,WV,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Independence Blue Cross (IBX),yes,1,PA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Meritain Health,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Nebraska Total Care,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,NYCE,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Regence BlueCross BlueShield of Oregon,yes,1,OR,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Regence BlueShield of Washington,yes,1,WA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Surest,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,UMR,no,,,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem California,yes,1,CA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Colorado,yes,1,CO,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Connecticut,yes,1,CT,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Indiana,yes,1,IN,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Kentucky,yes,1,KY,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Maine,yes,1,ME,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Missouri,yes,1,MO,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield New Hampshire,yes,1,NH,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Nevada,yes,1,NV,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Ohio,yes,1,OH,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Virginia,yes,1,VA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,CareFirst BlueCross BlueShield,yes,3,DC MD VA,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Anthem Blue Cross and Blue Shield Wisconsin,yes,1,WI,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Regence BlueShield of Idaho,yes,1,ID,2026-12-26,https://www.brightside.com/insurance/
+Brightside Health,Regence BlueShield of Utah,yes,1,UT,2026-12-26,https://www.brightside.com/insurance/
+Octave,Aetna,yes,23,AZ CA CO CT DC FL GA IL MD MA MN NJ NY NC OH OR PA SC TN TX VA WA WI,2026-12-26,https://www.findoctave.com/insurance
+Octave,Anthem Blue Cross of California,yes,1,CA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Cross Blue Shield (Florida),yes,1,FL,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Cross BlueShield of Tennessee,yes,1,TN,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Cross Blue Shield of Massachusetts,yes,1,MA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Cross Blue Shield of North Carolina,yes,1,NC,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Cross Blue Shield of Texas,yes,1,TX,2026-12-26,https://www.findoctave.com/insurance
+Octave,Blue Shield of California,yes,1,CA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Capital Blue Cross,yes,1,PA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Centivo,yes,23,AZ CA CO CT DC FL GA IL MD MA MN NJ NY NC OH OR PA SC TN TX VA WA WI,2026-12-26,https://www.findoctave.com/insurance
+Octave,Cigna and Evernorth,yes,23,AZ CA CO CT DC FL GA IL MD MA MN NJ NY NC OH OR PA SC TN TX VA WA WI,2026-12-26,https://www.findoctave.com/insurance
+Octave,Health Net and MHN,yes,1,CA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Highmark Blue Cross Blue Shield,yes,1,PA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Horizon Blue Cross Blue Shield of New Jersey,yes,1,NJ,2026-12-26,https://www.findoctave.com/insurance
+Octave,Independence Blue Cross,yes,2,NJ PA,2026-12-26,https://www.findoctave.com/insurance
+Octave,Moda Health,yes,1,OR,2026-12-26,https://www.findoctave.com/insurance
+Octave,Oscar,no,,,2026-12-26,https://www.findoctave.com/insurance
+Octave,Regence BlueShield,yes,1,WA,2026-12-26,https://www.findoctave.com/insurance
+Octave,"UMR, for Mount Sinai employees",yes,1,NY,2026-12-26,https://www.findoctave.com/insurance
+Octave,UnitedHealthcare and Optum,yes,5,FL IL NY NC TX,2026-12-26,https://www.findoctave.com/insurance
+Octave,UnitedHealthcare Oxford,yes,1,NY,2026-12-26,https://www.findoctave.com/insurance
+NOCD,Aetna,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Colorado,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Connecticut,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Georgia,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Indiana,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Kentucky,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Maine,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Mississippi,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Missouri,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Nevada,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield New Hampshire,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield New York,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Ohio,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Virginia,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Blue Cross and Blue Shield Wisconsin - Commercial,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem HealthKeepers,yes,20,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Anthem Northern Virginia,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Ascension SmartHealth,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Banner Aetna,yes,1,AZ,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Care Network HMO - Michigan,yes,1,MI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross Blue Shield,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield Federal Employee Program (FEP),yes,20,CA CT DE FL MA MI MN NJ NC OH OR PA RI SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield Student Health Insurance Plan (SHIP),yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Alabama,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Arizona,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Arkansas,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Hawaii,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Illinois,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Kansas,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Louisiana,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Massachusetts,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Michigan,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Minnesota,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Montana,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of New Mexico,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of North Carolina,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of North Dakota,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Northeastern New York,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Oklahoma,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Rhode Island,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of South Carolina,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Tennessee,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Texas,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Vermont,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Western New York,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross and Blue Shield of Wyoming,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Cross of Idaho,yes,21,CA CT DE FL MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Shield of California,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Blue Shield of California (Magellan),yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,BlueChoice HealthPlan,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Capital BlueCross (CBC),yes,20,CA CT FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,CareFirst,yes,21,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Cigna,yes,50,AL AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,ClaimDOC,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Claritev (MultiPlan) PHCS,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Curative,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,EMI Health,yes,5,AZ GA NV TX UT,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Empire Blue Cross Blue Shield,yes,21,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Excellus BlueCross BlueShield,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Florida Blue,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Florida Health Care Plans,yes,1,FL,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Forest County Potawatomi,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,GEHA,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Harvard Pilgrim Health Care,yes,4,ME MA NH RI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Health Alliance Plan (HAP),yes,1,MI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,HealthPartners,yes,1,MN,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Healthcare Management Administrators,yes,2,OR WA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Highmark Delaware,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Highmark New York,yes,1,NY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Highmark PA,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Highmark WV,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Horizon Blue Cross Blue Shield,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Imagine Health,yes,13,DE FL ID IL IN KS KY NJ NM OH OK PA TX,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Independence Blue Cross (IBC),yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - Colorado Region,yes,1,CO,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - Hawaii Region,yes,1,HI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - Mid-Atlantic,yes,3,DC MD VA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - NW Region,yes,2,OR WA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - Northern California Region,yes,1,CA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser - Southern California Region,yes,1,CA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Kaiser Foundation Health Plan of Washington,yes,1,WA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Key Benefit Administrators,yes,6,AR FL KY MS OH TN,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Lee Health,yes,1,FL,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Medical Mutual,yes,48,AL AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Meritain Health,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Moda Health,yes,1,OR,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Oscar Health,yes,4,CA FL MI TN,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Partners Direct Health,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Personify Health,yes,1,AZ,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Positive Healthcare,yes,1,CA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Premera,yes,20,CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Priority Health,yes,1,MI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Regence BlueCross BlueShield of Oregon,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Regence BlueCross BlueShield of Utah,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Regence BlueShield,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Regence BlueShield of Idaho,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Regence Group Administrators,yes,2,OR WA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Sana Benefits,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Student Blue,yes,22,CA CT DE FL ID MA MI MN NJ NY NC ND OH OR PA SC TN UT VA WA WV WI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Surest,yes,1,CO,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Sutter Health Plan,yes,1,CA,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Tufts Health Plan,yes,3,MA NH RI,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,UHC Student Services,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,UMR,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,UMR - The Alliance,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,United Health Care Student Services,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,United Healthcare / Optum,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,United Healthcare Shared Services,yes,51,AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY,2026-12-26,https://www.treatmyocd.com/insurance
+NOCD,Western Health Advantage,yes,1,CA,2026-12-26,https://www.treatmyocd.com/insurance
+Alma,Anthem,yes,13,CA CO CT IN KY ME MO NV NH NY OH VA WI,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Blue Cross Blue Shield,yes,6,IL MA MI MT NC TX,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Harvard Pilgrim,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Tufts Health Plan,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Aetna,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Allied Benefit Systems,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Christian Brothers Services,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Health Scope,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Meritain,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Nippon,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Trustmark,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Trustmark Small Business Benefits,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Carelon Behavioral Health,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Sutter Health Plan,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Scripps Health Plan,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Unicare / Wellpoint,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Allegiance (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Daniel H. Cook Administrators (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Paragon Benefits (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Professional Benefit Administrators (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Southwest Service Administrators (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,S&S Healthcare Strategies (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Tall Tree Administrators (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Wellfleet Group (Cigna),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,All Savers,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,GEHA (through UnitedHealthcare Shared Services),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Health Plans Inc,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Medica (commercial plans),no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,NYC Employees PPO Plan,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Optum,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Optum Medicare Advantage,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Oscar,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Oxford,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,Surest,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,UnitedHealthcare Student Resources,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,UMR,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,UnitedHealthcare,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Alma,UnitedHealthcare Shared Services,no,,,2026-12-26,https://support.helloalma.com/hc/en-us/articles/1260801954449-Alma-s-Participating-Insurance-Plans
+Headspace Care,Aetna,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Aetna for County of San Mateo California,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Alignment Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,All Savers (United Healthcare),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Amerihealth Caritas District of Columbia (Medicaid),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,AmeriHealth of Delaware,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,AmeriHealth of New Jersey,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Arizona,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS California,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Colorado,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Connecticut,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Florida,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Georgia,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS Hawaii / HMSA,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Anthem BCBS New York (Empire NY),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Bind,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Alabama,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Arkansas,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Kansas City,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Louisiana,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Michigan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Minnesota,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of Nebraska,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross and Blue Shield of New Mexico,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Illinois,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Indiana,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Kansas,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Kentucky,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Maine,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Massachusetts,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Missouri,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Montana,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Nevada,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of New Hampshire,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of North Carolina,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Ohio,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Rhode Island,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Tennessee,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Texas,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Cross Blue Shield of Virginia,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Blue Shield of California,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,BridgeSpan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Capital Blue Cross Pennsylvania,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Capital District Physicians Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,"CareFirst BCBS (District of Columbia, Maryland, Virginia)",no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Choice Care/Humana,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Cigna,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,ConnectiCare,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Coventry Health Care of the Carolinas,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Coventry Healthcare of Florida,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Coventry Healthcare of West Virginia,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Covet Health,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,EmblemHealth GHI,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,EmblemHealth HIP,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,First Choice Health,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,HAP (Health Alliance Plan of Michigan),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,"Health Alliance Medical Plans, Inc.",no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Health Net California - Commercial Claims,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Health New England,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Health Partners of Minnesota,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,HealthSelect of Texas,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Highmark / Pennsylvania Blue Shield,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Horizon Blue Cross Blue Shield of New Jersey,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana - Employers Health,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Care Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Employers Health of Georgia,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Group Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Medical Plan-CA,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Medical Plan-KY,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Tricare East,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Humana Wisconsin Health Org.,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Independence Blue Cross PPO,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Independent Health New York,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente - Northwest (Oregon & Southwest Washington),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente - Washington,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente Colorado,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente Georgia,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente Hawaii,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,"Kaiser Permanente Mid Atlantic (MD, VA, DC)",no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente Northern California,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kaiser Permanente Southern CA,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Kelsey Care Health Plans,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Mass General Brigham Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Medica,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Medicaid,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Medicare,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Oscar Health Insurance,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Oxford Benefit Management (United Healthcare),no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Providence Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Sana Benefits,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Surest,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Sutter Health Plan,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Tricare West,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,UMR,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,United Healthcare / Optum,no,,,2026-12-26,https://www.headspace.com/online-therapy
+Headspace Care,Western Health Advantage,no,,,2026-12-26,https://www.headspace.com/online-therapy
+LifeStance Health,Absolute Total Care,yes,1,SC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Advent Health,yes,1,FL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Aetna,yes,36,AZ CA CO CT DE DC FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Allied Trades Assistance Program,yes,3,DE NJ PA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Ambetter,yes,3,KY MO OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,America's Choice Provider Network,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,America's PPO,yes,1,MN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Amerigroup (Empire BCBS),yes,1,NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,AmeriHealth Caritas Next,yes,1,NC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Anthem BCBS,yes,11,CO GA IN KY ME MO NV NH OH VA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Anthem Blue Cross,yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Anthem/Empire BCBS,yes,1,NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Ascension MissionPoint Health,yes,1,IN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Ascension SmartHealth,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Aurora Health Care (Advocate),yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Beacon,yes,32,AZ CA DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Beacon Kaiser Permanente,yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Blue Care Network of Michigan,yes,1,MI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Blue Cross Blue Shield (BCBS),yes,11,AZ IL KS MA MI MN NC OK RI TN TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Blue Shield of California,yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Buckeye Health Plan,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,CareFirst BlueCross BlueShield,yes,2,MD VA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Caresource,yes,2,OH WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Caterpillar,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Centivo,yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Claritev (MultiPlan PHCS),yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Cleveland Clinic-Specialty Agreement,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Community Care,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Community Health Options (CHO),yes,2,ME NH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Companion Benefit (BCBS),yes,1,SC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Curalinc-EAP,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Curative,yes,36,AZ CA CO CT DE DC FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Custom Design Benefits,yes,3,KY MO OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Dean Health Plan,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Deseret Mutual Benefit Admin(DMBA),yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Duly Health and Care (DuPage),yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,EMI Health,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Encore Health,yes,1,IN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Enterprise Group Planning,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Evernorth (Cigna),yes,32,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Evernorth (Cigna) (HealthPartners),yes,1,MN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,First Choice,yes,2,OR WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,GlobalHealth,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Guidehealth,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Health Alliance Plan,yes,1,MI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Health Net,yes,2,CA OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Health Payment Systems (HPS),yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Healthcare Highways,yes,5,KS MO OH OK TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,HealthChoice,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,HealthLink,yes,1,MO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,HealthPartners,yes,2,MN WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,HealthSmart,yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Highmark Blue Cross Blue Shield,yes,1,DE,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Highmark Blue Shield,yes,1,PA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Horizon Blue Cross Blue Shield,yes,1,NJ,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Independence Blue Cross,yes,3,DE NJ PA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Johns Hopkins Healthcare (JHHC),yes,2,MD VA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kaiser Permanente (NorCal),yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kaiser Permanente (Northwest),yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kaiser Permanente (SoCal),yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kaiser Permanente (Southeast),yes,1,GA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kaiser Permanente Washington,yes,1,WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Kempton,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Key Benefit Administrators,yes,1,KY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Lakeside Medical (Regal Medical),yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Lucet (BCBS of Kansas City),yes,1,KS,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Lucet (Florida Blue),yes,1,FL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Magellan,yes,5,IL NJ OH PA TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,MagnaCare,yes,1,NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,McLaren Health Plan,yes,1,MI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Medcost,yes,1,NC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Medica,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Medical College of WI,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Medical Mutual of Ohio (MMO),yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Medicare,yes,32,AZ CA CO DE FL GA IL IN KS KY ME MD MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,MediNcrease Health Plans (MHP),yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Memorial Health Partners,yes,1,GA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Mercy,yes,1,MO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Meridian Health Plan,yes,1,MI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Moda Health,yes,2,OR TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Molina Healthcare,yes,4,KY OH TX UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Motiv / Health Utah Management,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,MotivHealth (CHS),yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,MVP Health Solutions,yes,1,NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Neighborhood Health Plan,yes,1,RI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Network Health Plan (Exceedent),yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Norman Hospital (NPHO/NHealth),yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Northwell Direct,yes,35,AZ CA CO CT DE DC FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VT VA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Northwestern (NMPN),yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Ohio Health Choice,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Ohio State Health Plan (OSU),yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,OhioHealthy,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Oklahoma State Medical Association,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,"Optum, UnitedHealthcare",yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Orlando Health,yes,1,FL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,OSF Healthcare,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Pacific Source,yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Paramount,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Partners Direct Health,yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Pathways (Amita Health),yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Premera Blue Cross,yes,1,WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Priority Health,yes,1,MI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Promise Health Plan (Prisma),yes,1,SC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Providence Health Plan,yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Provider Network of America (PNOA),yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Public Employees Health Program,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Quartz,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Quest Behavioral Health,yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Regence BlueCross BlueShield,yes,2,OR UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Regence BlueShield (WA),yes,1,WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Regence BlueShield-Medicare (WA),yes,1,WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Sagamore,yes,1,IN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Samaritan Health,yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Sana Benefits,yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Select Health,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,SIHO (Deaconess OneCare),yes,1,IN,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,St. Joseph's/Candler Health,yes,1,GA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Summacare,yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Superior Health Plan,yes,1,TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,TELUS Health (BHS),yes,36,AZ CA CO CT DE DC FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,The Alliance,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Tricare East (Humana Military),yes,17,FL GA IN KY ME MD MI NH NJ NY NC OH PA RI SC TN VA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Tricare West (TriWest),yes,12,AZ CA IL KS MN MO NV OK TX UT WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,"Tricare West (TriWest), Federally Funded",yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Trilogy,yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,TriWest Healthcare Alliance,yes,4,AZ NV UT WA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,"TriWest Healthcare Alliance, VA Community Care",yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Tufts,yes,4,ME MA NH RI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,"UC Health/SBA, Commercial",yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,UnityPoint,yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,University of Utah Health Plans,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,UO Student Health,yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,UPMC,yes,1,PA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,US Family/Martin Point Health Plan,yes,2,ME NH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,WebTPA,yes,1,OK,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Wellpoint (Unicare/Healthlink),yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,WellSense Health Plan,yes,1,MA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Wisconsin Physicians Service (WPS),yes,1,WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,WISE Provider Networks,yes,1,UT,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,World Trade Center (HealthSmart),yes,2,NJ NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Zelis (HFN Network Solutions),yes,1,IL,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Alignment Healthcare (Medicare plans),yes,1,NC,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Care Oregon (Medicare plans),yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Central Health Plan of California (Medicare plans),yes,1,CA,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Devoted Health Plan (Medicare plans),yes,33,AZ CA CO DE FL GA IL IN KS KY ME MD MA MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Fidelis (Medicare plans),yes,1,NY,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Humana (Medicare plans),yes,32,AZ CA CO DE FL GA IL IN KS KY ME MD MI MN MO NV NH NJ NY NC OH OK OR PA RI SC TN TX UT VA WA WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Lucet (SCAN Health Plan) (Medicare plans),yes,3,AZ CA TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Mount Carmel Health Plan (MediGold) (Medicare plans),yes,1,OH,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Palmetto GBA Railroad Medicare (Medicare plans),yes,1,TX,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Railroad Medicare (Medicare plans),yes,3,IL MN WI,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Rocky Mountain Health Plans (RMHP) (Medicare plans),yes,1,CO,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Trillium (Medicare plans),yes,1,OR,2026-12-26,https://lifestance.com/insurance/
+LifeStance Health,Wellcare (Medicare plans),yes,2,IL KY,2026-12-26,https://lifestance.com/insurance/
+Amwell,Academic Health Plans,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,AlohaCare,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Anthem Blue Cross,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Anthem Blue Cross Blue Shield,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,ASR Health Benefits,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Avera Health Plans,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Beacon Health,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Arizona,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Kansas City,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Kansas,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Louisiana,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Nebraska,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of North Dakota,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Rhode Island,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Vermont,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Blue Cross Blue Shield of Massachusetts,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Capital Blue Cross,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Capital Health Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Cook Children's Health Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Hawaii Medical Service Association,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Health Alliance Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Health Choice Arizona,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Highmark Blue Cross Blue Shield,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Highmark Blue Shield,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Highmark Health Options,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Highmark Healthy Kids CHIP HMO,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Horizon Blue Cross Blue Shield of New Jersey,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,MVP Healthcare,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,National Association of Letter Carriers Health Benefit Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Smart Health,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Sonder Health Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Triple-S,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,UnitedHealthcare Nevada,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,Unite Health Share Ministries,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,UnitedHealthcare,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,UPMC Health Plan,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Amwell,WebTPA,no,,,2026-12-26,https://patients.amwell.com/how-it-works/insurance-coverage
+Doctor On Demand,Angle Health,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Blue Cross and Blue Shield of Minnesota,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Blue Cross and Blue Shield of Texas,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,CDPHP,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Compass Rose,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Evry Health,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Florida Health Care Plan,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Harvard Pilgrim Health Care,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Health Plans Inc,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,HealthEZ,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Humana Healthy Horizons in South Carolina,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Humana Healthy Ohio,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Humana Healthy Virginia,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Mountain Health CO-OP,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Optum,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Regence BlueCross BlueShield of Idaho,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Regence BlueCross BlueShield of Oregon,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Regence BlueCross BlueShield of Utah,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Regence BlueShield,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,SCAN Health Plan,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Surest,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,TRICARE East,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,TRICARE West,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,UnitedHealthcare,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,UMR,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/
+Doctor On Demand,Wellmark BlueCross BlueShield,no,,,2026-12-26,https://doctorondemand.com/about-us/cost-insurance/

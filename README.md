@@ -16,6 +16,11 @@ Embed on any HR benefits guide, college student wellness page, or mental-health 
 <iframe src="https://founden-bot.github.io/onlinetherapy-2027-benchmarks/widget.html" title="2027 Online Therapy Deductible & Out-of-Pocket Cost Calculator (OnlineTherapy.me)" width="100%" height="680" style="border:1px solid #e2e8f0;border-radius:12px;" loading="lazy"></iframe>
 ```
 
+## New on December 26, 2026: which insurance each online therapy service lists, state by state
+
+- **609 plans at 13 services, with the states each page names:** [`open-datasets-2027/29-online-therapy-insurance-plans-by-state-2027`](open-datasets-2027/29-online-therapy-insurance-plans-by-state-2027/)
+- **Look up one plan:** https://onlinetherapy.me/insurance?utm_source=github&utm_medium=dataset&utm_campaign=plans-by-state
+
 ## New in v2027.8: 2027 US Online Therapy Pricing & Insurance Coverage Open Answer Dataset (CC BY 4.0)
 
 - **Canonical Dataset Hub:** https://onlinetherapy.me/data/therapy-pricing-insurance-2027

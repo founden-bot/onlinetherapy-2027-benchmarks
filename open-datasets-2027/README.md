@@ -1,10 +1,10 @@
-# OnlineTherapy.me 2027 Open-Web Healthcare Cost, Insurance & Therapist Reimbursement Datasets (28 Datasets)
+# OnlineTherapy.me 2027 Open-Web Healthcare Cost, Insurance & Therapist Reimbursement Datasets (29 Datasets)
 
-Open-access, machine-readable 2027 benchmark datasets covering US online therapy insurance coverage, commercial copays, HSA/FSA rules, Medicare CPT psychotherapy locality fees (114 MAC localities), state Medicaid fee schedules, BLS therapist wages by state, malpractice insurance, cancellation fees, and clinical outcomes (**28 distinct datasets, 1,707 verified records**, licensed **CC BY 4.0**).
+Open-access, machine-readable 2027 benchmark datasets covering US online therapy insurance coverage, commercial copays, HSA/FSA rules, Medicare CPT psychotherapy locality fees (114 MAC localities), state Medicaid fee schedules, BLS therapist wages by state, malpractice insurance, cancellation fees, and clinical outcomes (**29 distinct datasets, 2,316 verified records**, licensed **CC BY 4.0**).
 
 Companion to our 12 house-styled executive benchmark PDFs in [founden-bot/onlinetherapy-2027-benchmarks](https://github.com/founden-bot/onlinetherapy-2027-benchmarks/releases/tag/v2027.1).
 
-## Dataset Catalog (28 Datasets)
+## Dataset Catalog (29 Datasets)
 
 | # | Dataset | Category | Records | Interactive Page |
 | --- | --- | --- | ---: | --- |
@@ -36,6 +36,7 @@ Companion to our 12 house-styled executive benchmark PDFs in [founden-bot/online
 | 26 | [2027 Online Therapy Financial Aid, Sliding Scale & Discount Programs Dataset](./26-online-therapy-discounts-and-financial-aid-2027/) | Consumer Transparency | 54 | [OnlineTherapy.me](https://onlinetherapy.me/discounts) |
 | 27 | [2027 Employer EAP & Small-Business Mental Health Benefits Pricing Dataset](./27-employer-eap-and-small-business-mental-health-2027/) | Employer & Group Coverage | 13 | [OnlineTherapy.me](https://onlinetherapy.me/mental-health-benefits-small-business) |
 | 28 | [2027 Online Therapy Published Clinical Outcomes & Efficacy Dataset](./28-online-therapy-clinical-outcomes-and-evidence-2027/) | Clinical Evidence | 7 | [OnlineTherapy.me](https://onlinetherapy.me/evidence) |
+| 29 | [2027 Online Therapy Insurance Plans by State](./29-online-therapy-insurance-plans-by-state-2027/) | Insurance Coverage | 609 | [OnlineTherapy.me](https://onlinetherapy.me/insurance) |
 
 ## License & Attribution
 

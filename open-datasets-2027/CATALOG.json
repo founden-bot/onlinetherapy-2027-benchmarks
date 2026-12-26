@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-13T07:03:18.047Z",
-  "dataset_count": 28,
-  "total_records": 1707,
+  "dataset_count": 29,
+  "total_records": 2316,
   "datasets": [
     {
       "slug": "01-aetna-online-therapy-coverage-2027",
@@ -226,6 +226,14 @@
       "records": 7,
       "verifiedDate": "2026-12-10",
       "canonicalUrl": "https://onlinetherapy.me/evidence"
+    },
+    {
+      "slug": "29-online-therapy-insurance-plans-by-state-2027",
+      "title": "2027 Online Therapy Insurance Plans by State",
+      "category": "Insurance Coverage",
+      "records": 609,
+      "verifiedDate": "2026-12-26",
+      "canonicalUrl": "https://onlinetherapy.me/insurance"
     }
   ]
 }

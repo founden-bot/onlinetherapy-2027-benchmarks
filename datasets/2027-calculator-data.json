@@ -1,15 +1,16 @@
 {
   "year": 2027,
   "checkedAt": "2026-12-01",
+  "insuranceFilesRead": "2026-12-23",
   "partBDeductibleUsd": 292,
-  "nationalUsualLowUsd": 71,
-  "nationalUsualHighUsd": 123,
+  "nationalUsualLowUsd": 71.23,
+  "nationalUsualHighUsd": 123.3,
   "states": {
     "AL": {
       "state": "AL",
       "stateName": "Alabama",
-      "contractedRateUsd": 96,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Alabama, UnitedHealthcare)",
+      "contractedRateUsd": 71,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 180.76,
       "medicaid90837Usd": 64.06,
       "medicaidProgram": "Alabama Medicaid"
@@ -17,8 +18,8 @@
     "AK": {
       "state": "AK",
       "stateName": "Alaska",
-      "contractedRateUsd": 189,
-      "rateSourceLabel": "Insurer transparency median (Premera Blue Cross, UnitedHealthcare)",
+      "contractedRateUsd": 193,
+      "rateSourceLabel": "Premera Blue Cross, December 2026",
       "medicare90837Usd": 255.9,
       "medicaid90837Usd": 150.79,
       "medicaidProgram": "Alaska Medicaid"
@@ -26,8 +27,8 @@
     "AZ": {
       "state": "AZ",
       "stateName": "Arizona",
-      "contractedRateUsd": 74,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross Blue Shield of Arizona, UnitedHealthcare)",
+      "contractedRateUsd": 72,
+      "rateSourceLabel": "Blue Cross Blue Shield of Arizona, December 2026",
       "medicare90837Usd": 185.56,
       "medicaid90837Usd": 129.15,
       "medicaidProgram": "AHCCCS"
@@ -36,7 +37,7 @@
       "state": "AR",
       "stateName": "Arkansas",
       "contractedRateUsd": 71,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 179.51,
       "medicaid90837Usd": 115.1,
       "medicaidProgram": "Arkansas Medicaid"
@@ -44,8 +45,8 @@
     "CA": {
       "state": "CA",
       "stateName": "California",
-      "contractedRateUsd": 92,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 108,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 202.86,
       "medicaid90837Usd": 131.97,
       "medicaidProgram": "Medi-Cal"
@@ -53,8 +54,8 @@
     "CO": {
       "state": "CO",
       "stateName": "Colorado",
-      "contractedRateUsd": 80,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 83,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 193.72,
       "medicaid90837Usd": 130.45,
       "medicaidProgram": "Colorado Medicaid"
@@ -62,8 +63,8 @@
     "CT": {
       "state": "CT",
       "stateName": "Connecticut",
-      "contractedRateUsd": 89,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 88,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 193.53,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -72,7 +73,7 @@
       "state": "DE",
       "stateName": "Delaware",
       "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 186.67,
       "medicaid90837Usd": null,
       "medicaidProgram": "Delaware Medicaid"
@@ -80,8 +81,8 @@
     "DC": {
       "state": "DC",
       "stateName": "District of Columbia",
-      "contractedRateUsd": 84,
-      "rateSourceLabel": "Insurer transparency median (CareFirst BlueCross BlueShield, UnitedHealthcare)",
+      "contractedRateUsd": 85,
+      "rateSourceLabel": "CareFirst BlueCross BlueShield, December 2026",
       "medicare90837Usd": 203.42,
       "medicaid90837Usd": null,
       "medicaidProgram": "DC Medicaid"
@@ -90,7 +91,7 @@
       "state": "FL",
       "stateName": "Florida",
       "contractedRateUsd": 79,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare, Florida Blue)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 189.38,
       "medicaid90837Usd": 129.89,
       "medicaidProgram": "Florida Medicaid"
@@ -99,7 +100,7 @@
       "state": "GA",
       "stateName": "Georgia",
       "contractedRateUsd": 76,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 186.54,
       "medicaid90837Usd": 144.96,
       "medicaidProgram": "Georgia Medicaid"
@@ -107,8 +108,8 @@
     "HI": {
       "state": "HI",
       "stateName": "Hawaii",
-      "contractedRateUsd": 92,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross Blue Shield of Hawaii (HMSA), UnitedHealthcare)",
+      "contractedRateUsd": 108,
+      "rateSourceLabel": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026",
       "medicare90837Usd": 194.37,
       "medicaid90837Usd": 135.59,
       "medicaidProgram": "Hawaii Medicaid"
@@ -116,8 +117,8 @@
     "ID": {
       "state": "ID",
       "stateName": "Idaho",
-      "contractedRateUsd": 93,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross of Idaho, Regence)",
+      "contractedRateUsd": 109,
+      "rateSourceLabel": "Blue Cross of Idaho, December 2026",
       "medicare90837Usd": 183.59,
       "medicaid90837Usd": 129.38,
       "medicaidProgram": "Idaho Medicaid"
@@ -125,8 +126,8 @@
     "IL": {
       "state": "IL",
       "stateName": "Illinois",
-      "contractedRateUsd": 85,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Illinois, UnitedHealthcare)",
+      "contractedRateUsd": 91,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Illinois, December 2026",
       "medicare90837Usd": 186.56,
       "medicaid90837Usd": 198.32,
       "medicaidProgram": "Illinois Medicaid"
@@ -134,8 +135,8 @@
     "IN": {
       "state": "IN",
       "stateName": "Indiana",
-      "contractedRateUsd": 83,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 94,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 183.54,
       "medicaid90837Usd": 112.72,
       "medicaidProgram": "Indiana Medicaid"
@@ -143,8 +144,8 @@
     "IA": {
       "state": "IA",
       "stateName": "Iowa",
-      "contractedRateUsd": 97,
-      "rateSourceLabel": "Insurer transparency median (Wellmark Blue Cross and Blue Shield, UnitedHealthcare)",
+      "contractedRateUsd": 123,
+      "rateSourceLabel": "Wellmark Blue Cross and Blue Shield, December 2026",
       "medicare90837Usd": 182.61,
       "medicaid90837Usd": 118.97,
       "medicaidProgram": "Iowa Medicaid"
@@ -152,8 +153,8 @@
     "KS": {
       "state": "KS",
       "stateName": "Kansas",
-      "contractedRateUsd": 80,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Kansas, UnitedHealthcare)",
+      "contractedRateUsd": 88,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Kansas, December 2026",
       "medicare90837Usd": 181.86,
       "medicaid90837Usd": 115.63,
       "medicaidProgram": "Kansas Medicaid"
@@ -161,8 +162,8 @@
     "KY": {
       "state": "KY",
       "stateName": "Kentucky",
-      "contractedRateUsd": 70,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 68,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 182.11,
       "medicaid90837Usd": 97.5,
       "medicaidProgram": "Kentucky Medicaid"
@@ -170,8 +171,8 @@
     "LA": {
       "state": "LA",
       "stateName": "Louisiana",
-      "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Louisiana, UnitedHealthcare)",
+      "contractedRateUsd": 74,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Louisiana, December 2026",
       "medicare90837Usd": 183.24,
       "medicaid90837Usd": 88.1,
       "medicaidProgram": "Louisiana Medicaid"
@@ -179,8 +180,8 @@
     "ME": {
       "state": "ME",
       "stateName": "Maine",
-      "contractedRateUsd": 82,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 78,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 184.58,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -188,8 +189,8 @@
     "MD": {
       "state": "MD",
       "stateName": "Maryland",
-      "contractedRateUsd": 82,
-      "rateSourceLabel": "Insurer transparency median (CareFirst BlueCross BlueShield, UnitedHealthcare)",
+      "contractedRateUsd": 85,
+      "rateSourceLabel": "CareFirst BlueCross BlueShield, December 2026",
       "medicare90837Usd": 195.27,
       "medicaid90837Usd": 101.07,
       "medicaidProgram": "Maryland Medicaid"
@@ -197,8 +198,8 @@
     "MA": {
       "state": "MA",
       "stateName": "Massachusetts",
-      "contractedRateUsd": 99,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross Blue Shield of Massachusetts, UnitedHealthcare)",
+      "contractedRateUsd": 102,
+      "rateSourceLabel": "Blue Cross Blue Shield of Massachusetts, December 2026",
       "medicare90837Usd": 197.76,
       "medicaid90837Usd": 125.69,
       "medicaidProgram": "MassHealth"
@@ -206,8 +207,8 @@
     "MI": {
       "state": "MI",
       "stateName": "Michigan",
-      "contractedRateUsd": 105,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross Blue Shield of Michigan, UnitedHealthcare)",
+      "contractedRateUsd": 134,
+      "rateSourceLabel": "Blue Cross Blue Shield of Michigan, December 2026",
       "medicare90837Usd": 184.02,
       "medicaid90837Usd": 95.85,
       "medicaidProgram": "Michigan Medicaid"
@@ -215,8 +216,8 @@
     "MN": {
       "state": "MN",
       "stateName": "Minnesota",
-      "contractedRateUsd": 113,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Minnesota, UnitedHealthcare)",
+      "contractedRateUsd": 126,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Minnesota, December 2026",
       "medicare90837Usd": 189.07,
       "medicaid90837Usd": 131.38,
       "medicaidProgram": "Minnesota Medicaid"
@@ -224,8 +225,8 @@
     "MS": {
       "state": "MS",
       "stateName": "Mississippi",
-      "contractedRateUsd": 99,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross & Blue Shield of Mississippi, UnitedHealthcare)",
+      "contractedRateUsd": 126,
+      "rateSourceLabel": "Blue Cross & Blue Shield of Mississippi, December 2026",
       "medicare90837Usd": 180.25,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -233,8 +234,8 @@
     "MO": {
       "state": "MO",
       "stateName": "Missouri",
-      "contractedRateUsd": 68,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 75,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.04,
       "medicaid90837Usd": 112.26,
       "medicaidProgram": "MO HealthNet"
@@ -242,8 +243,8 @@
     "MT": {
       "state": "MT",
       "stateName": "Montana",
-      "contractedRateUsd": 97,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Montana, UnitedHealthcare)",
+      "contractedRateUsd": 106,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Montana, December 2026",
       "medicare90837Usd": 187.72,
       "medicaid90837Usd": null,
       "medicaidProgram": "Montana Medicaid"
@@ -251,8 +252,8 @@
     "NE": {
       "state": "NE",
       "stateName": "Nebraska",
-      "contractedRateUsd": 112,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Nebraska, UnitedHealthcare)",
+      "contractedRateUsd": 87,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.41,
       "medicaid90837Usd": 187.33,
       "medicaidProgram": "Nebraska Medicaid"
@@ -260,8 +261,8 @@
     "NV": {
       "state": "NV",
       "stateName": "Nevada",
-      "contractedRateUsd": 80,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 84,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 187.7,
       "medicaid90837Usd": 108.15,
       "medicaidProgram": "Nevada Medicaid"
@@ -269,8 +270,8 @@
     "NH": {
       "state": "NH",
       "stateName": "New Hampshire",
-      "contractedRateUsd": 89,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare, Anthem)",
+      "contractedRateUsd": 85,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 190.27,
       "medicaid90837Usd": 118.38,
       "medicaidProgram": "New Hampshire Medicaid"
@@ -278,8 +279,8 @@
     "NJ": {
       "state": "NJ",
       "stateName": "New Jersey",
-      "contractedRateUsd": 90,
-      "rateSourceLabel": "Insurer transparency median (Horizon Blue Cross Blue Shield, UnitedHealthcare)",
+      "contractedRateUsd": 79,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 200.61,
       "medicaid90837Usd": null,
       "medicaidProgram": "NJ FamilyCare"
@@ -288,7 +289,7 @@
       "state": "NM",
       "stateName": "New Mexico",
       "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of New Mexico, UnitedHealthcare)",
+      "rateSourceLabel": "Blue Cross and Blue Shield of New Mexico, December 2026",
       "medicare90837Usd": 183.76,
       "medicaid90837Usd": 220.66,
       "medicaidProgram": "New Mexico Medicaid"
@@ -296,8 +297,8 @@
     "NY": {
       "state": "NY",
       "stateName": "New York",
-      "contractedRateUsd": 99,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 82,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 200.12,
       "medicaid90837Usd": 145.02,
       "medicaidProgram": "New York Medicaid"
@@ -305,8 +306,8 @@
     "NC": {
       "state": "NC",
       "stateName": "North Carolina",
-      "contractedRateUsd": 90,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of North Carolina, UnitedHealthcare)",
+      "contractedRateUsd": 71,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 184.12,
       "medicaid90837Usd": 108.02,
       "medicaidProgram": "NC Medicaid"
@@ -315,7 +316,7 @@
       "state": "ND",
       "stateName": "North Dakota",
       "contractedRateUsd": 90,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 187.24,
       "medicaid90837Usd": 187.37,
       "medicaidProgram": "North Dakota Medicaid"
@@ -323,8 +324,8 @@
     "OH": {
       "state": "OH",
       "stateName": "Ohio",
-      "contractedRateUsd": 79,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare, Anthem)",
+      "contractedRateUsd": 75,
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.04,
       "medicaid90837Usd": 92.28,
       "medicaidProgram": "Ohio Medicaid"
@@ -332,8 +333,8 @@
     "OK": {
       "state": "OK",
       "stateName": "Oklahoma",
-      "contractedRateUsd": 74,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Oklahoma, UnitedHealthcare)",
+      "contractedRateUsd": 77,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Oklahoma, December 2026",
       "medicare90837Usd": 181.77,
       "medicaid90837Usd": 152.21,
       "medicaidProgram": "SoonerCare"
@@ -341,8 +342,8 @@
     "OR": {
       "state": "OR",
       "stateName": "Oregon",
-      "contractedRateUsd": 127,
-      "rateSourceLabel": "Insurer transparency median (Regence, UnitedHealthcare)",
+      "contractedRateUsd": 125,
+      "rateSourceLabel": "Regence, December 2026",
       "medicare90837Usd": 192.21,
       "medicaid90837Usd": 184.66,
       "medicaidProgram": "Oregon Medicaid"
@@ -350,8 +351,8 @@
     "PA": {
       "state": "PA",
       "stateName": "Pennsylvania",
-      "contractedRateUsd": 104,
-      "rateSourceLabel": "Insurer transparency median (Capital Blue Cross, UnitedHealthcare)",
+      "contractedRateUsd": 153,
+      "rateSourceLabel": "Capital Blue Cross (Central Pennsylvania), December 2026",
       "medicare90837Usd": 186.84,
       "medicaid90837Usd": null,
       "medicaidProgram": "Pennsylvania Medicaid"
@@ -359,8 +360,8 @@
     "RI": {
       "state": "RI",
       "stateName": "Rhode Island",
-      "contractedRateUsd": 79,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross & Blue Shield of Rhode Island, UnitedHealthcare)",
+      "contractedRateUsd": 78,
+      "rateSourceLabel": "Blue Cross & Blue Shield of Rhode Island, December 2026",
       "medicare90837Usd": 190.87,
       "medicaid90837Usd": 116.6,
       "medicaidProgram": "Rhode Island Medicaid"
@@ -369,7 +370,7 @@
       "state": "SC",
       "stateName": "South Carolina",
       "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.97,
       "medicaid90837Usd": 142.63,
       "medicaidProgram": "South Carolina Healthy Connections Medicaid"
@@ -377,8 +378,8 @@
     "SD": {
       "state": "SD",
       "stateName": "South Dakota",
-      "contractedRateUsd": 119,
-      "rateSourceLabel": "Insurer transparency median (Wellmark Blue Cross and Blue Shield, UnitedHealthcare)",
+      "contractedRateUsd": 158,
+      "rateSourceLabel": "Wellmark Blue Cross and Blue Shield, December 2026",
       "medicare90837Usd": 187.23,
       "medicaid90837Usd": 160.73,
       "medicaidProgram": "South Dakota Medicaid"
@@ -386,8 +387,8 @@
     "TN": {
       "state": "TN",
       "stateName": "Tennessee",
-      "contractedRateUsd": 77,
-      "rateSourceLabel": "Insurer transparency median (BlueCross BlueShield of Tennessee, UnitedHealthcare)",
+      "contractedRateUsd": 82,
+      "rateSourceLabel": "BlueCross BlueShield of Tennessee, December 2026",
       "medicare90837Usd": 183.07,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -395,8 +396,8 @@
     "TX": {
       "state": "TX",
       "stateName": "Texas",
-      "contractedRateUsd": 78,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross and Blue Shield of Texas, UnitedHealthcare)",
+      "contractedRateUsd": 80,
+      "rateSourceLabel": "Blue Cross and Blue Shield of Texas, December 2026",
       "medicare90837Usd": 186.95,
       "medicaid90837Usd": 89.25,
       "medicaidProgram": "Texas Medicaid"
@@ -404,8 +405,8 @@
     "UT": {
       "state": "UT",
       "stateName": "Utah",
-      "contractedRateUsd": 85,
-      "rateSourceLabel": "Insurer transparency median (Regence, UnitedHealthcare)",
+      "contractedRateUsd": 94,
+      "rateSourceLabel": "Regence, December 2026",
       "medicare90837Usd": 184.74,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -414,7 +415,7 @@
       "state": "VT",
       "stateName": "Vermont",
       "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 186.71,
       "medicaid90837Usd": 107.22,
       "medicaidProgram": "Vermont Medicaid"
@@ -422,8 +423,8 @@
     "VA": {
       "state": "VA",
       "stateName": "Virginia",
-      "contractedRateUsd": 88,
-      "rateSourceLabel": "Insurer transparency median (Anthem, CareFirst BlueCross BlueShield)",
+      "contractedRateUsd": 104,
+      "rateSourceLabel": "Anthem (Virginia outside the Washington suburbs), December 2026",
       "medicare90837Usd": 194.95,
       "medicaid90837Usd": 115.25,
       "medicaidProgram": "Virginia Medicaid"
@@ -431,8 +432,8 @@
     "WA": {
       "state": "WA",
       "stateName": "Washington",
-      "contractedRateUsd": 101,
-      "rateSourceLabel": "Insurer transparency median (Premera Blue Cross, Regence)",
+      "contractedRateUsd": 122,
+      "rateSourceLabel": "Premera Blue Cross, December 2026",
       "medicare90837Usd": 200.79,
       "medicaid90837Usd": 122.51,
       "medicaidProgram": "Apple Health"
@@ -441,7 +442,7 @@
       "state": "WV",
       "stateName": "West Virginia",
       "contractedRateUsd": 75,
-      "rateSourceLabel": "Insurer transparency median (UnitedHealthcare)",
+      "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 181.19,
       "medicaid90837Usd": null,
       "medicaidProgram": "West Virginia Medicaid"
@@ -449,8 +450,8 @@
     "WI": {
       "state": "WI",
       "stateName": "Wisconsin",
-      "contractedRateUsd": 85,
-      "rateSourceLabel": "Insurer transparency median (Anthem, UnitedHealthcare)",
+      "contractedRateUsd": 88,
+      "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 184.9,
       "medicaid90837Usd": null,
       "medicaidProgram": null
@@ -458,8 +459,8 @@
     "WY": {
       "state": "WY",
       "stateName": "Wyoming",
-      "contractedRateUsd": 122,
-      "rateSourceLabel": "Insurer transparency median (Blue Cross Blue Shield of Wyoming, UnitedHealthcare)",
+      "contractedRateUsd": 151,
+      "rateSourceLabel": "Blue Cross Blue Shield of Wyoming, December 2026",
       "medicare90837Usd": 187.54,
       "medicaid90837Usd": 138.27,
       "medicaidProgram": "Wyoming Medicaid"
@@ -477,8 +478,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$70 to $100/week. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -492,8 +493,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$299/mo. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -507,8 +508,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": "20% off the first month · No code needed",
       "priceBasis": "$90/wk ($72/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -522,8 +523,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -537,8 +538,8 @@
       "perVisitUsd": 150,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$150/session",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -552,8 +553,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$109/wk. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -567,8 +568,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": "20% off the first month · No code needed",
       "priceBasis": "$120/wk ($96/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -582,8 +583,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$123/week ($492/month), averaging $114 per session. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": false
     },
     {
@@ -597,8 +598,8 @@
       "perVisitUsd": 165,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$165/session",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -612,8 +613,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$299/mo. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -627,8 +628,8 @@
       "perVisitUsd": null,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -642,8 +643,8 @@
       "perVisitUsd": 150,
       "firstVisitUsd": null,
       "followupUsd": null,
-      "offerText": null,
       "priceBasis": "$150/session",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -651,14 +652,14 @@
       "slug": "rula",
       "name": "Rula",
       "href": "/go/rula",
-      "care": "psychiatry",
+      "care": "adhd",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 708.33,
       "perVisitUsd": null,
       "firstVisitUsd": 225,
       "followupUsd": 175,
-      "offerText": null,
       "priceBasis": "$225 first visit, $175 per follow-up",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -666,14 +667,14 @@
       "slug": "talkspace",
       "name": "Talkspace",
       "href": "/go/talkspace",
-      "care": "psychiatry",
+      "care": "adhd",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 720.67,
       "perVisitUsd": null,
       "firstVisitUsd": 299,
       "followupUsd": 175,
-      "offerText": null,
       "priceBasis": "$299 first visit, $175 per follow-up",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -681,14 +682,14 @@
       "slug": "blossom-health",
       "name": "Blossom Health",
       "href": "/go/blossom-health",
-      "care": "psychiatry",
+      "care": "adhd",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 1008.33,
       "perVisitUsd": null,
       "firstVisitUsd": 300,
       "followupUsd": 250,
-      "offerText": null,
       "priceBasis": "$300 first visit, $250 per follow-up",
+      "offerText": null,
       "hsaFsa": false
     },
     {
@@ -696,14 +697,14 @@
       "slug": "rula",
       "name": "Rula",
       "href": "/go/rula",
-      "care": "adhd",
+      "care": "psychiatry",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 708.33,
       "perVisitUsd": null,
       "firstVisitUsd": 225,
       "followupUsd": 175,
-      "offerText": null,
       "priceBasis": "$225 first visit, $175 per follow-up",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -711,14 +712,14 @@
       "slug": "talkspace",
       "name": "Talkspace",
       "href": "/go/talkspace",
-      "care": "adhd",
+      "care": "psychiatry",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 720.67,
       "perVisitUsd": null,
       "firstVisitUsd": 299,
       "followupUsd": 175,
-      "offerText": null,
       "priceBasis": "$299 first visit, $175 per follow-up",
+      "offerText": null,
       "hsaFsa": true
     },
     {
@@ -726,14 +727,14 @@
       "slug": "blossom-health",
       "name": "Blossom Health",
       "href": "/go/blossom-health",
-      "care": "adhd",
+      "care": "psychiatry",
       "billingModel": "Initial evaluation and follow-ups",
       "monthlyUsdAt4": 1008.33,
       "perVisitUsd": null,
       "firstVisitUsd": 300,
       "followupUsd": 250,
-      "offerText": null,
       "priceBasis": "$300 first visit, $250 per follow-up",
+      "offerText": null,
       "hsaFsa": false
     }
   ],
@@ -743,6 +744,7 @@
       "slug": "betterhelp",
       "name": "BetterHelp",
       "href": "/go/betterhelp",
+      "hsaFsa": true,
       "careTypes": [
         "anxiety",
         "psychiatry"
@@ -750,42 +752,6 @@
       "copayLabel": "$23 average copay/session",
       "cashFallback": "$70 to $100/week",
       "firstVisitLabel": "Matched in 24 to 48 hours",
-      "hsaFsa": true,
-      "offerText": null
-    },
-    {
-      "key": "rula",
-      "slug": "rula",
-      "name": "Rula",
-      "href": "/go/rula",
-      "careTypes": [
-        "anxiety",
-        "couples",
-        "teen",
-        "psychiatry",
-        "adhd"
-      ],
-      "copayLabel": "$15 average per session with insurance",
-      "cashFallback": "$150/session",
-      "firstVisitLabel": "Within 1 to 2 days",
-      "hsaFsa": true,
-      "offerText": null
-    },
-    {
-      "key": "brightside",
-      "slug": "brightside-health",
-      "name": "Brightside Health",
-      "href": "/go/brightside",
-      "careTypes": [
-        "anxiety",
-        "teen",
-        "psychiatry",
-        "adhd"
-      ],
-      "copayLabel": "$25 average copay/session",
-      "cashFallback": "$299/mo",
-      "firstVisitLabel": "Same day",
-      "hsaFsa": true,
       "offerText": null
     },
     {
@@ -793,32 +759,34 @@
       "slug": "talkspace",
       "name": "Talkspace",
       "href": "/go/talkspace",
+      "hsaFsa": true,
       "careTypes": [
         "anxiety",
         "couples",
         "teen",
-        "psychiatry",
-        "adhd"
+        "adhd",
+        "psychiatry"
       ],
       "copayLabel": "$15 average copay/session",
       "cashFallback": "$69/wk (messaging only)",
       "firstVisitLabel": "Matched in ~48 hours",
-      "hsaFsa": true,
       "offerText": null
     },
     {
-      "key": "blossom-health",
-      "slug": "blossom-health",
-      "name": "Blossom Health",
-      "href": "/go/blossom-health",
+      "key": "brightside",
+      "slug": "brightside-health",
+      "name": "Brightside Health",
+      "href": "/go/brightside",
+      "hsaFsa": true,
       "careTypes": [
-        "psychiatry",
-        "adhd"
+        "anxiety",
+        "teen",
+        "adhd",
+        "psychiatry"
       ],
-      "copayLabel": "Most patients pay less than $22 in copay per session; some pay $0",
-      "cashFallback": "$300 for the first visit",
-      "firstVisitLabel": "Within a week",
-      "hsaFsa": false,
+      "copayLabel": "$25 average copay/session",
+      "cashFallback": "$299/mo",
+      "firstVisitLabel": "Same day",
       "offerText": null
     },
     {
@@ -826,15 +794,5156 @@
       "slug": "talkiatry",
       "name": "Talkiatry",
       "href": "/go/talkiatry",
+      "hsaFsa": true,
       "careTypes": [
-        "psychiatry",
-        "adhd"
+        "adhd",
+        "psychiatry"
       ],
       "copayLabel": "$30 or less per visit for most patients after insurance",
       "cashFallback": null,
       "firstVisitLabel": "Within 1 to 2 days",
+      "offerText": null
+    },
+    {
+      "key": "rula",
+      "slug": "rula",
+      "name": "Rula",
+      "href": "/go/rula",
       "hsaFsa": true,
+      "careTypes": [
+        "anxiety",
+        "couples",
+        "teen",
+        "adhd",
+        "psychiatry"
+      ],
+      "copayLabel": "$15 average per session with insurance",
+      "cashFallback": "$150/session",
+      "firstVisitLabel": "Within 1 to 2 days",
+      "offerText": null
+    },
+    {
+      "key": "blossom-health",
+      "slug": "blossom-health",
+      "name": "Blossom Health",
+      "href": "/go/blossom-health",
+      "hsaFsa": false,
+      "careTypes": [
+        "adhd",
+        "psychiatry"
+      ],
+      "copayLabel": "Most patients pay less than $22 in copay per session; some pay $0",
+      "cashFallback": "$300 for the first visit",
+      "firstVisitLabel": "Within a week",
+      "offerText": null
+    },
+    {
+      "key": "skyler-health",
+      "slug": "skyler-health",
+      "name": "Skyler Health",
+      "href": "/go/skyler-health",
+      "hsaFsa": false,
+      "careTypes": [
+        "anxiety",
+        "psychiatry"
+      ],
+      "copayLabel": "Confirm your share with the plan",
+      "cashFallback": "$135 per hour",
+      "firstVisitLabel": "Within a week",
       "offerText": null
     }
-  ]
+  ],
+  "comparison": {
+    "year": 2027,
+    "states": {
+      "AL": {
+        "anxiety": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 115,
+            "repeat": 115,
+            "source": "Blue Cross and Blue Shield of Alabama, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "AK": {
+        "anxiety": {
+          "rates": {
+            "first": 310,
+            "repeat": 193,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 200,
+            "repeat": 200,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 310,
+            "repeat": 193,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 378,
+            "repeat": 316,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 378,
+            "repeat": 316,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "AZ": {
+        "anxiety": {
+          "rates": {
+            "first": 127,
+            "repeat": 72,
+            "source": "Blue Cross Blue Shield of Arizona, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 80,
+            "repeat": 80,
+            "source": "Blue Cross Blue Shield of Arizona, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 127,
+            "repeat": 72,
+            "source": "Blue Cross Blue Shield of Arizona, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 230,
+            "repeat": 97,
+            "source": "Blue Cross Blue Shield of Arizona, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 230,
+            "repeat": 97,
+            "source": "Blue Cross Blue Shield of Arizona, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "AR": {
+        "anxiety": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 87,
+            "repeat": 87,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "CA": {
+        "anxiety": {
+          "rates": {
+            "first": 136,
+            "repeat": 108,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 109,
+            "repeat": 109,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 136,
+            "repeat": 108,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 275,
+            "repeat": 152,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 275,
+            "repeat": 152,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "CO": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 83,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 82,
+            "repeat": 82,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 83,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 165,
+            "repeat": 124,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 165,
+            "repeat": 124,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "CT": {
+        "anxiety": {
+          "rates": {
+            "first": 135,
+            "repeat": 88,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 84,
+            "repeat": 84,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 135,
+            "repeat": 88,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 210,
+            "repeat": 148,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 210,
+            "repeat": 148,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "DE": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "DC": {
+        "anxiety": {
+          "rates": {
+            "first": 137,
+            "repeat": 85,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 91,
+            "repeat": 91,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 137,
+            "repeat": 85,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 212,
+            "repeat": 120,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 212,
+            "repeat": 120,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "FL": {
+        "anxiety": {
+          "rates": {
+            "first": 138,
+            "repeat": 79,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 96,
+            "repeat": 96,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 138,
+            "repeat": 79,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "GA": {
+        "anxiety": {
+          "rates": {
+            "first": 127,
+            "repeat": 76,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 78,
+            "repeat": 78,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 127,
+            "repeat": 76,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "HI": {
+        "anxiety": {
+          "rates": {
+            "first": 142,
+            "repeat": 108,
+            "source": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 118,
+            "repeat": 118,
+            "source": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 142,
+            "repeat": 108,
+            "source": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "ID": {
+        "anxiety": {
+          "rates": {
+            "first": 240,
+            "repeat": 109,
+            "source": "Blue Cross of Idaho, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 153,
+            "repeat": 153,
+            "source": "Blue Cross of Idaho, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 240,
+            "repeat": 109,
+            "source": "Blue Cross of Idaho, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 443,
+            "repeat": 264,
+            "source": "Blue Cross of Idaho, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 443,
+            "repeat": 264,
+            "source": "Blue Cross of Idaho, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "IL": {
+        "anxiety": {
+          "rates": {
+            "first": 155,
+            "repeat": 91,
+            "source": "Blue Cross and Blue Shield of Illinois, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 113,
+            "repeat": 113,
+            "source": "Blue Cross and Blue Shield of Illinois, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 155,
+            "repeat": 91,
+            "source": "Blue Cross and Blue Shield of Illinois, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 247,
+            "repeat": 147,
+            "source": "Blue Cross and Blue Shield of Illinois, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 247,
+            "repeat": 147,
+            "source": "Blue Cross and Blue Shield of Illinois, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "IN": {
+        "anxiety": {
+          "rates": {
+            "first": 148,
+            "repeat": 94,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 91,
+            "repeat": 91,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 148,
+            "repeat": 94,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 166,
+            "repeat": 135,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 166,
+            "repeat": 135,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "IA": {
+        "anxiety": {
+          "rates": {
+            "first": 188,
+            "repeat": 123,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 119,
+            "repeat": 119,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 188,
+            "repeat": 123,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 292,
+            "repeat": 187,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 292,
+            "repeat": 187,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "KS": {
+        "anxiety": {
+          "rates": {
+            "first": 128,
+            "repeat": 88,
+            "source": "Blue Cross and Blue Shield of Kansas, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 101,
+            "repeat": 101,
+            "source": "Blue Cross and Blue Shield of Kansas, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 128,
+            "repeat": 88,
+            "source": "Blue Cross and Blue Shield of Kansas, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 224,
+            "repeat": 112,
+            "source": "Blue Cross and Blue Shield of Kansas, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 224,
+            "repeat": 112,
+            "source": "Blue Cross and Blue Shield of Kansas, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "KY": {
+        "anxiety": {
+          "rates": {
+            "first": 99,
+            "repeat": 68,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 68,
+            "repeat": 68,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 99,
+            "repeat": 68,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "LA": {
+        "anxiety": {
+          "rates": {
+            "first": 121,
+            "repeat": 74,
+            "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 72,
+            "repeat": 72,
+            "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 121,
+            "repeat": 74,
+            "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 201,
+            "repeat": 121,
+            "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 201,
+            "repeat": 121,
+            "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "ME": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 78,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 79,
+            "repeat": 79,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 78,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 239,
+            "repeat": 173,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 239,
+            "repeat": 173,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "MD": {
+        "anxiety": {
+          "rates": {
+            "first": 137,
+            "repeat": 85,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 91,
+            "repeat": 91,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 137,
+            "repeat": 85,
+            "source": "CareFirst BlueCross BlueShield, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 202,
+            "repeat": 136,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 202,
+            "repeat": 136,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "MA": {
+        "anxiety": {
+          "rates": {
+            "first": 152,
+            "repeat": 102,
+            "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 98,
+            "repeat": 98,
+            "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 152,
+            "repeat": 102,
+            "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 274,
+            "repeat": 188,
+            "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 274,
+            "repeat": 188,
+            "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "MI": {
+        "anxiety": {
+          "rates": {
+            "first": 204,
+            "repeat": 134,
+            "source": "Blue Cross Blue Shield of Michigan, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 107,
+            "repeat": 107,
+            "source": "Blue Cross Blue Shield of Michigan, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 204,
+            "repeat": 134,
+            "source": "Blue Cross Blue Shield of Michigan, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 297,
+            "repeat": 149,
+            "source": "Blue Cross Blue Shield of Michigan, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 297,
+            "repeat": 149,
+            "source": "Blue Cross Blue Shield of Michigan, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "MN": {
+        "anxiety": {
+          "rates": {
+            "first": 192,
+            "repeat": 126,
+            "source": "Blue Cross and Blue Shield of Minnesota, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 121,
+            "repeat": 121,
+            "source": "Blue Cross and Blue Shield of Minnesota, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 192,
+            "repeat": 126,
+            "source": "Blue Cross and Blue Shield of Minnesota, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 365,
+            "repeat": 224,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 365,
+            "repeat": 224,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "MS": {
+        "anxiety": {
+          "rates": {
+            "first": 195,
+            "repeat": 126,
+            "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 149,
+            "repeat": 149,
+            "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 195,
+            "repeat": 126,
+            "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 208,
+            "repeat": 131,
+            "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 208,
+            "repeat": 131,
+            "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "MO": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 67,
+            "repeat": 67,
+            "source": "Anthem (Missouri outside Kansas City), December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 178,
+            "repeat": 118,
+            "source": "Anthem (Missouri outside Kansas City), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 178,
+            "repeat": 118,
+            "source": "Anthem (Missouri outside Kansas City), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "MT": {
+        "anxiety": {
+          "rates": {
+            "first": 177,
+            "repeat": 106,
+            "source": "Blue Cross and Blue Shield of Montana, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 105,
+            "repeat": 105,
+            "source": "Blue Cross and Blue Shield of Montana, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 177,
+            "repeat": 106,
+            "source": "Blue Cross and Blue Shield of Montana, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 306,
+            "repeat": 202,
+            "source": "Blue Cross and Blue Shield of Montana, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 306,
+            "repeat": 202,
+            "source": "Blue Cross and Blue Shield of Montana, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "NE": {
+        "anxiety": {
+          "rates": {
+            "first": 134,
+            "repeat": 87,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 109,
+            "repeat": 109,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 134,
+            "repeat": 87,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 200,
+            "repeat": 143,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 200,
+            "repeat": 143,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "NV": {
+        "anxiety": {
+          "rates": {
+            "first": 147,
+            "repeat": 84,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 84,
+            "repeat": 84,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 147,
+            "repeat": 84,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 190,
+            "repeat": 123,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 190,
+            "repeat": 123,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "NH": {
+        "anxiety": {
+          "rates": {
+            "first": 149,
+            "repeat": 85,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 88,
+            "repeat": 88,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 149,
+            "repeat": 85,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 222,
+            "repeat": 171,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 222,
+            "repeat": 171,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "NJ": {
+        "anxiety": {
+          "rates": {
+            "first": 138,
+            "repeat": 79,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 115,
+            "repeat": 115,
+            "source": "Horizon Blue Cross Blue Shield, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 138,
+            "repeat": 79,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 206,
+            "repeat": 135,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 206,
+            "repeat": 135,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "NM": {
+        "anxiety": {
+          "rates": {
+            "first": 125,
+            "repeat": 75,
+            "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 75,
+            "repeat": 75,
+            "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 125,
+            "repeat": 75,
+            "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 200,
+            "repeat": 130,
+            "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 200,
+            "repeat": 130,
+            "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "NY": {
+        "anxiety": {
+          "rates": {
+            "first": 144,
+            "repeat": 82,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 112,
+            "repeat": 112,
+            "source": "Anthem (New York City and nearby counties), December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 144,
+            "repeat": 82,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 216,
+            "repeat": 141,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 216,
+            "repeat": 141,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "NC": {
+        "anxiety": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 87,
+            "repeat": 87,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 125,
+            "repeat": 71,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "ND": {
+        "anxiety": {
+          "rates": {
+            "first": 158,
+            "repeat": 90,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 89,
+            "repeat": 89,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 158,
+            "repeat": 90,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "OH": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "OK": {
+        "anxiety": {
+          "rates": {
+            "first": 134,
+            "repeat": 77,
+            "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 77,
+            "repeat": 77,
+            "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 134,
+            "repeat": 77,
+            "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 262,
+            "repeat": 134,
+            "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 262,
+            "repeat": 134,
+            "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "OR": {
+        "anxiety": {
+          "rates": {
+            "first": 208,
+            "repeat": 125,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 123,
+            "repeat": 123,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 208,
+            "repeat": 125,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 390,
+            "repeat": 225,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 390,
+            "repeat": 225,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "PA": {
+        "anxiety": {
+          "rates": {
+            "first": 251,
+            "repeat": 153,
+            "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 161,
+            "repeat": 161,
+            "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 251,
+            "repeat": 153,
+            "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 281,
+            "repeat": 193,
+            "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 281,
+            "repeat": 193,
+            "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "RI": {
+        "anxiety": {
+          "rates": {
+            "first": 132,
+            "repeat": 78,
+            "source": "Blue Cross & Blue Shield of Rhode Island, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 94,
+            "repeat": 94,
+            "source": "Blue Cross & Blue Shield of Rhode Island, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 132,
+            "repeat": 78,
+            "source": "Blue Cross & Blue Shield of Rhode Island, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 206,
+            "repeat": 128,
+            "source": "US median across insurer and state pairs, December 2026. No complete local example"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "SC": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 91,
+            "repeat": 91,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 187,
+            "repeat": 122,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            9,
+            6,
+            7,
+            8
+          ]
+        }
+      },
+      "SD": {
+        "anxiety": {
+          "rates": {
+            "first": 240,
+            "repeat": 158,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 152,
+            "repeat": 152,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 240,
+            "repeat": 158,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 316,
+            "repeat": 205,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 316,
+            "repeat": 205,
+            "source": "Wellmark Blue Cross and Blue Shield, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "TN": {
+        "anxiety": {
+          "rates": {
+            "first": 141,
+            "repeat": 82,
+            "source": "BlueCross BlueShield of Tennessee, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "BlueCross BlueShield of Tennessee, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 141,
+            "repeat": 82,
+            "source": "BlueCross BlueShield of Tennessee, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 166,
+            "repeat": 95,
+            "source": "BlueCross BlueShield of Tennessee, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 166,
+            "repeat": 95,
+            "source": "BlueCross BlueShield of Tennessee, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "TX": {
+        "anxiety": {
+          "rates": {
+            "first": 124,
+            "repeat": 80,
+            "source": "Blue Cross and Blue Shield of Texas, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 93,
+            "repeat": 93,
+            "source": "Blue Cross and Blue Shield of Texas, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 124,
+            "repeat": 80,
+            "source": "Blue Cross and Blue Shield of Texas, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 239,
+            "repeat": 118,
+            "source": "Blue Cross and Blue Shield of Texas, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 239,
+            "repeat": 118,
+            "source": "Blue Cross and Blue Shield of Texas, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "UT": {
+        "anxiety": {
+          "rates": {
+            "first": 150,
+            "repeat": 94,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 150,
+            "repeat": 94,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 225,
+            "repeat": 170,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 225,
+            "repeat": 170,
+            "source": "Regence, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "VT": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10
+          ],
+          "insured": [
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "VA": {
+        "anxiety": {
+          "rates": {
+            "first": 173,
+            "repeat": 104,
+            "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 103,
+            "repeat": 103,
+            "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 173,
+            "repeat": 104,
+            "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 229,
+            "repeat": 154,
+            "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 229,
+            "repeat": 154,
+            "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "WA": {
+        "anxiety": {
+          "rates": {
+            "first": 204,
+            "repeat": 122,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 121,
+            "repeat": 121,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 204,
+            "repeat": 122,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 378,
+            "repeat": 222,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9,
+            4
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 378,
+            "repeat": 222,
+            "source": "Premera Blue Cross, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            9,
+            8
+          ]
+        }
+      },
+      "WV": {
+        "anxiety": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 92,
+            "repeat": 92,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 131,
+            "repeat": 75,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 197,
+            "repeat": 128,
+            "source": "UnitedHealthcare, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "WI": {
+        "anxiety": {
+          "rates": {
+            "first": 135,
+            "repeat": 88,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 105,
+            "repeat": 105,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 135,
+            "repeat": 88,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 179,
+            "repeat": 127,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 179,
+            "repeat": 127,
+            "source": "Anthem, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            9,
+            7,
+            8
+          ]
+        }
+      },
+      "WY": {
+        "anxiety": {
+          "rates": {
+            "first": 251,
+            "repeat": 151,
+            "source": "Blue Cross Blue Shield of Wyoming, December 2026"
+          },
+          "cash": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "insured": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "couples": {
+          "rates": {
+            "first": 149,
+            "repeat": 149,
+            "source": "Blue Cross Blue Shield of Wyoming, December 2026"
+          },
+          "cash": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "insured": [
+            1,
+            3
+          ]
+        },
+        "teen": {
+          "rates": {
+            "first": 251,
+            "repeat": 151,
+            "source": "Blue Cross Blue Shield of Wyoming, December 2026"
+          },
+          "cash": [
+            1,
+            3,
+            4
+          ],
+          "insured": [
+            1,
+            2,
+            3
+          ]
+        },
+        "psychiatry": {
+          "rates": {
+            "first": 349,
+            "repeat": 231,
+            "source": "Blue Cross Blue Shield of Wyoming, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        "adhd": {
+          "rates": {
+            "first": 349,
+            "repeat": 231,
+            "source": "Blue Cross Blue Shield of Wyoming, December 2026"
+          },
+          "cash": [
+            9,
+            10,
+            11
+          ],
+          "insured": [
+            10,
+            6,
+            7,
+            8
+          ]
+        }
+      }
+    },
+    "cashOptions": [
+      {
+        "key": "betterhelp",
+        "name": "BetterHelp",
+        "slug": "betterhelp",
+        "href": "/go/betterhelp",
+        "billing": {
+          "monthly": 280
+        },
+        "priceBasis": "$70 to $100/week. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "brightside",
+        "name": "Brightside Health",
+        "slug": "brightside-health",
+        "href": "/go/brightside",
+        "billing": {
+          "monthly": 299
+        },
+        "priceBasis": "$299/mo. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "online-therapy",
+        "name": "Online-Therapy.com",
+        "slug": "online-therapy-com",
+        "href": "/go/online-therapy",
+        "billing": {
+          "monthly": 360
+        },
+        "priceBasis": "$90/wk ($72/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "talkspace",
+        "name": "Talkspace",
+        "slug": "talkspace",
+        "href": "/go/talkspace",
+        "billing": {
+          "monthly": 396
+        },
+        "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "rula",
+        "name": "Rula",
+        "slug": "rula",
+        "href": "/go/rula",
+        "billing": {
+          "first": 150,
+          "repeat": 150
+        },
+        "priceBasis": "$150/session",
+        "hsaFsa": true
+      },
+      {
+        "key": "talkspace",
+        "name": "Talkspace",
+        "slug": "talkspace",
+        "href": "/go/talkspace",
+        "billing": {
+          "monthly": 436
+        },
+        "priceBasis": "$109/wk. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "online-therapy",
+        "name": "Online-Therapy.com",
+        "slug": "online-therapy-com",
+        "href": "/go/online-therapy",
+        "billing": {
+          "monthly": 480
+        },
+        "priceBasis": "$120/wk ($96/wk for the first month with its 20% discount), billed monthly. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": true
+      },
+      {
+        "key": "grouport",
+        "name": "Grouport",
+        "slug": "grouport",
+        "href": "/go/grouport",
+        "billing": {
+          "monthly": 492
+        },
+        "priceBasis": "$123/week ($492/month), averaging $114 per session. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": false
+      },
+      {
+        "key": "rula",
+        "name": "Rula",
+        "slug": "rula",
+        "href": "/go/rula",
+        "billing": {
+          "first": 165,
+          "repeat": 165
+        },
+        "priceBasis": "$165/session",
+        "hsaFsa": true
+      },
+      {
+        "key": "rula",
+        "name": "Rula",
+        "slug": "rula",
+        "href": "/go/rula",
+        "billing": {
+          "first": 225,
+          "repeat": 175
+        },
+        "priceBasis": "$225 first visit, $175 per follow-up",
+        "hsaFsa": true
+      },
+      {
+        "key": "talkspace",
+        "name": "Talkspace",
+        "slug": "talkspace",
+        "href": "/go/talkspace",
+        "billing": {
+          "first": 299,
+          "repeat": 175
+        },
+        "priceBasis": "$299 first visit, $175 per follow-up",
+        "hsaFsa": true
+      },
+      {
+        "key": "blossom-health",
+        "name": "Blossom Health",
+        "slug": "blossom-health",
+        "href": "/go/blossom-health",
+        "billing": {
+          "first": 300,
+          "repeat": 250
+        },
+        "priceBasis": "$300 first visit, $250 per follow-up",
+        "hsaFsa": false
+      }
+    ],
+    "insuredOptions": [
+      {
+        "key": "betterhelp",
+        "name": "BetterHelp",
+        "slug": "betterhelp",
+        "href": "/go/betterhelp",
+        "hsaFsa": true,
+        "copayLabel": "$23 average copay/session",
+        "firstVisitLabel": "Matched in 24 to 48 hours"
+      },
+      {
+        "key": "rula",
+        "name": "Rula",
+        "slug": "rula",
+        "href": "/go/rula",
+        "hsaFsa": true,
+        "copayLabel": "$15 average per session with insurance",
+        "firstVisitLabel": "Within 1 to 2 days"
+      },
+      {
+        "key": "brightside",
+        "name": "Brightside Health",
+        "slug": "brightside-health",
+        "href": "/go/brightside",
+        "hsaFsa": true,
+        "copayLabel": "$25 average copay/session",
+        "firstVisitLabel": "Same day"
+      },
+      {
+        "key": "talkspace",
+        "name": "Talkspace",
+        "slug": "talkspace",
+        "href": "/go/talkspace",
+        "hsaFsa": true,
+        "copayLabel": "$15 average copay/session",
+        "firstVisitLabel": "Matched in ~48 hours"
+      },
+      {
+        "key": "skyler-health",
+        "name": "Skyler Health",
+        "slug": "skyler-health",
+        "href": "/go/skyler-health",
+        "hsaFsa": false,
+        "copayLabel": "Confirm your share with the plan",
+        "firstVisitLabel": "Within a week"
+      },
+      {
+        "key": "betterhelp",
+        "name": "BetterHelp",
+        "slug": "betterhelp",
+        "href": "/go/betterhelp",
+        "hsaFsa": true,
+        "copayLabel": "$26 average copay/session",
+        "firstVisitLabel": "Within a week"
+      },
+      {
+        "key": "rula",
+        "name": "Rula",
+        "slug": "rula",
+        "href": "/go/rula",
+        "hsaFsa": true,
+        "copayLabel": "$15 average per session with insurance; psychiatry can differ",
+        "firstVisitLabel": "Within 1 to 2 days"
+      },
+      {
+        "key": "brightside",
+        "name": "Brightside Health",
+        "slug": "brightside-health",
+        "href": "/go/brightside",
+        "hsaFsa": true,
+        "copayLabel": "$25 average copay/session; psychiatry can differ",
+        "firstVisitLabel": "Same day"
+      },
+      {
+        "key": "talkspace",
+        "name": "Talkspace",
+        "slug": "talkspace",
+        "href": "/go/talkspace",
+        "hsaFsa": true,
+        "copayLabel": "$15 average copay/session; psychiatry can differ",
+        "firstVisitLabel": "Within a week"
+      },
+      {
+        "key": "talkiatry",
+        "name": "Talkiatry",
+        "slug": "talkiatry",
+        "href": "/go/talkiatry",
+        "hsaFsa": true,
+        "copayLabel": "$30 or less per visit for most patients after insurance",
+        "firstVisitLabel": "Within 1 to 2 days"
+      },
+      {
+        "key": "blossom-health",
+        "name": "Blossom Health",
+        "slug": "blossom-health",
+        "href": "/go/blossom-health",
+        "hsaFsa": false,
+        "copayLabel": "Most patients pay less than $22 in copay per session; some pay $0",
+        "firstVisitLabel": "Within a week"
+      }
+    ]
+  }
 }

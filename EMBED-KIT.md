@@ -65,7 +65,9 @@ Pre-configured for couples counseling or psychiatry comparisons (`care=couples`,
 
 ## Data Sources
 
-All 51-state contracted 45-minute rates, 2027 CMS Medicare Physician Fee Schedule CPT 90837 rates, verified state Medicaid fee schedules, and provider cash/copay benchmarks are published in raw JSON at `datasets/2027-calculator-data.json` and documented at https://onlinetherapy.me/data/therapy-pricing-insurance-2027.
+The calculator uses the first insurer in each state with typical prices for the first visit and follow-ups. When a pair is unavailable, the example names the national median across insurer and state pairs. Individual and teen therapy use an intake and 45-minute visits. Psychiatry and ADHD use a psychiatric evaluation and medication follow-ups, excluding separate tests. The couples estimate applies only when family therapy is covered. Weekly plans use four weeks per month. Each visit is capped at its allowed amount, including the copay on any balance after reaching the deductible.
+
+In `datasets/2027-calculator-data.json`, use `comparison.states[code][care]` for the two rates and their source. Its cash and insured arrays are indexes into `comparison.cashOptions` and `comparison.insuredOptions`. Only these state and care combinations describe eligibility. The original top-level fields remain available for older readers. The legacy state rate represents a 45-minute counseling visit. Medicare and Medicaid reference amounts do not enter the calculation. See https://onlinetherapy.me/data/therapy-pricing-insurance-2027.
 
 ## 4. US Spanish Edition (Terapia en línea en español, 51 estados)
 

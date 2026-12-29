@@ -1,0 +1,56 @@
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:400 700;font-display:swap}
+:root{--blue:#0F63BD;--pale:#EAF4FE;--ink:#0F172A;--muted:#475569;--line:#D6E4F5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.55 Inter,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main,.top,footer{max-width:720px;margin:0 auto;padding:0 20px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-top:24px}
+.top svg{height:30px;width:auto;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.btn{font:600 14px/1 Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+h1{font-size:clamp(28px,6vw,38px);line-height:1.12;letter-spacing:-.025em;margin:28px 0 12px;text-wrap:balance}
+h2{font-size:21px;line-height:1.25;letter-spacing:-.015em;margin:36px 0 10px;text-wrap:balance}
+h3{font-size:16px;margin:22px 0 4px}
+p{margin:0 0 12px}
+.lede{font-size:18px;color:var(--muted)}
+.box{background:var(--pale);border-radius:16px;padding:18px 20px;margin:20px 0}
+.box p:last-child,.say p:last-child{margin-bottom:0}
+.say{border-left:4px solid var(--blue);border-radius:4px 14px 14px 4px;background:#F6FAFF;padding:14px 18px;margin:12px 0}
+.q{border-top:1px solid var(--line);padding:14px 0;break-inside:avoid}
+.q:last-of-type{border-bottom:1px solid var(--line)}
+.q .ask{font-weight:600;margin:0 0 8px}
+.q .es{color:var(--muted);margin:0 0 8px}
+.ans{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+.fw{display:inline-flex;align-items:baseline;gap:4px;max-width:100%}
+.f{font:inherit;color:inherit;border:0;border-bottom:1.5px solid #7B8CA3;border-radius:0;background:transparent;height:32px;padding:0 4px;max-width:100%;min-width:0}
+.f:focus-visible,.btn:focus-visible,select:focus-visible,a:focus-visible,.tick input:focus-visible{outline:3px solid #9CC6F2;outline-offset:2px}
+.tick{display:inline-flex;align-items:center;gap:8px;min-height:32px}
+.tick input{appearance:none;-webkit-appearance:none;width:18px;height:18px;border:1.5px solid #64748B;border-radius:5px;margin:0;flex:none;background:#fff}
+.tick input:checked{background:var(--blue);border-color:var(--blue)}
+ul,ol{margin:0 0 14px;padding-left:22px}li{margin:0 0 8px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:10px 0 8px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}td.n,th.n{text-align:right;padding-right:0;padding-left:10px;white-space:nowrap}
+.small{font-size:14px;color:var(--muted)}
+.rows p{border-top:1px solid var(--line);margin:0;padding:9px 0;break-inside:avoid}
+a{color:var(--blue);overflow-wrap:anywhere}
+select{font:inherit;min-height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 12px;max-width:100%}
+.next{border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:32px 0;break-inside:avoid}
+.next p:last-child{margin:0}
+footer{font-size:13px;color:var(--muted);padding-bottom:48px}
+.pt{display:none}
+@media screen and (max-width:520px){th,td{font-size:14.5px;padding-right:6px}td.n,th.n{white-space:normal;padding-left:6px}#pr .small{font-size:12.5px}#pr th:first-child,#pr td:first-child{display:none}#pr td[data-n]::before{content:attr(data-n);display:block;font-weight:600}}
+.card{display:block;border:1px solid var(--line);border-radius:16px;padding:18px 20px;margin:0 0 14px}
+.card h2{margin:0 0 6px}
+@page{size:letter;margin:.5in .65in .6in;@bottom-left{content:"OnlineTherapy.me";font:600 8.5pt Inter,sans-serif;color:#475569}@bottom-right{content:"Page " counter(page) " of " counter(pages);font:8.5pt Inter,sans-serif;color:#475569}}
+@media print{
+html[lang^=es] .small,html[lang^=es] footer{font-size:7.6pt!important}html[lang^=es] h2{margin-top:10px}html[lang^=es] .q{padding:3.5px 0}
+body{font-size:9.7pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+main,.top,footer{max-width:none;padding:0}.top{padding-top:0}.top svg{height:22px}
+.acts,.web{display:none!important}.pt{display:inline}
+h1{font-size:21pt;margin:10px 0 6px}h2{font-size:12.6pt;margin:13px 0 4px;break-after:avoid}h3{font-size:10.6pt;margin:12px 0 2px;break-after:avoid}
+.lede{font-size:10.6pt}.box,.next{padding:9px 14px;margin:9px 0}.say{padding:7px 14px;margin:6px 0;break-inside:avoid}
+.q{padding:5px 0}.q .ask,.q .es{margin-bottom:1px}.f{height:21px}.tick{min-height:22px}.tick input{width:13px;height:13px;border-radius:3px}
+html[lang^=es] body{font-size:9.2pt;line-height:1.33}p{margin-bottom:6px}li{margin-bottom:2px}th,td{padding-top:4.5px;padding-bottom:4.5px}tr{break-inside:avoid}thead{display:table-header-group}
+.rows p{padding:5px 0}.small{font-size:8.4pt}#pr{font-size:8.8pt}#pr td{padding-top:2.2px;padding-bottom:2.2px}footer{font-size:8pt;padding-bottom:0}a{color:var(--blue);text-decoration:none}}

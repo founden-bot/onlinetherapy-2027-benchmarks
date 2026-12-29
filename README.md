@@ -1,5 +1,14 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## Free printable handouts for paying for therapy in 2027
+
+For plan years from January 1, 2027, US health plans have to give a cost estimate by phone when a member asks (45 CFR 147.211(b), final rule of October 6, 2026). These sheets help people use that. Free to print, copy and share (CC BY 4.0).
+
+- **[What to ask your insurance about therapy](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/insurance-phone-script-therapy-2027.html)**: phone script and worksheet ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/insurance-phone-script-therapy-2027.pdf))
+- **[Therapy with a high deductible: insurance or cash?](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-high-deductible-2027-insurance-or-cash.html)**: what a visit costs before the deductible at 101 insurer and state pairs ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-high-deductible-2027-insurance-or-cash.pdf))
+- **[Your therapist is leaving your insurance](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapist-leaving-network-2027-letter.html)**: the letter to send, 18 insurers' deadlines, state laws ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapist-leaving-network-2027-letter.pdf))
+- **[Qué preguntar a su seguro sobre la terapia](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/guion-seguro-terapia-2027.html)**: guion en inglés y español ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/guion-seguro-terapia-2027.pdf))
+
 ## Interactive 2027 Deductible Reset vs. Self-Pay Calculator (Free Embeddable Widget)
 
 - **Live interactive calculator (51 states + DC):** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/calculator.html

@@ -1,0 +1,137 @@
+state,area,counties,cpt_code,service,minimum_lcsw_lcpc_lmft_usd,medicare_2027_lcsw_lcpc_lmft_usd,minimum_psych_np_pa_usd,medicare_2027_psych_np_pa_usd,minimum_psychologist_psychiatrist_usd,medicare_2027_psychologist_psychiatrist_usd
+IL,Chicago,Cook,90791,Diagnostic evaluation (intake),188.14,132.77,213.22,150.47,250.84,177.02
+IL,Chicago,Cook,90792,Diagnostic evaluation with medical services (prescriber intake),,,256.94,181.33,302.29,213.33
+IL,Chicago,Cook,90832,"Psychotherapy, 30 minutes",102.55,72.37,116.22,82.02,136.73,96.49
+IL,Chicago,Cook,90834,"Psychotherapy, 45 minutes",136.50,96.33,154.69,109.17,182.00,128.44
+IL,Chicago,Cook,90837,"Psychotherapy, 60 minutes",200.82,141.72,227.60,160.62,267.76,188.96
+IL,Chicago,Cook,90847,"Family or couples psychotherapy, with the patient",138.34,97.63,156.78,110.64,184.45,130.17
+IL,Chicago,Cook,90846,"Family psychotherapy, without the patient",133.34,94.10,151.12,106.65,177.79,125.47
+IL,Chicago,Cook,90853,Group psychotherapy (per patient),36.80,25.97,41.70,29.43,49.06,34.62
+IL,Chicago,Cook,90839,"Crisis psychotherapy, first 60 minutes",191.78,135.34,217.34,153.38,255.70,180.45
+IL,Chicago,Cook,90840,"Crisis psychotherapy, each added 30 minutes",91.88,64.84,104.12,73.48,122.50,86.45
+IL,Chicago,Cook,90785,Interactive complexity (add-on),15.66,11.05,17.74,12.52,20.87,14.73
+IL,Chicago,Cook,96127,Brief emotional or behavioral assessment (scored questionnaire),5.47,3.86,6.19,4.37,7.28,5.14
+IL,Chicago,Cook,99204,"New-patient medical visit, moderate complexity",,,224.25,158.26,263.83,186.19
+IL,Chicago,Cook,99213,"Established-patient medical visit, low complexity",,,119.38,84.25,140.45,99.12
+IL,Chicago,Cook,99214,"Established-patient medical visit, moderate complexity",,,170.72,120.48,200.85,141.74
+IL,Chicago,Cook,99215,"Established-patient medical visit, high complexity",,,238.78,168.51,280.92,198.25
+IL,Chicago,Cook,90833,"Psychotherapy with a medical visit, 30 minutes (add-on)",,,113.98,80.44,134.10,94.64
+IL,Chicago,Cook,90836,"Psychotherapy with a medical visit, 45 minutes (add-on)",,,142.01,100.22,167.06,117.90
+IL,Chicago,Cook,90838,"Psychotherapy with a medical visit, 60 minutes (add-on)",,,186.34,131.50,219.22,154.71
+IL,Chicago,Cook,90845,Psychoanalysis,131.41,92.74,148.93,105.10,175.21,123.65
+IL,Chicago,Cook,90849,Multiple-family group psychotherapy,55.57,39.22,62.99,44.45,74.09,52.29
+IL,Chicago,Cook,96130,"Psychological testing evaluation, first hour",,,158.12,111.59,186.02,131.28
+IL,Chicago,Cook,96131,"Psychological testing evaluation, each added hour",,,106.64,75.26,125.46,88.54
+IL,Chicago,Cook,96132,"Neuropsychological testing evaluation, first hour",,,155.90,110.02,183.40,129.43
+IL,Chicago,Cook,96133,"Neuropsychological testing evaluation, each added hour",,,120.79,85.24,142.10,100.28
+IL,Chicago,Cook,96136,"Test administration and scoring by the psychologist, first 30 minutes",,,54.92,38.76,64.62,45.60
+IL,Chicago,Cook,96137,"Test administration and scoring by the psychologist, each added 30 minutes",,,46.04,32.49,54.16,38.22
+IL,Chicago,Cook,96138,"Test administration and scoring by a technician, first 30 minutes",,,46.29,32.67,54.47,38.44
+IL,Chicago,Cook,96139,"Test administration and scoring by a technician, each added 30 minutes",,,44.07,31.10,51.85,36.59
+IL,Chicago,Cook,96116,"Neurobehavioral status exam, first hour",,,115.30,81.37,135.65,95.73
+IL,Chicago,Cook,96121,"Neurobehavioral status exam, each added hour",,,92.94,65.59,109.34,77.16
+IL,Chicago,Cook,99203,"New-patient medical visit, low complexity",,,149.03,105.17,175.33,123.73
+IL,Chicago,Cook,99205,"New-patient medical visit, high complexity",,,298.85,210.90,351.59,248.12
+IL,Chicago,Cook,99212,"Established-patient medical visit, straightforward",,,74.66,52.69,87.84,61.99
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90791,Diagnostic evaluation (intake),188.66,133.14,213.81,150.89,251.55,177.52
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90792,Diagnostic evaluation with medical services (prescriber intake),,,254.56,179.65,299.48,211.35
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90832,"Psychotherapy, 30 minutes",102.90,72.62,116.63,82.31,137.21,96.83
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90834,"Psychotherapy, 45 minutes",136.84,96.57,155.09,109.45,182.45,128.76
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90837,"Psychotherapy, 60 minutes",201.53,142.22,228.39,161.18,268.69,189.62
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90847,"Family or couples psychotherapy, with the patient",138.27,97.58,156.71,110.59,184.37,130.11
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90846,"Family psychotherapy, without the patient",133.27,94.05,151.04,106.59,177.69,125.40
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90853,Group psychotherapy (per patient),36.80,25.97,41.70,29.43,49.06,34.62
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90839,"Crisis psychotherapy, first 60 minutes",192.22,135.65,217.85,153.74,256.29,180.87
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90840,"Crisis psychotherapy, each added 30 minutes",92.19,65.06,104.48,73.73,122.91,86.74
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90785,Interactive complexity (add-on),15.73,11.10,17.83,12.58,20.97,14.80
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96127,Brief emotional or behavioral assessment (scored questionnaire),5.34,3.77,6.06,4.28,7.13,5.03
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99204,"New-patient medical visit, moderate complexity",,,220.43,155.56,259.33,183.01
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99213,"Established-patient medical visit, low complexity",,,118.12,83.36,138.97,98.07
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99214,"Established-patient medical visit, moderate complexity",,,168.68,119.04,198.45,140.05
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99215,"Established-patient medical visit, high complexity",,,235.85,166.44,277.46,195.81
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90833,"Psychotherapy with a medical visit, 30 minutes (add-on)",,,112.48,79.38,132.33,93.39
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90836,"Psychotherapy with a medical visit, 45 minutes (add-on)",,,140.42,99.10,165.21,116.59
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90838,"Psychotherapy with a medical visit, 60 minutes (add-on)",,,184.55,130.24,217.11,153.22
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90845,Psychoanalysis,131.10,92.52,148.59,104.86,174.80,123.36
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,90849,Multiple-family group psychotherapy,55.72,39.32,63.14,44.56,74.28,52.42
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96130,"Psychological testing evaluation, first hour",,,156.62,110.53,184.27,130.04
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96131,"Psychological testing evaluation, each added hour",,,106.91,75.45,125.77,88.76
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96132,"Neuropsychological testing evaluation, first hour",,,154.61,109.11,181.89,128.36
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96133,"Neuropsychological testing evaluation, each added hour",,,121.05,85.43,142.42,100.51
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96136,"Test administration and scoring by the psychologist, first 30 minutes",,,55.05,38.85,64.76,45.70
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96137,"Test administration and scoring by the psychologist, each added 30 minutes",,,46.56,32.86,54.78,38.66
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96138,"Test administration and scoring by a technician, first 30 minutes",,,46.93,33.12,55.22,38.97
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96139,"Test administration and scoring by a technician, each added 30 minutes",,,44.93,31.71,52.85,37.30
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96116,"Neurobehavioral status exam, first hour",,,114.55,80.84,134.76,95.10
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,96121,"Neurobehavioral status exam, each added hour",,,93.14,65.73,109.58,77.33
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99203,"New-patient medical visit, low complexity",,,146.83,103.62,172.73,121.90
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99205,"New-patient medical visit, high complexity",,,293.21,206.92,344.95,243.44
+IL,Suburban Chicago,DuPage; Kane; Lake; Will,99212,"Established-patient medical visit, straightforward",,,74.02,52.24,87.09,61.46
+IL,Rest of Illinois,Every other county,90791,Diagnostic evaluation (intake),182.96,129.12,207.36,146.34,243.95,172.16
+IL,Rest of Illinois,Every other county,90792,Diagnostic evaluation with medical services (prescriber intake),,,245.13,172.99,288.39,203.52
+IL,Rest of Illinois,Every other county,90832,"Psychotherapy, 30 minutes",99.57,70.27,112.85,79.64,132.76,93.69
+IL,Rest of Illinois,Every other county,90834,"Psychotherapy, 45 minutes",132.35,93.40,149.99,105.85,176.46,124.53
+IL,Rest of Illinois,Every other county,90837,"Psychotherapy, 60 minutes",194.95,137.58,220.94,155.92,259.93,183.44
+IL,Rest of Illinois,Every other county,90847,"Family or couples psychotherapy, with the patient",134.57,94.97,152.51,107.63,179.42,126.62
+IL,Rest of Illinois,Every other county,90846,"Family psychotherapy, without the patient",129.66,91.50,146.94,103.70,172.87,122.00
+IL,Rest of Illinois,Every other county,90853,Group psychotherapy (per patient),35.52,25.07,40.27,28.42,47.37,33.43
+IL,Rest of Illinois,Every other county,90839,"Crisis psychotherapy, first 60 minutes",185.84,131.15,210.62,148.64,247.79,174.87
+IL,Rest of Illinois,Every other county,90840,"Crisis psychotherapy, each added 30 minutes",89.14,62.91,101.03,71.30,118.86,83.88
+IL,Rest of Illinois,Every other county,90785,Interactive complexity (add-on),15.29,10.79,17.32,12.22,20.38,14.38
+IL,Rest of Illinois,Every other county,96127,Brief emotional or behavioral assessment (scored questionnaire),4.83,3.41,5.48,3.87,6.45,4.55
+IL,Rest of Illinois,Every other county,99204,"New-patient medical visit, moderate complexity",,,208.57,147.19,245.38,173.17
+IL,Rest of Illinois,Every other county,99213,"Established-patient medical visit, low complexity",,,111.52,78.70,131.20,92.59
+IL,Rest of Illinois,Every other county,99214,"Established-patient medical visit, moderate complexity",,,159.47,112.54,187.61,132.40
+IL,Rest of Illinois,Every other county,99215,"Established-patient medical visit, high complexity",,,223.35,157.62,262.75,185.43
+IL,Rest of Illinois,Every other county,90833,"Psychotherapy with a medical visit, 30 minutes (add-on)",,,108.12,76.30,127.19,89.76
+IL,Rest of Illinois,Every other county,90836,"Psychotherapy with a medical visit, 45 minutes (add-on)",,,135.07,95.32,158.90,112.14
+IL,Rest of Illinois,Every other county,90838,"Psychotherapy with a medical visit, 60 minutes (add-on)",,,177.58,125.32,208.91,147.43
+IL,Rest of Illinois,Every other county,90845,Psychoanalysis,126.55,89.31,143.43,101.22,168.74,119.08
+IL,Rest of Illinois,Every other county,90849,Multiple-family group psychotherapy,52.70,37.19,59.71,42.14,70.25,49.58
+IL,Rest of Illinois,Every other county,96130,"Psychological testing evaluation, first hour",,,150.83,106.44,177.44,125.22
+IL,Rest of Illinois,Every other county,96131,"Psychological testing evaluation, each added hour",,,103.82,73.27,122.15,86.20
+IL,Rest of Illinois,Every other county,96132,"Neuropsychological testing evaluation, first hour",,,149.01,105.16,175.31,123.72
+IL,Rest of Illinois,Every other county,96133,"Neuropsychological testing evaluation, each added hour",,,116.65,82.32,137.24,96.85
+IL,Rest of Illinois,Every other county,96136,"Test administration and scoring by the psychologist, first 30 minutes",,,51.83,36.58,60.99,43.04
+IL,Rest of Illinois,Every other county,96137,"Test administration and scoring by the psychologist, each added 30 minutes",,,43.88,30.97,51.62,36.43
+IL,Rest of Illinois,Every other county,96138,"Test administration and scoring by a technician, first 30 minutes",,,42.61,30.07,50.13,35.38
+IL,Rest of Illinois,Every other county,96139,"Test administration and scoring by a technician, each added 30 minutes",,,40.82,28.81,48.02,33.89
+IL,Rest of Illinois,Every other county,96116,"Neurobehavioral status exam, first hour",,,110.29,77.83,129.75,91.57
+IL,Rest of Illinois,Every other county,96121,"Neurobehavioral status exam, each added hour",,,90.46,63.84,106.42,75.10
+IL,Rest of Illinois,Every other county,99203,"New-patient medical visit, low complexity",,,138.50,97.74,162.94,114.99
+IL,Rest of Illinois,Every other county,99205,"New-patient medical visit, high complexity",,,277.55,195.87,326.52,230.43
+IL,Rest of Illinois,Every other county,99212,"Established-patient medical visit, straightforward",,,69.50,49.05,81.78,57.71
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90791,Diagnostic evaluation (intake),183.71,129.65,208.21,146.94,244.96,172.87
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90792,Diagnostic evaluation with medical services (prescriber intake),,,248.92,175.67,292.85,206.67
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90832,"Psychotherapy, 30 minutes",100.00,70.57,113.33,79.98,133.33,94.09
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90834,"Psychotherapy, 45 minutes",133.03,93.88,150.75,106.39,177.37,125.17
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90837,"Psychotherapy, 60 minutes",195.77,138.16,221.87,156.58,261.03,184.21
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90847,"Family or couples psychotherapy, with the patient",135.34,95.51,153.38,108.24,180.44,127.34
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90846,"Family psychotherapy, without the patient",130.42,92.04,147.81,104.31,173.89,122.72
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90853,Group psychotherapy (per patient),35.79,25.26,40.57,28.63,47.72,33.68
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90839,"Crisis psychotherapy, first 60 minutes",186.82,131.84,211.73,149.42,249.09,175.79
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90840,"Crisis psychotherapy, each added 30 minutes",89.54,63.19,101.47,71.61,119.38,84.25
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90785,Interactive complexity (add-on),15.32,10.81,17.36,12.25,20.42,14.41
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96127,Brief emotional or behavioral assessment (scored questionnaire),5.04,3.56,5.72,4.04,6.73,4.75
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99204,"New-patient medical visit, moderate complexity",,,214.15,151.13,251.94,177.80
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99213,"Established-patient medical visit, low complexity",,,113.98,80.44,134.10,94.64
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99214,"Established-patient medical visit, moderate complexity",,,163.11,115.11,191.89,135.42
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99215,"Established-patient medical visit, high complexity",,,228.41,161.19,268.71,189.63
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90833,"Psychotherapy with a medical visit, 30 minutes (add-on)",,,110.17,77.75,129.61,91.47
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90836,"Psychotherapy with a medical visit, 45 minutes (add-on)",,,137.41,96.97,161.65,114.08
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90838,"Psychotherapy with a medical visit, 60 minutes (add-on)",,,180.41,127.32,212.25,149.79
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90845,Psychoanalysis,127.74,90.15,144.77,102.17,170.32,120.20
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,90849,Multiple-family group psychotherapy,53.28,37.60,60.38,42.61,71.03,50.13
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96130,"Psychological testing evaluation, first hour",,,153.18,108.10,180.21,127.18
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96131,"Psychological testing evaluation, each added hour",,,104.23,73.56,122.63,86.54
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96132,"Neuropsychological testing evaluation, first hour",,,151.17,106.68,177.85,125.51
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96133,"Neuropsychological testing evaluation, each added hour",,,117.37,82.83,138.09,97.45
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96136,"Test administration and scoring by the psychologist, first 30 minutes",,,52.49,37.04,61.75,43.58
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96137,"Test administration and scoring by the psychologist, each added 30 minutes",,,44.10,31.12,51.88,36.61
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96138,"Test administration and scoring by a technician, first 30 minutes",,,43.19,30.48,50.81,35.86
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96139,"Test administration and scoring by a technician, each added 30 minutes",,,41.16,29.05,48.43,34.18
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96116,"Neurobehavioral status exam, first hour",,,111.77,78.88,131.50,92.80
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,96121,"Neurobehavioral status exam, each added hour",,,90.84,64.11,106.87,75.42
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99203,"New-patient medical visit, low complexity",,,142.07,100.26,167.14,117.95
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99205,"New-patient medical visit, high complexity",,,285.34,201.37,335.70,236.91
+IL,East St. Louis,Bond; Calhoun; Clinton; Jersey; Macoupin; Madison; Monroe; Montgomery; Randolph; St. Clair; Washington,99212,"Established-patient medical visit, straightforward",,,71.03,50.13,83.57,58.98

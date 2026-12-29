@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-13T07:03:18.047Z",
-  "dataset_count": 29,
-  "total_records": 2316,
+  "dataset_count": 30,
+  "total_records": 2452,
   "datasets": [
     {
       "slug": "01-aetna-online-therapy-coverage-2027",
@@ -234,6 +234,14 @@
       "records": 609,
       "verifiedDate": "2026-12-26",
       "canonicalUrl": "https://onlinetherapy.me/insurance"
+    },
+    {
+      "slug": "30-illinois-minimum-therapist-pay-2027",
+      "title": "Illinois Minimum Therapist Pay 2027 (HB 1085)",
+      "category": "Therapist Reimbursement & Pay",
+      "records": 136,
+      "verifiedDate": "2026-12-29",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/illinois-rate-floor"
     }
   ]
 }

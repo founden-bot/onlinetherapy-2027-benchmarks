@@ -37,6 +37,7 @@ Companion to our 12 house-styled executive benchmark PDFs in [founden-bot/online
 | 27 | [2027 Employer EAP & Small-Business Mental Health Benefits Pricing Dataset](./27-employer-eap-and-small-business-mental-health-2027/) | Employer & Group Coverage | 13 | [OnlineTherapy.me](https://onlinetherapy.me/mental-health-benefits-small-business) |
 | 28 | [2027 Online Therapy Published Clinical Outcomes & Efficacy Dataset](./28-online-therapy-clinical-outcomes-and-evidence-2027/) | Clinical Evidence | 7 | [OnlineTherapy.me](https://onlinetherapy.me/evidence) |
 | 29 | [2027 Online Therapy Insurance Plans by State](./29-online-therapy-insurance-plans-by-state-2027/) | Insurance Coverage | 609 | [OnlineTherapy.me](https://onlinetherapy.me/insurance) |
+| 30 | [Illinois Minimum Therapist Pay 2027 (HB 1085)](./30-illinois-minimum-therapist-pay-2027/) | Therapist Reimbursement & Pay | 136 | [OnlineTherapy.me](https://onlinetherapy.me/for-therapists/illinois-rate-floor) |
 
 ## License & Attribution
 

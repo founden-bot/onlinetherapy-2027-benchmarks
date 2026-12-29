@@ -1,0 +1,70 @@
+{
+  "profile": "tabular-data-package",
+  "name": "30-illinois-minimum-therapist-pay-2027",
+  "title": "Illinois Minimum Pay for In-Network Mental Health Clinicians 2027 (HB 1085)",
+  "description": "The least a PPO plan regulated by Illinois must pay an in-network mental health clinician from its 2027 plan year: 141.7% of Medicare (215 ILCS 5/370c.4). 34 CPT codes, 4 areas, 3 license groups. In Chicago, 90837 is $200.82 for an LCSW, LCPC or LMFT, $227.60 for a psychiatric nurse practitioner and $267.76 for a psychologist.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://onlinetherapy.me/for-therapists/illinois-rate-floor",
+  "resources": [
+    {
+      "name": "30-illinois-minimum-therapist-pay-2027",
+      "path": "30-illinois-minimum-therapist-pay-2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "state",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "type": "string"
+          },
+          {
+            "name": "counties",
+            "type": "string"
+          },
+          {
+            "name": "cpt_code",
+            "type": "string"
+          },
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "minimum_lcsw_lcpc_lmft_usd",
+            "type": "number"
+          },
+          {
+            "name": "medicare_2027_lcsw_lcpc_lmft_usd",
+            "type": "number"
+          },
+          {
+            "name": "minimum_psych_np_pa_usd",
+            "type": "number"
+          },
+          {
+            "name": "medicare_2027_psych_np_pa_usd",
+            "type": "number"
+          },
+          {
+            "name": "minimum_psychologist_psychiatrist_usd",
+            "type": "number"
+          },
+          {
+            "name": "medicare_2027_psychologist_psychiatrist_usd",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}

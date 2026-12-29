@@ -30,6 +30,16 @@
   a { color: #111827; text-decoration: underline; text-underline-offset: 2px; }
   pre { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 14px; overflow-x: auto; font-size: 0.85rem; }
   .foot { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e5e7eb; font-size: 0.85rem; color: #4b5563; }
+  @media (max-width: 600px) {
+    main { padding: 20px 14px 48px; }
+    h1 { font-size: 1.5rem; }
+    thead { display: none; }
+    table, tbody, tr, td { display: block; }
+    tr { border-bottom: 1px solid #e5e7eb; padding: 10px 0; }
+    td { border: 0; padding: 2px 0; }
+    td:first-child { font-weight: 600; }
+    main, .card, .blurb { min-width: 0; overflow-wrap: anywhere; }
+  }
 </style>
 </head>
 <body>
@@ -86,6 +96,16 @@
     <div class="blurb" id="b-hub">Free 2027 US comparison of what online and in-person therapy costs with and without insurance across every major plan type, plus visual cost cards and an interactive 6-month January deductible calculator (no account or personal details required): https://onlinetherapy.me/insurance/therapy-copay?utm_source=intermediary-kit-hub&amp;utm_medium=referral&amp;utm_campaign=costs-2027-hub</div>
     <button class="copy" onclick="copyBlurb('b-hub', this)">Copy directory blurb</button>
   </div>
+
+  <h2>Free Sheets to Print and Hand Out</h2>
+  <p>Copy them, put your own name beside them, or leave them at a front desk. Free to share (CC BY 4.0).</p>
+  <ul>
+    <li style="margin:8px 0;"><a href="./handouts/insurance-phone-script-therapy-2027.html">What to ask your insurance about therapy</a>: a phone script that gets the price of a visit (<a href="./handouts/insurance-phone-script-therapy-2027.pdf">PDF</a>)</li>
+    <li style="margin:8px 0;" lang="es"><a href="./handouts/guion-seguro-terapia-2027.html">Qué preguntar a su seguro sobre la terapia</a>: el guion en inglés y español (<a href="./handouts/guion-seguro-terapia-2027.pdf">PDF</a>)</li>
+    <li style="margin:8px 0;"><a href="./handouts/therapy-high-deductible-2027-insurance-or-cash.html">High deductible: insurance or cash?</a>: what a visit costs before the deductible, by state and insurer (<a href="./handouts/therapy-high-deductible-2027-insurance-or-cash.pdf">PDF</a>)</li>
+    <li style="margin:8px 0;"><a href="./handouts/therapy-with-medicare-2027-cost-and-questions.html">Therapy with Medicare</a>: what people pay in each state and what to ask (<a href="./handouts/therapy-with-medicare-2027-cost-and-questions.pdf">PDF</a>)</li>
+    <li style="margin:8px 0;"><a href="./handouts/therapist-leaving-network-2027-letter.html">Your therapist is leaving your insurance</a>: the letter to send, and when (<a href="./handouts/therapist-leaving-network-2027-letter.pdf">PDF</a>)</li>
+  </ul>
 
   <h2>Free Embeddable 51-State 2027 Calculator</h2>
   <p>Drop this self-contained widget into any resource page or intranet (also available in Spanish at <a href="./widget-es.html">widget-es.html</a>):</p>

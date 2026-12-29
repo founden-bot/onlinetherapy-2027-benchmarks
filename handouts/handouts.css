@@ -54,3 +54,5 @@ h1{font-size:21pt;margin:10px 0 6px}h2{font-size:12.6pt;margin:13px 0 4px;break-
 .q{padding:5px 0}.q .ask,.q .es{margin-bottom:1px}.f{height:21px}.tick{min-height:22px}.tick input{width:13px;height:13px;border-radius:3px}
 html[lang^=es] body{font-size:9.2pt;line-height:1.33}p{margin-bottom:6px}li{margin-bottom:2px}th,td{padding-top:4.5px;padding-bottom:4.5px}tr{break-inside:avoid}thead{display:table-header-group}
 .rows p{padding:5px 0}.small{font-size:8.4pt}#pr{font-size:8.8pt}#pr td{padding-top:2.2px;padding-bottom:2.2px}footer{font-size:8pt;padding-bottom:0}a{color:var(--blue);text-decoration:none}}
+
+@media screen and (max-width:560px){#md,#md tbody,#md tr{display:block}#md thead{display:none}#md tr{padding:10px 0;border-bottom:1px solid #d6e6f5}#md tr[hidden]{display:none}#md td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0;text-align:left}#md td:first-child{font-weight:700}#md td[data-l]::before{content:attr(data-l)}}

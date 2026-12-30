@@ -1,0 +1,1091 @@
+year,release,state,tricare_region,tricare_contractor,moved_to_west_2025,locality_id,locality_name,cpt_code,doctoral_md_phd_100,np_pa_85,lcsw_lmft_tcmhc_75,tricare_non_network_cap_75_tier_115,champva_max_75_tier_no_balance_bill,source_url
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90791,169.78,144.31,127.34,146.44,127.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90837,180.76,153.65,135.57,155.91,135.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90834,122.47,104.10,91.85,105.63,91.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90832,92.34,78.49,69.26,79.65,69.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90847,124.49,105.82,93.37,107.38,93.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90846,119.89,101.91,89.92,103.41,89.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90853,32.68,27.78,24.51,28.19,24.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,90839,171.87,146.09,128.90,148.23,128.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,99213,87.02,73.97,65.27,75.06,65.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AL,TRICARE East,Humana Military,no,10112-00,Statewide,99214,124.23,105.60,93.17,107.15,93.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90791,241.78,205.51,181.34,208.54,181.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90837,255.90,217.52,191.93,220.72,191.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90834,173.35,147.35,130.01,149.51,130.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90832,130.80,111.18,98.10,112.81,98.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90847,178.89,152.06,134.17,154.30,134.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90846,172.18,146.35,129.14,148.51,129.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90853,46.10,39.19,34.58,39.77,34.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,90839,243.09,206.63,182.32,209.67,182.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,99213,116.59,99.10,87.44,100.56,87.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AK,TRICARE West,TriWest Healthcare Alliance,no,02102-01,Statewide,99214,167.07,142.01,125.30,144.10,125.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90791,173.86,147.78,130.40,149.96,130.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90837,185.56,157.73,139.17,160.05,139.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90834,125.78,106.91,94.34,108.49,94.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90832,94.77,80.55,71.08,81.74,71.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90847,127.09,108.03,95.32,109.62,95.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90846,122.44,104.07,91.83,105.60,91.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90853,33.64,28.59,25.23,29.01,25.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,90839,176.58,150.09,132.44,152.31,132.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,99213,91.96,78.17,68.97,79.32,68.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AZ,TRICARE West,TriWest Healthcare Alliance,no,03102-00,Statewide,99214,131.15,111.48,98.36,113.11,98.36,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90791,168.72,143.41,126.54,145.52,126.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90837,179.51,152.58,134.63,154.82,134.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90834,121.62,103.38,91.22,104.90,91.22,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90832,91.71,77.95,68.78,79.10,68.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90847,123.83,105.26,92.87,106.80,92.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90846,119.25,101.36,89.44,102.86,89.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90853,32.43,27.57,24.32,27.97,24.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,90839,170.66,145.06,128.00,147.20,128.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,99213,85.82,72.95,64.37,74.03,64.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,AR,TRICARE West,TriWest Healthcare Alliance,yes,07102-13,Statewide,99214,122.58,104.19,91.94,105.73,91.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90791,182.71,155.30,137.03,157.58,137.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90837,195.66,166.31,146.75,168.76,146.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90834,132.53,112.65,99.40,114.31,99.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90832,99.90,84.92,74.93,86.17,74.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90847,132.65,112.75,99.49,114.41,99.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90846,127.82,108.65,95.87,110.25,95.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90853,35.44,30.12,26.58,30.57,26.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,90839,186.12,158.20,139.59,160.53,139.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,99213,98.31,83.56,73.73,84.79,73.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-54,Bakersfield,99214,139.83,118.86,104.87,120.60,104.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-55,Chico,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-71,El Centro,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-56,Fresno,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-57,Hanford-Corcoran,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90791,188.57,160.28,141.43,162.64,141.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90837,202.21,171.88,151.66,174.41,151.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90834,136.98,116.43,102.74,118.15,102.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90832,103.23,87.75,77.42,89.03,77.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90847,136.61,116.12,102.46,117.83,102.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90846,131.66,111.91,98.75,113.56,98.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90853,36.65,31.15,27.49,31.61,27.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90839,192.39,163.53,144.29,165.93,144.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),99213,102.82,87.40,77.12,88.69,77.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),99214,146.15,124.23,109.61,126.05,109.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-58,Madera,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-59,Merced,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-60,Modesto,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90791,199.27,169.38,149.45,171.87,149.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90837,214.34,182.19,160.76,184.87,160.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90834,145.14,123.37,108.86,125.19,108.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90832,109.40,92.99,82.05,94.36,82.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90847,143.53,122.00,107.65,123.80,107.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90846,138.36,117.61,103.77,119.34,103.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90853,38.85,33.02,29.14,33.51,29.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,90839,203.92,173.33,152.94,175.88,152.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,99213,110.87,94.24,83.15,95.62,83.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-51,Napa,99214,157.27,133.68,117.95,135.64,117.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90791,187.73,159.57,140.80,161.92,140.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90837,201.42,171.21,151.07,173.73,151.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90834,136.43,115.97,102.32,117.67,102.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90832,102.83,87.41,77.12,88.69,77.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90847,135.86,115.48,101.90,117.19,101.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90846,130.94,111.30,98.21,112.94,98.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90853,36.51,31.03,27.38,31.49,27.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,90839,191.64,162.89,143.73,165.29,143.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,99213,102.73,87.32,77.05,88.61,77.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-17,Oxnard-Thousand Oaks-Ventura,99214,145.96,124.07,109.47,125.89,109.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-61,Redding,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90791,182.88,155.45,137.16,157.73,137.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90837,195.84,166.46,146.88,168.91,146.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90834,132.71,112.80,99.53,114.46,99.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90832,99.99,84.99,74.99,86.24,74.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90847,132.91,112.97,99.68,114.63,99.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90846,128.08,108.87,96.06,110.47,96.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90853,35.52,30.19,26.64,30.64,26.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,90839,186.38,158.42,139.79,160.76,139.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,99213,99.17,84.29,74.38,85.54,74.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-62,Riverside-San Bernardino-Ontario,99214,141.13,119.96,105.85,121.73,105.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90791,188.10,159.89,141.08,162.24,141.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90837,201.73,171.47,151.30,174.00,151.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90834,136.63,116.14,102.47,117.84,102.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90832,102.99,87.54,77.24,88.83,77.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90847,136.19,115.76,102.14,117.46,102.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90846,131.25,111.56,98.44,113.21,98.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90853,36.54,31.06,27.41,31.52,27.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,90839,191.89,163.11,143.92,165.51,143.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,99213,102.28,86.94,76.71,88.22,76.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-63,Sacramento-Roseville-Folsom,99214,145.33,123.53,109.00,125.35,109.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90791,185.93,158.04,139.45,160.37,139.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90837,199.36,169.46,149.52,171.95,149.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90834,135.02,114.77,101.27,116.46,101.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90832,101.78,86.51,76.34,87.79,76.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90847,134.67,114.47,101.00,116.15,101.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90846,129.78,110.31,97.34,111.94,97.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90853,36.11,30.69,27.08,31.14,27.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,90839,189.64,161.19,142.23,163.56,142.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,99213,100.94,85.80,75.71,87.07,75.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-64,Salinas,99214,143.46,121.94,107.60,123.74,107.60,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90791,188.94,160.60,141.71,162.97,141.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90837,202.81,172.39,152.11,174.93,152.11,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90834,137.35,116.75,103.01,118.46,103.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90832,103.53,88.00,77.65,89.30,77.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90847,136.60,116.11,102.45,117.82,102.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90846,131.65,111.90,98.74,113.55,98.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90853,36.75,31.24,27.56,31.69,27.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,90839,192.93,163.99,144.70,166.40,144.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,99213,103.48,87.96,77.61,89.25,77.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-72,San Diego-Chula Vista-Carlsbad,99214,146.97,124.92,110.23,126.76,110.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90791,207.02,175.97,155.27,178.56,155.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90837,222.86,189.43,167.15,192.22,167.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90834,150.89,128.26,113.17,130.15,113.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90832,113.74,96.68,85.31,98.11,85.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90847,148.87,126.54,111.65,128.40,111.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90846,143.52,121.99,107.64,123.79,107.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90853,40.40,34.34,30.30,34.85,30.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),90839,212.02,180.22,159.02,182.87,159.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),99213,115.75,98.39,86.81,99.83,86.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-52,San Francisco-Oakland-Berkeley (Marin County),99214,164.10,139.49,123.08,141.54,123.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90791,206.99,175.94,155.24,178.53,155.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90837,222.84,189.41,167.13,192.20,167.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90834,150.87,128.24,113.15,130.12,113.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90832,113.72,96.66,85.29,98.08,85.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90847,148.83,126.51,111.62,128.36,111.62,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90846,143.48,121.96,107.61,123.75,107.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90853,40.38,34.32,30.29,34.83,30.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90839,211.97,180.17,158.98,182.83,158.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),99213,115.61,98.27,86.71,99.72,86.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),99214,163.88,139.30,122.91,141.35,122.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90791,211.70,179.95,158.78,182.60,158.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90837,228.01,193.81,171.01,196.66,171.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90834,154.39,131.23,115.79,133.16,115.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90832,116.36,98.91,87.27,100.36,87.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90847,152.13,129.31,114.10,131.21,114.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90846,146.67,124.67,110.00,126.50,110.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90853,41.35,35.15,31.01,35.66,31.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90839,216.94,184.40,162.71,187.12,162.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),99213,119.02,101.17,89.27,102.66,89.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),99214,168.70,143.40,126.53,145.51,126.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90791,211.61,179.87,158.71,182.52,158.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90837,227.92,193.73,170.94,196.58,170.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90834,154.30,131.16,115.73,133.09,115.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90832,116.31,98.86,87.23,100.31,87.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90847,151.99,129.19,113.99,131.09,113.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90846,146.54,124.56,109.91,126.40,109.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90853,41.30,35.11,30.98,35.63,30.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90839,216.81,184.29,162.61,187.00,162.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),99213,118.56,100.78,88.92,102.26,88.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),99214,168.01,142.81,126.01,144.91,126.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90791,184.93,157.19,138.70,159.50,138.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90837,198.30,168.56,148.73,171.04,148.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90834,134.30,114.16,100.73,115.84,100.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90832,101.24,86.05,75.93,87.32,75.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90847,133.93,113.84,100.45,115.52,100.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90846,129.07,109.71,96.80,111.32,96.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90853,35.92,30.53,26.94,30.98,26.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,90839,188.62,160.33,141.47,162.69,141.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,99213,100.44,85.37,75.33,86.63,75.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-73,San Luis Obispo-Paso Robles,99214,142.74,121.33,107.06,123.12,107.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90791,189.07,160.71,141.80,163.07,141.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90837,203.11,172.64,152.33,175.18,152.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90834,137.55,116.92,103.16,118.63,103.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90832,103.68,88.13,77.76,89.42,77.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90847,136.51,116.03,102.38,117.74,102.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90846,131.58,111.84,98.69,113.49,98.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90853,36.81,31.29,27.61,31.75,27.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,90839,193.23,164.25,144.92,166.66,144.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,99213,104.22,88.59,78.17,89.90,78.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-66,Santa Cruz-Watsonville,99214,147.95,125.76,110.96,127.60,110.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90791,186.93,158.89,140.20,161.23,140.20,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90837,200.43,170.37,150.32,172.87,150.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90834,135.74,115.38,101.81,117.08,101.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90832,102.33,86.98,76.75,88.26,76.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90847,135.40,115.09,101.55,116.78,101.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90846,130.49,110.92,97.87,112.55,97.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90853,36.30,30.86,27.23,31.31,27.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,90839,190.65,162.05,142.99,164.44,142.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,99213,101.44,86.22,76.08,87.49,76.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01182-74,Santa Maria-Santa Barbara,99214,144.17,122.54,108.13,124.35,108.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90791,190.11,161.59,142.58,163.97,142.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90837,204.20,173.57,153.15,176.12,153.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90834,138.29,117.55,103.72,119.28,103.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90832,104.23,88.60,78.17,89.90,78.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90847,137.29,116.70,102.97,118.42,102.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90846,132.33,112.48,99.25,114.14,99.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90853,37.01,31.46,27.76,31.92,27.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,90839,194.26,165.12,145.70,167.55,145.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,99213,104.66,88.96,78.50,90.28,78.50,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-67,Santa Rosa-Petaluma,99214,148.59,126.30,111.44,128.16,111.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-68,Stockton,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90791,199.23,169.35,149.42,171.83,149.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90837,214.31,182.16,160.73,184.84,160.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90834,145.11,123.34,108.83,125.15,108.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90832,109.38,92.97,82.04,94.35,82.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90847,143.48,121.96,107.61,123.75,107.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90846,138.32,117.57,103.74,119.30,103.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90853,38.84,33.01,29.13,33.50,29.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,90839,203.87,173.29,152.90,175.83,152.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,99213,110.71,94.10,83.03,95.48,83.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-53,Vallejo,99214,157.03,133.48,117.77,135.44,117.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-69,Visalia,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-70,Yuba City,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90791,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90837,195.64,166.29,146.73,168.74,146.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90834,132.50,112.63,99.38,114.29,99.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90832,99.89,84.91,74.92,86.16,74.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90847,132.60,112.71,99.45,114.37,99.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90846,127.78,108.61,95.84,110.22,95.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90853,35.42,30.11,26.57,30.56,26.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,90839,186.08,158.17,139.56,160.49,139.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,99213,98.17,83.44,73.63,84.67,73.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CA,TRICARE West,TriWest Healthcare Alliance,no,01112-75,Rest of California,99214,139.62,118.68,104.72,120.43,104.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90791,180.99,153.84,135.74,156.10,135.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90837,193.72,164.66,145.29,167.08,145.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90834,131.26,111.57,98.45,113.22,98.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90832,98.91,84.07,74.18,85.31,74.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90847,131.59,111.85,98.69,113.49,98.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90846,126.80,107.78,95.10,109.36,95.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90853,35.12,29.85,26.34,30.29,26.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,90839,184.33,156.68,138.25,158.99,138.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,99213,97.56,82.93,73.17,84.15,73.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CO,TRICARE West,TriWest Healthcare Alliance,no,04112-01,Statewide,99214,138.85,118.02,104.14,119.76,104.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90791,180.91,153.77,135.68,156.03,135.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90837,193.53,164.50,145.15,166.92,145.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90834,131.23,111.55,98.42,113.18,98.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90832,98.82,84.00,74.12,85.24,74.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90847,131.88,112.10,98.91,113.75,98.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90846,127.10,108.04,95.33,109.63,95.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90853,35.18,29.90,26.39,30.35,26.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,90839,184.32,156.67,138.24,158.98,138.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,99213,98.58,83.79,73.94,85.03,73.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,CT,TRICARE East,Humana Military,no,13102-00,Statewide,99214,140.47,119.40,105.35,121.15,105.35,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90791,174.79,148.57,131.09,150.75,131.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90837,186.67,158.67,140.00,161.00,140.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90834,126.52,107.54,94.89,109.12,94.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90832,95.33,81.03,71.50,82.23,71.50,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90847,127.64,108.49,95.73,110.09,95.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90846,122.97,104.52,92.23,106.06,92.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90853,33.84,28.76,25.38,29.19,25.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,90839,177.64,150.99,133.23,153.21,133.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,99213,92.88,78.95,69.66,80.11,69.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DE,TRICARE East,Humana Military,no,12102-01,Statewide,99214,132.41,112.55,99.31,114.21,99.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90791,189.80,161.33,142.35,163.70,142.35,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90837,203.42,172.91,152.57,175.46,152.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90834,137.89,117.21,103.42,118.93,103.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90832,103.85,88.27,77.89,89.57,77.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90847,137.84,117.16,103.38,118.89,103.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90846,132.85,112.92,99.64,114.59,99.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90853,36.95,31.41,27.71,31.87,27.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90839,193.69,164.64,145.27,167.06,145.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99213,104.33,88.68,78.25,89.99,78.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,DC,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99214,148.44,126.17,111.33,128.03,111.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90791,177.56,150.93,133.17,153.15,133.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90837,189.83,161.36,142.37,163.73,142.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90834,128.87,109.54,96.65,111.15,96.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90832,96.93,82.39,72.70,83.60,72.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90847,129.88,110.40,97.41,112.02,97.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90846,125.19,106.41,93.89,107.97,93.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90853,34.64,29.44,25.98,29.88,25.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,90839,181.03,153.88,135.77,156.14,135.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,99213,98.35,83.60,73.76,84.82,73.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-03,Fort Lauderdale,99214,140.34,119.29,105.26,121.05,105.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90791,179.35,152.45,134.51,154.69,134.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90837,191.86,163.08,143.90,165.49,143.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90834,130.39,110.83,97.79,112.46,97.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90832,97.95,83.26,73.46,84.48,73.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90847,131.37,111.66,98.53,113.31,98.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90846,126.66,107.66,95.00,109.25,95.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90853,35.17,29.89,26.38,30.34,26.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,90839,183.23,155.75,137.42,158.03,137.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,99213,102.05,86.74,76.54,88.02,76.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-04,Miami,99214,145.73,123.87,109.30,125.70,109.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90791,174.69,148.49,131.02,150.67,131.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90837,186.46,158.49,139.85,160.83,139.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90834,126.53,107.55,94.90,109.14,94.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90832,95.23,80.95,71.42,82.13,71.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90847,127.99,108.79,95.99,110.39,95.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90846,123.34,104.84,92.51,106.39,92.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90853,33.95,28.86,25.46,29.28,25.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,90839,177.69,151.04,133.27,153.26,133.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,99213,94.62,80.43,70.97,81.62,70.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,FL,TRICARE East,Humana Military,no,09102-99,Rest of Florida,99214,135.09,114.83,101.32,116.52,101.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90791,178.36,151.61,133.77,153.84,133.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90837,190.70,162.10,143.03,164.48,143.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90834,129.33,109.93,97.00,111.55,97.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90832,97.38,82.77,73.04,84.00,73.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90847,130.17,110.64,97.63,112.27,97.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90846,125.44,106.62,94.08,108.19,94.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90853,34.68,29.48,26.01,29.91,26.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,90839,181.64,154.39,136.23,156.66,136.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,99213,97.02,82.47,72.77,83.69,72.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-01,Atlanta,99214,138.30,117.56,103.73,119.29,103.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90791,171.23,145.55,128.42,147.68,128.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90837,182.39,155.03,136.79,157.31,136.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90834,123.72,105.16,92.79,106.71,92.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90832,93.17,79.19,69.88,80.36,69.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90847,125.77,106.90,94.33,108.48,94.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90846,121.16,102.99,90.87,104.50,90.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90853,33.13,28.16,24.85,28.58,24.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,90839,173.69,147.64,130.27,149.81,130.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,99213,90.35,76.80,67.76,77.92,67.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,GA,TRICARE East,Humana Military,no,10212-99,Rest of Georgia,99214,129.11,109.74,96.83,111.35,96.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90791,181.26,154.07,135.95,156.34,135.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90837,194.37,165.21,145.78,167.65,145.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90834,131.66,111.91,98.75,113.56,98.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90832,99.23,84.35,74.42,85.58,74.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90847,131.32,111.62,98.49,113.26,98.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90846,126.56,107.58,94.92,109.16,94.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90853,35.23,29.95,26.42,30.38,26.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,90839,184.93,157.19,138.70,159.50,138.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,99213,98.77,83.95,74.08,85.19,74.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,HI,TRICARE West,TriWest Healthcare Alliance,no,01212-01,Statewide,99214,140.39,119.33,105.29,121.08,105.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90791,172.16,146.34,129.12,148.49,129.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90837,183.59,156.05,137.69,158.34,137.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90834,124.37,105.71,93.28,107.27,93.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90832,93.78,79.71,70.34,80.89,70.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90847,125.85,106.97,94.39,108.55,94.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90846,121.22,103.04,90.92,104.56,90.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90853,33.19,28.21,24.89,28.62,24.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,90839,174.56,148.38,130.92,150.56,130.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,99213,89.24,75.85,66.93,76.97,66.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ID,TRICARE West,TriWest Healthcare Alliance,no,02202-00,Statewide,99214,127.25,108.16,95.44,109.76,95.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90791,177.02,150.47,132.77,152.69,132.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90837,188.96,160.62,141.72,162.98,141.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90834,128.44,109.17,96.33,110.78,96.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90832,96.49,82.02,72.37,83.23,72.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90847,130.17,110.64,97.63,112.27,97.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90846,125.47,106.65,94.10,108.21,94.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90853,34.62,29.43,25.97,29.87,25.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,90839,180.45,153.38,135.34,155.64,135.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,99213,99.12,84.25,74.34,85.49,74.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-16,Chicago,99214,141.74,120.48,106.31,122.26,106.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90791,172.87,146.94,129.65,149.10,129.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90837,184.21,156.58,138.16,158.88,138.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90834,125.17,106.39,93.88,107.96,93.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90832,94.09,79.98,70.57,81.16,70.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90847,127.34,108.24,95.51,109.84,95.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90846,122.72,104.31,92.04,105.85,92.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90853,33.68,28.63,25.26,29.05,25.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,90839,175.79,149.42,131.84,151.62,131.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,99213,94.64,80.44,70.98,81.63,70.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-12,East St. Louis,99214,135.42,115.11,101.57,116.81,101.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90791,177.52,150.89,133.14,153.11,133.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90837,189.62,161.18,142.22,163.55,142.22,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90834,128.76,109.45,96.57,111.06,96.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90832,96.83,82.31,72.62,83.51,72.62,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90847,130.11,110.59,97.58,112.22,97.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90846,125.40,106.59,94.05,108.16,94.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90853,34.62,29.43,25.97,29.87,25.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,90839,180.87,153.74,135.65,156.00,135.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,99213,98.07,83.36,73.55,84.58,73.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-15,Suburban Chicago,99214,140.05,119.04,105.04,120.80,105.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90791,172.16,146.34,129.12,148.49,129.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90837,183.44,155.92,137.58,158.22,137.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90834,124.53,105.85,93.40,107.41,93.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90832,93.69,79.64,70.27,80.81,70.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90847,126.62,107.63,94.97,109.22,94.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90846,122.00,103.70,91.50,105.23,91.50,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90853,33.43,28.42,25.07,28.83,25.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,90839,174.87,148.64,131.15,150.82,131.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,99213,92.59,78.70,69.44,79.86,69.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IL,TRICARE West,TriWest Healthcare Alliance,yes,06102-99,Rest of Illinois,99214,132.40,112.54,99.30,114.20,99.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90791,172.12,146.30,129.09,148.45,129.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90837,183.54,156.01,137.66,158.31,137.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90834,124.33,105.68,93.25,107.24,93.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90832,93.75,79.69,70.31,80.86,70.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90847,125.83,106.96,94.37,108.53,94.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90846,121.20,103.02,90.90,104.54,90.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90853,33.18,28.20,24.89,28.62,24.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,90839,174.51,148.33,130.88,150.51,130.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,99213,89.20,75.82,66.90,76.94,66.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IN,TRICARE East,Humana Military,no,08102-00,Statewide,99214,127.20,108.12,95.40,109.71,95.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90791,171.31,145.61,128.48,147.75,128.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90837,182.61,155.22,136.96,157.50,136.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90834,123.67,105.12,92.75,106.66,92.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90832,93.28,79.29,69.96,80.45,69.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90847,125.26,106.47,93.95,108.04,93.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90846,120.64,102.54,90.48,104.05,90.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90853,32.98,28.03,24.74,28.45,24.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,90839,173.57,147.53,130.18,149.71,130.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,99213,87.99,74.79,65.99,75.89,65.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,IA,TRICARE West,TriWest Healthcare Alliance,no,05102-00,Statewide,99214,125.48,106.66,94.11,108.23,94.11,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90791,170.70,145.10,128.03,147.23,128.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90837,181.86,154.58,136.40,156.86,136.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90834,123.20,104.72,92.40,106.26,92.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90832,92.90,78.97,69.68,80.13,69.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90847,124.98,106.23,93.74,107.80,93.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90846,120.37,102.31,90.28,103.82,90.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90853,32.87,27.94,24.65,28.35,24.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,90839,172.90,146.97,129.68,149.13,129.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,99213,87.72,74.56,65.79,75.66,65.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KS,TRICARE West,TriWest Healthcare Alliance,no,05202-00,Statewide,99214,125.16,106.39,93.87,107.95,93.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90791,170.95,145.31,128.21,147.44,128.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90837,182.11,154.79,136.58,157.07,136.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90834,123.46,104.94,92.60,106.49,92.60,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90832,93.03,79.08,69.77,80.24,69.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90847,125.40,106.59,94.05,108.16,94.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90846,120.79,102.67,90.59,104.18,90.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90853,33.01,28.06,24.76,28.47,24.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,90839,173.30,147.31,129.98,149.48,129.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,99213,89.17,75.79,66.88,76.91,66.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,KY,TRICARE East,Humana Military,no,15102-00,Statewide,99214,127.34,108.24,95.51,109.84,95.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90791,173.33,147.33,130.00,149.50,130.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90837,184.90,157.17,138.68,159.48,138.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90834,125.39,106.58,94.04,108.15,94.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90832,94.44,80.27,70.83,81.45,70.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90847,126.93,107.89,95.20,109.48,95.20,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90846,122.29,103.95,91.72,105.48,91.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90853,33.57,28.53,25.18,28.96,25.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,90839,176.04,149.63,132.03,151.83,132.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,99213,92.11,78.29,69.08,79.44,69.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-01,New Orleans,99214,131.46,111.74,98.60,113.39,98.60,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90791,170.50,144.93,127.88,147.06,127.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90837,181.57,154.33,136.18,156.61,136.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90834,123.10,104.64,92.33,106.18,92.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90832,92.75,78.84,69.56,79.99,69.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90847,125.14,106.37,93.86,107.94,93.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90846,120.54,102.46,90.41,103.97,90.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90853,32.91,27.97,24.68,28.38,24.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,90839,172.78,146.86,129.59,149.03,129.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,99213,88.75,75.44,66.56,76.54,66.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,LA,TRICARE West,TriWest Healthcare Alliance,yes,07202-99,Rest of Louisiana,99214,126.78,107.76,95.09,109.35,95.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90791,174.02,147.92,130.52,150.10,130.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90837,185.78,157.91,139.34,160.24,139.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90834,125.87,106.99,94.40,108.56,94.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90832,94.89,80.66,71.17,81.85,71.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90847,127.03,107.98,95.27,109.56,95.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90846,122.37,104.01,91.78,105.55,91.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90853,33.63,28.59,25.22,29.00,25.22,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,90839,176.70,150.20,132.53,152.41,132.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,99213,91.45,77.73,68.59,78.88,68.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-03,Southern Maine,99214,130.34,110.79,97.76,112.42,97.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90791,172.00,146.20,129.00,148.35,129.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90837,183.39,155.88,137.54,158.17,137.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90834,124.25,105.61,93.19,107.17,93.19,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90832,93.67,79.62,70.25,80.79,70.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90847,125.83,106.96,94.37,108.53,94.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90846,121.20,103.02,90.90,104.54,90.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90853,33.18,28.20,24.89,28.62,24.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,90839,174.41,148.25,130.81,150.43,130.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,99213,89.37,75.96,67.03,77.08,67.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ME,TRICARE East,Humana Military,no,14112-99,Rest of Maine,99214,127.48,108.36,95.61,109.95,95.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90791,180.56,153.48,135.42,155.73,135.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90837,193.22,164.24,144.92,166.66,144.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90834,131.02,111.37,98.27,113.01,98.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90832,98.66,83.86,74.00,85.10,74.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90847,131.53,111.80,98.65,113.45,98.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90846,126.76,107.75,95.07,109.33,95.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90853,35.12,29.85,26.34,30.29,26.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,90839,184.01,156.41,138.01,158.71,138.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,99213,98.53,83.75,73.90,84.99,73.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-01,Baltimore/Surrounding Counties,99214,140.35,119.30,105.26,121.05,105.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90791,177.04,150.48,132.78,152.70,132.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90837,189.17,160.79,141.88,163.16,141.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90834,128.21,108.98,96.16,110.58,96.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90832,96.61,82.12,72.46,83.33,72.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90847,129.17,109.79,96.88,111.41,96.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90846,124.45,105.78,93.34,107.34,93.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90853,34.30,29.16,25.73,29.59,25.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,90839,180.03,153.03,135.02,155.27,135.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,99213,94.51,80.33,70.88,81.51,70.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12302-99,Rest of Maryland,99214,134.69,114.49,101.02,116.17,101.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90791,189.80,161.33,142.35,163.70,142.35,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90837,203.42,172.91,152.57,175.46,152.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90834,137.89,117.21,103.42,118.93,103.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90832,103.85,88.27,77.89,89.57,77.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90847,137.84,117.16,103.38,118.89,103.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90846,132.85,112.92,99.64,114.59,99.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90853,36.95,31.41,27.71,31.87,27.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90839,193.69,164.64,145.27,167.06,145.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99213,104.33,88.68,78.25,89.99,78.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MD,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99214,148.44,126.17,111.33,128.03,111.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90791,189.75,161.29,142.31,163.66,142.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90837,203.56,173.03,152.67,175.57,152.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90834,137.94,117.25,103.46,118.98,103.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90832,103.92,88.33,77.94,89.63,77.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90847,137.49,116.87,103.12,118.59,103.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90846,132.52,112.64,99.39,114.30,99.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90853,36.96,31.42,27.72,31.88,27.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,90839,193.77,164.70,145.33,167.13,145.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,99213,104.60,88.91,78.45,90.22,78.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-01,Metropolitan Boston,99214,148.70,126.40,111.53,128.26,111.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90791,179.50,152.58,134.63,154.82,134.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90837,191.97,163.17,143.98,165.58,143.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90834,130.09,110.58,97.57,112.21,97.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90832,98.03,83.33,73.52,84.55,73.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90847,130.72,111.11,98.04,112.75,98.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90846,125.96,107.07,94.47,108.64,94.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90853,34.80,29.58,26.10,30.02,26.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,90839,182.68,155.28,137.01,157.56,137.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,99213,96.30,81.86,72.23,83.06,72.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MA,TRICARE East,Humana Military,no,14212-99,Rest of Massachusetts,99214,137.15,116.58,102.86,118.29,102.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90791,173.50,147.48,130.13,149.65,130.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90837,185.04,157.28,138.78,159.60,138.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90834,125.60,106.76,94.20,108.33,94.20,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90832,94.51,80.33,70.88,81.51,70.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90847,127.36,108.26,95.52,109.85,95.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90846,122.72,104.31,92.04,105.85,92.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90853,33.71,28.65,25.28,29.07,25.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,90839,176.37,149.91,132.28,152.12,132.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,99213,93.71,79.65,70.28,80.82,70.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-01,Detroit,99214,133.89,113.81,100.42,115.48,100.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90791,171.72,145.96,128.79,148.11,128.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90837,183.00,155.55,137.25,157.84,137.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90834,124.09,105.48,93.07,107.03,93.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90832,93.47,79.45,70.10,80.61,70.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90847,125.96,107.07,94.47,108.64,94.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90846,121.34,103.14,91.01,104.66,91.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90853,33.21,28.23,24.91,28.65,24.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,90839,174.21,148.08,130.66,150.26,130.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,99213,90.39,76.83,67.79,77.96,67.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MI,TRICARE East,Humana Military,no,08202-99,Rest of Michigan,99214,129.09,109.73,96.82,111.34,96.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90791,176.76,150.25,132.57,152.46,132.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90837,189.07,160.71,141.80,163.07,141.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90834,128.02,108.82,96.02,110.42,96.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90832,96.55,82.07,72.41,83.27,72.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90847,128.46,109.19,96.35,110.80,96.35,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90846,123.77,105.20,92.83,106.75,92.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90853,34.17,29.04,25.63,29.47,25.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,90839,179.74,152.78,134.81,155.03,134.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,99213,93.39,79.38,70.04,80.55,70.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MN,TRICARE West,TriWest Healthcare Alliance,no,06202-00,Statewide,99214,132.88,112.95,99.66,114.61,99.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90791,169.37,143.96,127.03,146.08,127.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90837,180.25,153.21,135.19,155.47,135.19,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90834,122.16,103.84,91.62,105.36,91.62,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90832,92.09,78.28,69.07,79.43,69.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90847,124.33,105.68,93.25,107.24,93.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90846,119.75,101.79,89.81,103.28,89.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90853,32.61,27.72,24.46,28.13,24.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,90839,171.44,145.72,128.58,147.87,128.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,99213,87.01,73.96,65.26,75.05,65.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MS,TRICARE East,Humana Military,no,07302-00,Statewide,99214,124.28,105.64,93.21,107.19,93.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90791,172.39,146.53,129.29,148.68,129.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90837,183.80,156.23,137.85,158.53,137.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90834,124.61,105.92,93.46,107.48,93.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90832,93.88,79.80,70.41,80.97,70.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90847,126.28,107.34,94.71,108.92,94.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90846,121.65,103.40,91.24,104.93,91.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90853,33.33,28.33,25.00,28.75,25.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,90839,174.94,148.70,131.21,150.89,131.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,99213,90.75,77.14,68.06,78.27,68.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-02,Metropolitan Kansas City,99214,129.52,110.09,97.14,111.71,97.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90791,173.45,147.43,130.09,149.60,130.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90837,185.06,157.30,138.80,159.62,138.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90834,125.47,106.65,94.10,108.21,94.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90832,94.52,80.34,70.89,81.52,70.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90847,126.94,107.90,95.21,109.49,95.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90846,122.29,103.95,91.72,105.48,91.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90853,33.57,28.53,25.18,28.96,25.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,90839,176.15,149.73,132.11,151.93,132.11,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,99213,91.95,78.16,68.96,79.30,68.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-01,Metropolitan St. Louis,99214,131.20,111.52,98.40,113.16,98.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90791,169.40,143.99,127.05,146.11,127.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90837,180.26,153.22,135.20,155.48,135.20,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90834,122.22,103.89,91.67,105.42,91.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90832,92.09,78.28,69.07,79.43,69.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90847,124.52,105.84,93.39,107.40,93.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90846,119.93,101.94,89.95,103.44,89.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90853,32.67,27.77,24.50,28.17,24.50,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,90839,171.55,145.82,128.66,147.96,128.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,99213,87.75,74.59,65.81,75.68,65.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MO,TRICARE West,TriWest Healthcare Alliance,no,05302-99,Rest of Missouri,99214,125.41,106.60,94.06,108.17,94.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90791,175.70,149.35,131.78,151.55,131.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90837,187.72,159.56,140.79,161.91,140.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90834,127.27,108.18,95.45,109.77,95.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90832,95.86,81.48,71.90,82.69,71.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90847,128.27,109.03,96.20,110.63,96.20,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90846,123.60,105.06,92.70,106.60,92.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90853,34.07,28.96,25.55,29.38,25.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,90839,178.71,151.90,134.03,154.13,134.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,99213,94.25,80.11,70.69,81.29,70.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,MT,TRICARE West,TriWest Healthcare Alliance,no,03202-01,Statewide,99214,134.36,114.21,100.77,115.89,100.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90791,172.00,146.20,129.00,148.35,129.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90837,183.41,155.90,137.56,158.19,137.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90834,124.23,105.60,93.17,107.15,93.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90832,93.68,79.63,70.26,80.80,70.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90847,125.74,106.88,94.31,108.46,94.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90846,121.11,102.94,90.83,104.45,90.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90853,33.15,28.18,24.86,28.59,24.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,90839,174.37,148.21,130.78,150.40,130.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,99213,88.99,75.64,66.74,76.75,66.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NE,TRICARE West,TriWest Healthcare Alliance,no,05402-00,Statewide,99214,126.89,107.86,95.17,109.45,95.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90791,175.66,149.31,131.75,151.51,131.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90837,187.70,159.55,140.78,161.90,140.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90834,127.21,108.13,95.41,109.72,95.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90832,95.86,81.48,71.90,82.69,71.90,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90847,128.13,108.91,96.10,110.51,96.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90846,123.46,104.94,92.60,106.49,92.60,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90853,34.03,28.93,25.52,29.35,25.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,90839,178.62,151.83,133.97,154.07,133.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,99213,93.69,79.64,70.27,80.81,70.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NV,TRICARE West,TriWest Healthcare Alliance,no,01312-00,Statewide,99214,133.51,113.48,100.13,115.15,100.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90791,177.83,151.16,133.37,153.38,133.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90837,190.27,161.73,142.70,164.10,142.70,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90834,128.95,109.61,96.71,111.22,96.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90832,97.16,82.59,72.87,83.80,72.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90847,129.44,110.02,97.08,111.64,97.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90846,124.73,106.02,93.55,107.58,93.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90853,34.52,29.34,25.89,29.77,25.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,90839,181.09,153.93,135.82,156.19,135.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,99213,95.97,81.57,71.98,82.78,71.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NH,TRICARE East,Humana Military,no,14312-40,Statewide,99214,136.65,116.15,102.49,117.86,102.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90791,190.58,161.99,142.94,164.38,142.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90837,204.09,173.48,153.07,176.03,153.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90834,138.35,117.60,103.76,119.32,103.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90832,104.20,88.57,78.15,89.87,78.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90847,138.61,117.82,103.96,119.55,103.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90846,133.58,113.54,100.19,115.22,100.19,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90853,37.07,31.51,27.80,31.97,27.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,90839,194.33,165.18,145.75,167.61,145.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,99213,104.20,88.57,78.15,89.87,78.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-01,Northern NJ,99214,148.34,126.09,111.26,127.95,111.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90791,184.29,156.65,138.22,158.95,138.22,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90837,197.12,167.55,147.84,170.02,147.84,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90834,133.65,113.60,100.24,115.28,100.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90832,100.65,85.55,75.49,86.81,75.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90847,134.33,114.18,100.75,115.86,100.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90846,129.45,110.03,97.09,111.65,97.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90853,35.81,30.44,26.86,30.89,26.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,90839,187.69,159.54,140.77,161.89,140.77,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,99213,99.96,84.97,74.97,86.22,74.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NJ,TRICARE East,Humana Military,no,12402-99,Rest of New Jersey,99214,142.42,121.06,106.82,122.84,106.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90791,172.38,146.52,129.29,148.68,129.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90837,183.76,156.20,137.82,158.49,137.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90834,124.64,105.94,93.48,107.50,93.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90832,93.86,79.78,70.40,80.96,70.40,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90847,126.43,107.47,94.82,109.04,94.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90846,121.81,103.54,91.36,105.06,91.36,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90853,33.38,28.37,25.04,28.80,25.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,90839,174.99,148.74,131.24,150.93,131.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,99213,91.44,77.72,68.58,78.87,68.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NM,TRICARE West,TriWest Healthcare Alliance,no,04212-05,Statewide,99214,130.60,111.01,97.95,112.64,97.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90791,191.63,162.89,143.72,165.28,143.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90837,205.24,174.45,153.93,177.02,153.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90834,139.22,118.34,104.42,120.08,104.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90832,104.78,89.06,78.59,90.38,78.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90847,139.52,118.59,104.64,120.34,104.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90846,134.49,114.32,100.87,116.00,100.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90853,37.37,31.76,28.03,32.23,28.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,90839,195.57,166.23,146.68,168.68,146.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,99213,106.19,90.26,79.64,91.59,79.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-01,Manhattan,99214,151.25,128.56,113.44,130.46,113.44,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90791,192.75,163.84,144.56,166.24,144.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90837,206.54,175.56,154.91,178.15,154.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90834,140.16,119.14,105.12,120.89,105.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90832,105.44,89.62,79.08,90.94,79.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90847,140.37,119.31,105.28,121.07,105.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90846,135.31,115.01,101.48,116.70,101.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90853,37.68,32.03,28.26,32.50,28.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,90839,196.92,167.38,147.69,169.84,147.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,99213,108.09,91.88,81.07,93.23,81.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-02,NYC Suburbs/Long Island,99214,153.99,130.89,115.49,132.81,115.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90791,185.40,157.59,139.05,159.91,139.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90837,198.31,168.56,148.73,171.04,148.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90834,134.46,114.29,100.85,115.98,100.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90832,101.26,86.07,75.95,87.34,75.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90847,135.14,114.87,101.36,116.56,101.36,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90846,130.23,110.70,97.67,112.32,97.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90853,36.03,30.63,27.02,31.07,27.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,90839,188.84,160.51,141.63,162.87,141.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,99213,100.63,85.54,75.47,86.79,75.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13202-03,Poughkeepsie/N. NYC Suburbs,99214,143.38,121.87,107.54,123.67,107.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90791,192.08,163.27,144.06,165.67,144.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90837,205.78,174.91,154.34,177.49,154.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90834,139.57,118.63,104.68,120.38,104.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90832,105.06,89.30,78.80,90.62,78.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90847,139.73,118.77,104.80,120.52,104.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90846,134.69,114.49,101.02,116.17,101.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90853,37.46,31.84,28.10,32.32,28.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,90839,196.06,166.65,147.05,169.11,147.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,99213,106.39,90.43,79.79,91.76,79.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13292-04,Queens,99214,151.49,128.77,113.62,130.66,113.62,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90791,173.13,147.16,129.85,149.33,129.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90837,184.72,157.01,138.54,159.32,138.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90834,125.17,106.39,93.88,107.96,93.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90832,94.35,80.20,70.76,81.37,70.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90847,126.54,107.56,94.91,109.15,94.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90846,121.90,103.62,91.43,105.14,91.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90853,33.44,28.42,25.08,28.84,25.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,90839,175.71,149.35,131.78,151.55,131.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,99213,90.73,77.12,68.05,78.26,68.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NY,TRICARE East,Humana Military,no,13282-99,Rest of New York,99214,129.38,109.97,97.04,111.60,97.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90791,172.62,146.73,129.47,148.89,129.47,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90837,184.12,156.50,138.09,158.80,138.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90834,124.75,106.04,93.56,107.59,93.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90832,94.05,79.94,70.54,81.12,70.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90847,126.21,107.28,94.66,108.86,94.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90846,121.57,103.33,91.18,104.86,91.18,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90853,33.32,28.32,24.99,28.74,24.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,90839,175.12,148.85,131.34,151.04,131.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,99213,90.05,76.54,67.54,77.67,67.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,NC,TRICARE East,Humana Military,no,11502-00,Statewide,99214,128.42,109.16,96.32,110.77,96.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90791,175.21,148.93,131.41,151.12,131.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90837,187.24,159.15,140.43,161.49,140.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90834,126.78,107.76,95.09,109.35,95.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90832,95.62,81.28,71.72,82.48,71.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90847,127.55,108.42,95.66,110.01,95.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90846,122.87,104.44,92.15,105.97,92.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90853,33.83,28.76,25.37,29.18,25.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,90839,177.98,151.28,133.49,153.51,133.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,99213,91.83,78.06,68.87,79.20,68.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,ND,TRICARE West,TriWest Healthcare Alliance,no,03302-01,Statewide,99214,130.74,111.13,98.06,112.77,98.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90791,171.75,145.99,128.81,148.13,128.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90837,183.04,155.58,137.28,157.87,137.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90834,124.10,105.49,93.08,107.04,93.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90832,93.50,79.48,70.13,80.65,70.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90847,125.91,107.02,94.43,108.59,94.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90846,121.29,103.10,90.97,104.62,90.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90853,33.19,28.21,24.89,28.62,24.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,90839,174.21,148.08,130.66,150.26,130.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,99213,90.15,76.63,67.61,77.75,67.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OH,TRICARE East,Humana Military,no,15202-00,Statewide,99214,128.71,109.40,96.53,111.01,96.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90791,170.65,145.05,127.99,147.19,127.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90837,181.77,154.50,136.33,156.78,136.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90834,123.19,104.71,92.39,106.25,92.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90832,92.85,78.92,69.64,80.09,69.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90847,125.11,106.34,93.83,107.90,93.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90846,120.51,102.43,90.38,103.94,90.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90853,32.90,27.97,24.68,28.38,24.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,90839,172.91,146.97,129.68,149.13,129.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,99213,88.39,75.13,66.29,76.23,66.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OK,TRICARE West,TriWest Healthcare Alliance,yes,04312-00,Statewide,99214,126.19,107.26,94.64,108.84,94.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90791,183.42,155.91,137.57,158.21,137.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90837,196.54,167.06,147.41,169.52,147.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90834,133.18,113.20,99.89,114.87,99.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90832,100.34,85.29,75.26,86.55,75.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90847,133.15,113.18,99.86,114.84,99.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90846,128.32,109.07,96.24,110.68,96.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90853,35.65,30.30,26.74,30.75,26.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,90839,187.05,158.99,140.29,161.33,140.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,99213,99.94,84.95,74.96,86.20,74.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-01,Portland,99214,142.17,120.84,106.63,122.62,106.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90791,175.81,149.44,131.86,151.64,131.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90837,187.88,159.70,140.91,162.05,140.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90834,127.32,108.22,95.49,109.81,95.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90832,95.95,81.56,71.96,82.75,71.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90847,128.18,108.95,96.14,110.56,96.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90846,123.50,104.98,92.63,106.52,92.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90853,34.05,28.94,25.54,29.37,25.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,90839,178.77,151.95,134.08,154.19,134.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,99213,93.68,79.63,70.26,80.80,70.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,OR,TRICARE West,TriWest Healthcare Alliance,no,02302-99,Rest of Oregon,99214,133.47,113.45,100.10,115.11,100.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90791,178.72,151.91,134.04,154.15,134.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90837,191.04,162.38,143.28,164.77,143.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90834,129.55,110.12,97.16,111.73,97.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90832,97.55,82.92,73.16,84.13,73.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90847,130.46,110.89,97.85,112.53,97.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90846,125.72,106.86,94.29,108.43,94.29,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90853,34.72,29.51,26.04,29.95,26.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,90839,181.93,154.64,136.45,156.92,136.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,99213,96.78,82.26,72.59,83.48,72.59,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-01,Metropolitan Philadelphia,99214,137.97,117.27,103.48,119.00,103.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90791,171.41,145.70,128.56,147.84,128.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90837,182.64,155.24,136.98,157.53,136.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90834,123.83,105.26,92.87,106.80,92.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90832,93.29,79.30,69.97,80.47,69.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90847,125.70,106.85,94.28,108.42,94.28,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90846,121.08,102.92,90.81,104.43,90.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90853,33.11,28.14,24.83,28.55,24.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,90839,173.82,147.75,130.37,149.93,130.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,99213,89.76,76.30,67.32,77.42,67.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,PA,TRICARE East,Humana Military,no,12502-99,Rest of Pennsylvania,99214,128.17,108.94,96.13,110.55,96.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90791,178.57,151.78,133.93,154.02,133.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90837,190.87,162.24,143.15,164.62,143.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90834,129.38,109.97,97.04,111.60,97.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90832,97.47,82.85,73.10,84.06,73.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90847,130.24,110.70,97.68,112.33,97.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90846,125.49,106.67,94.12,108.24,94.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90853,34.63,29.44,25.97,29.87,25.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,90839,181.68,154.43,136.26,156.70,136.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,99213,95.82,81.45,71.87,82.65,71.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,RI,TRICARE East,Humana Military,no,14412-01,Statewide,99214,136.54,116.06,102.41,117.77,102.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90791,172.52,146.64,129.39,148.80,129.39,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90837,183.97,156.37,137.98,158.68,137.98,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90834,124.71,106.00,93.53,107.56,93.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90832,93.97,79.87,70.48,81.05,70.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90847,126.31,107.36,94.73,108.94,94.73,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90846,121.68,103.43,91.26,104.95,91.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90853,33.35,28.35,25.01,28.76,25.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,90839,175.07,148.81,131.30,151.00,131.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,99213,90.66,77.06,68.00,78.20,68.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SC,TRICARE East,Humana Military,no,11202-01,Statewide,99214,129.38,109.97,97.04,111.60,97.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90791,175.21,148.93,131.41,151.12,131.41,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90837,187.23,159.15,140.42,161.48,140.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90834,126.78,107.76,95.09,109.35,95.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90832,95.62,81.28,71.72,82.48,71.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90847,127.55,108.42,95.66,110.01,95.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90846,122.87,104.44,92.15,105.97,92.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90853,33.83,28.76,25.37,29.18,25.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,90839,177.98,151.28,133.49,153.51,133.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,99213,91.82,78.05,68.87,79.20,68.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,SD,TRICARE West,TriWest Healthcare Alliance,no,03402-02,Statewide,99214,130.71,111.10,98.03,112.73,98.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90791,171.72,145.96,128.79,148.11,128.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90837,183.07,155.61,137.30,157.90,137.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90834,124.02,105.42,93.02,106.97,93.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90832,93.51,79.48,70.13,80.65,70.13,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90847,125.62,106.78,94.22,108.35,94.22,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90846,121.00,102.85,90.75,104.36,90.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90853,33.10,28.14,24.83,28.55,24.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,90839,174.08,147.97,130.56,150.14,130.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,99213,88.92,75.58,66.69,76.69,66.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TN,TRICARE East,Humana Military,no,10312-35,Statewide,99214,126.83,107.81,95.12,109.39,95.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90791,179.50,152.58,134.63,154.82,134.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90837,192.15,163.33,144.11,165.73,144.11,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90834,130.22,110.69,97.67,112.32,97.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90832,98.11,83.39,73.58,84.62,73.58,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90847,130.55,110.97,97.91,112.60,97.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90846,125.81,106.94,94.36,108.51,94.36,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90853,34.86,29.63,26.15,30.07,26.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,90839,182.89,155.46,137.17,157.75,137.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,99213,97.25,82.66,72.94,83.88,72.94,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-31,Austin,99214,138.43,117.67,103.82,119.39,103.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90791,171.70,145.95,128.78,148.10,128.78,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90837,182.99,155.54,137.24,157.83,137.24,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90834,124.05,105.44,93.04,107.00,93.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90832,93.47,79.45,70.10,80.61,70.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90847,125.84,106.96,94.38,108.54,94.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90846,121.22,103.04,90.92,104.56,90.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90853,33.17,28.19,24.88,28.61,24.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,90839,174.14,148.02,130.61,150.20,130.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,99213,89.90,76.42,67.43,77.54,67.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-20,Beaumont,99214,128.35,109.10,96.26,110.70,96.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90791,174.66,148.46,131.00,150.65,131.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90837,186.49,158.52,139.87,160.85,139.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90834,126.38,107.42,94.79,109.01,94.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90832,95.24,80.95,71.43,82.14,71.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90847,127.56,108.43,95.67,110.02,95.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90846,122.89,104.46,92.17,106.00,92.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90853,33.79,28.72,25.34,29.14,25.34,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,90839,177.43,150.82,133.07,153.03,133.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,99213,92.36,78.51,69.27,79.66,69.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-09,Brazoria,99214,131.66,111.91,98.75,113.56,98.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90791,175.73,149.37,131.80,151.57,131.80,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90837,187.63,159.49,140.72,161.83,140.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90834,127.17,108.09,95.38,109.69,95.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90832,95.83,81.46,71.87,82.65,71.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90847,128.35,109.10,96.26,110.70,96.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90846,123.65,105.10,92.74,106.65,92.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90853,34.01,28.91,25.51,29.34,25.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,90839,178.55,151.77,133.91,154.00,133.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,99213,93.19,79.21,69.89,80.37,69.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-11,Dallas,99214,132.86,112.93,99.65,114.60,99.65,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90791,175.26,148.97,131.45,151.17,131.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90837,187.08,159.02,140.31,161.36,140.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90834,126.80,107.78,95.10,109.36,95.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90832,95.55,81.22,71.66,82.41,71.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90847,128.07,108.86,96.05,110.46,96.05,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90846,123.39,104.88,92.54,106.42,92.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90853,33.91,28.82,25.43,29.24,25.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,90839,178.02,151.32,133.52,153.55,133.52,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,99213,92.73,78.82,69.55,79.98,69.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-28,Fort Worth,99214,132.23,112.40,99.17,114.05,99.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90791,175.11,148.84,131.33,151.03,131.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90837,187.01,158.96,140.26,161.30,140.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90834,126.74,107.73,95.06,109.32,95.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90832,95.51,81.18,71.63,82.37,71.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90847,127.84,108.66,95.88,110.26,95.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90846,123.17,104.69,92.38,106.24,92.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90853,33.89,28.81,25.42,29.23,25.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,90839,177.94,151.25,133.46,153.48,133.46,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,99213,92.90,78.97,69.68,80.13,69.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-15,Galveston,99214,132.42,112.56,99.32,114.22,99.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90791,175.38,149.07,131.54,151.27,131.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90837,187.26,159.17,140.45,161.52,140.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90834,127.03,107.98,95.27,109.56,95.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90832,95.63,81.29,71.72,82.48,71.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90847,128.33,109.08,96.25,110.69,96.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90846,123.66,105.11,92.75,106.66,92.75,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90853,34.05,28.94,25.54,29.37,25.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,90839,178.38,151.62,133.79,153.86,133.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,99213,94.62,80.43,70.97,81.62,70.97,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-18,Houston,99214,135.01,114.76,101.26,116.45,101.26,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90791,173.36,147.36,130.02,149.52,130.02,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90837,184.96,157.22,138.72,159.53,138.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90834,125.37,106.56,94.03,108.13,94.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90832,94.47,80.30,70.85,81.48,70.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90847,126.80,107.78,95.10,109.36,95.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90846,122.15,103.83,91.61,105.35,91.61,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90853,33.53,28.50,25.15,28.92,25.15,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,90839,176.01,149.61,132.01,151.81,132.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,99213,91.49,77.77,68.62,78.91,68.62,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,TX,TRICARE West,TriWest Healthcare Alliance,yes,04412-99,Rest of Texas,99214,130.51,110.93,97.88,112.56,97.88,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90791,173.16,147.19,129.87,149.35,129.87,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90837,184.74,157.03,138.56,159.34,138.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90834,125.22,106.44,93.92,108.01,93.92,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90832,94.35,80.20,70.76,81.37,70.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90847,126.68,107.68,95.01,109.26,95.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90846,122.04,103.73,91.53,105.26,91.53,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90853,33.49,28.47,25.12,28.89,25.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,90839,175.80,149.43,131.85,151.63,131.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,99213,91.27,77.58,68.45,78.72,68.45,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,UT,TRICARE West,TriWest Healthcare Alliance,no,03502-09,Statewide,99214,130.21,110.68,97.66,112.31,97.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90791,174.79,148.57,131.09,150.75,131.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90837,186.71,158.70,140.03,161.03,140.03,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90834,126.47,107.50,94.85,109.08,94.85,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90832,95.35,81.05,71.51,82.24,71.51,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90847,127.42,108.31,95.57,109.91,95.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90846,122.75,104.34,92.06,105.87,92.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90853,33.77,28.70,25.33,29.13,25.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,90839,177.55,150.92,133.16,153.13,133.16,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,99213,91.93,78.14,68.95,79.29,68.95,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VT,TRICARE East,Humana Military,no,14512-50,Statewide,99214,130.95,111.31,98.21,112.94,98.21,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90791,174.61,148.42,130.96,150.60,130.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90837,186.48,158.51,139.86,160.84,139.86,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90834,126.35,107.40,94.76,108.97,94.76,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90832,95.24,80.95,71.43,82.14,71.43,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90847,127.41,108.30,95.56,109.89,95.56,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90846,122.75,104.34,92.06,105.87,92.06,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90853,33.77,28.70,25.33,29.13,25.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,90839,177.39,150.78,133.04,153.00,133.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,99213,92.19,78.36,69.14,79.51,69.14,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,11302-00,Statewide,99214,131.38,111.67,98.54,113.32,98.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90791,189.80,161.33,142.35,163.70,142.35,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90837,203.42,172.91,152.57,175.46,152.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90834,137.89,117.21,103.42,118.93,103.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90832,103.85,88.27,77.89,89.57,77.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90847,137.84,117.16,103.38,118.89,103.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90846,132.85,112.92,99.64,114.59,99.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90853,36.95,31.41,27.71,31.87,27.71,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,90839,193.69,164.64,145.27,167.06,145.27,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99213,104.33,88.68,78.25,89.99,78.25,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,VA,TRICARE East,Humana Military,no,12202-01,DC + MD/VA Suburbs,99214,148.44,126.17,111.33,128.03,111.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90791,193.84,164.76,145.38,167.19,145.38,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90837,208.09,176.88,156.07,179.48,156.07,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90834,140.98,119.83,105.74,121.60,105.74,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90832,106.22,90.29,79.67,91.62,79.67,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90847,140.22,119.19,105.17,120.95,105.17,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90846,135.16,114.89,101.37,116.58,101.37,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90853,37.76,32.10,28.32,32.57,28.32,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),90839,198.05,168.34,148.54,170.82,148.54,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),99213,107.07,91.01,80.30,92.34,80.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-02,Seattle (King County),99214,152.13,129.31,114.10,131.21,114.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90791,180.85,153.72,135.64,155.99,135.64,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90837,193.49,164.47,145.12,166.89,145.12,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90834,131.10,111.44,98.33,113.08,98.33,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90832,98.80,83.98,74.10,85.21,74.10,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90847,131.57,111.83,98.68,113.48,98.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90846,126.78,107.76,95.09,109.35,95.09,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90853,35.07,29.81,26.30,30.24,26.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,90839,184.10,156.49,138.08,158.79,138.08,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,99213,97.11,82.54,72.83,83.75,72.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WA,TRICARE West,TriWest Healthcare Alliance,no,02402-99,Rest of Washington,99214,138.25,117.51,103.69,119.24,103.69,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90791,170.24,144.70,127.68,146.83,127.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90837,181.19,154.01,135.89,156.27,135.89,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90834,122.97,104.52,92.23,106.06,92.23,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90832,92.56,78.68,69.42,79.83,69.42,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90847,125.35,106.55,94.01,108.11,94.01,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90846,120.76,102.65,90.57,104.16,90.57,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90853,32.96,28.02,24.72,28.43,24.72,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,90839,172.64,146.74,129.48,148.90,129.48,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,99213,90.07,76.56,67.55,77.68,67.55,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WV,TRICARE East,Humana Military,no,11402-16,Statewide,99214,128.84,109.51,96.63,111.12,96.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90791,173.24,147.25,129.93,149.42,129.93,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90837,184.90,157.17,138.68,159.48,138.68,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90834,125.21,106.43,93.91,108.00,93.91,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90832,94.44,80.27,70.83,81.45,70.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90847,126.38,107.42,94.79,109.01,94.79,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90846,121.73,103.47,91.30,104.99,91.30,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90853,33.39,28.38,25.04,28.80,25.04,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,90839,175.74,149.38,131.81,151.58,131.81,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,99213,89.81,76.34,67.36,77.46,67.36,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WI,TRICARE West,TriWest Healthcare Alliance,yes,06302-00,Statewide,99214,127.95,108.76,95.96,110.35,95.96,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90791,175.51,149.18,131.63,151.37,131.63,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90837,187.54,159.41,140.66,161.76,140.66,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90834,127.08,108.02,95.31,109.61,95.31,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90832,95.77,81.40,71.83,82.60,71.83,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90847,128.00,108.80,96.00,110.40,96.00,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90846,123.32,104.82,92.49,106.36,92.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90853,33.98,28.88,25.49,29.31,25.49,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,90839,178.43,151.67,133.82,153.89,133.82,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,99213,93.32,79.32,69.99,80.49,69.99,https://onlinetherapy.me/for-therapists/tricare-rates
+2027,RVU27A,WY,TRICARE West,TriWest Healthcare Alliance,no,03602-21,Statewide,99214,132.97,113.02,99.73,114.69,99.73,https://onlinetherapy.me/for-therapists/tricare-rates

@@ -9,6 +9,7 @@
     "AL": {
       "state": "AL",
       "stateName": "Alabama",
+      "guidePath": "/online-therapy/alabama",
       "contractedRateUsd": 71,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 180.76,
@@ -18,6 +19,7 @@
     "AK": {
       "state": "AK",
       "stateName": "Alaska",
+      "guidePath": "/online-therapy/alaska",
       "contractedRateUsd": 193,
       "rateSourceLabel": "Premera Blue Cross, December 2026",
       "medicare90837Usd": 255.9,
@@ -27,6 +29,7 @@
     "AZ": {
       "state": "AZ",
       "stateName": "Arizona",
+      "guidePath": "/online-therapy/arizona",
       "contractedRateUsd": 72,
       "rateSourceLabel": "Blue Cross Blue Shield of Arizona, December 2026",
       "medicare90837Usd": 185.56,
@@ -36,6 +39,7 @@
     "AR": {
       "state": "AR",
       "stateName": "Arkansas",
+      "guidePath": "/online-therapy/arkansas",
       "contractedRateUsd": 71,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 179.51,
@@ -45,6 +49,7 @@
     "CA": {
       "state": "CA",
       "stateName": "California",
+      "guidePath": "/online-therapy/california",
       "contractedRateUsd": 108,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 202.86,
@@ -54,6 +59,7 @@
     "CO": {
       "state": "CO",
       "stateName": "Colorado",
+      "guidePath": "/online-therapy/colorado",
       "contractedRateUsd": 83,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 193.72,
@@ -63,6 +69,7 @@
     "CT": {
       "state": "CT",
       "stateName": "Connecticut",
+      "guidePath": "/online-therapy/connecticut",
       "contractedRateUsd": 88,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 193.53,
@@ -72,6 +79,7 @@
     "DE": {
       "state": "DE",
       "stateName": "Delaware",
+      "guidePath": "/online-therapy/delaware",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 186.67,
@@ -81,6 +89,7 @@
     "DC": {
       "state": "DC",
       "stateName": "District of Columbia",
+      "guidePath": "/online-therapy/washington-dc",
       "contractedRateUsd": 85,
       "rateSourceLabel": "CareFirst BlueCross BlueShield, December 2026",
       "medicare90837Usd": 203.42,
@@ -90,6 +99,7 @@
     "FL": {
       "state": "FL",
       "stateName": "Florida",
+      "guidePath": "/online-therapy/florida",
       "contractedRateUsd": 79,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 189.38,
@@ -99,6 +109,7 @@
     "GA": {
       "state": "GA",
       "stateName": "Georgia",
+      "guidePath": "/online-therapy/georgia",
       "contractedRateUsd": 76,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 186.54,
@@ -108,6 +119,7 @@
     "HI": {
       "state": "HI",
       "stateName": "Hawaii",
+      "guidePath": "/online-therapy/hawaii",
       "contractedRateUsd": 108,
       "rateSourceLabel": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026",
       "medicare90837Usd": 194.37,
@@ -117,6 +129,7 @@
     "ID": {
       "state": "ID",
       "stateName": "Idaho",
+      "guidePath": "/online-therapy/idaho",
       "contractedRateUsd": 109,
       "rateSourceLabel": "Blue Cross of Idaho, December 2026",
       "medicare90837Usd": 183.59,
@@ -126,6 +139,7 @@
     "IL": {
       "state": "IL",
       "stateName": "Illinois",
+      "guidePath": "/online-therapy/illinois",
       "contractedRateUsd": 91,
       "rateSourceLabel": "Blue Cross and Blue Shield of Illinois, December 2026",
       "medicare90837Usd": 186.56,
@@ -135,6 +149,7 @@
     "IN": {
       "state": "IN",
       "stateName": "Indiana",
+      "guidePath": "/online-therapy/indiana",
       "contractedRateUsd": 94,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 183.54,
@@ -144,6 +159,7 @@
     "IA": {
       "state": "IA",
       "stateName": "Iowa",
+      "guidePath": "/online-therapy/iowa",
       "contractedRateUsd": 123,
       "rateSourceLabel": "Wellmark Blue Cross and Blue Shield, December 2026",
       "medicare90837Usd": 182.61,
@@ -153,6 +169,7 @@
     "KS": {
       "state": "KS",
       "stateName": "Kansas",
+      "guidePath": "/online-therapy/kansas",
       "contractedRateUsd": 88,
       "rateSourceLabel": "Blue Cross and Blue Shield of Kansas, December 2026",
       "medicare90837Usd": 181.86,
@@ -162,6 +179,7 @@
     "KY": {
       "state": "KY",
       "stateName": "Kentucky",
+      "guidePath": "/online-therapy/kentucky",
       "contractedRateUsd": 68,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 182.11,
@@ -171,6 +189,7 @@
     "LA": {
       "state": "LA",
       "stateName": "Louisiana",
+      "guidePath": "/online-therapy/louisiana",
       "contractedRateUsd": 74,
       "rateSourceLabel": "Blue Cross and Blue Shield of Louisiana, December 2026",
       "medicare90837Usd": 183.24,
@@ -180,6 +199,7 @@
     "ME": {
       "state": "ME",
       "stateName": "Maine",
+      "guidePath": "/online-therapy/maine",
       "contractedRateUsd": 78,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 184.58,
@@ -189,6 +209,7 @@
     "MD": {
       "state": "MD",
       "stateName": "Maryland",
+      "guidePath": "/online-therapy/maryland",
       "contractedRateUsd": 85,
       "rateSourceLabel": "CareFirst BlueCross BlueShield, December 2026",
       "medicare90837Usd": 195.27,
@@ -198,6 +219,7 @@
     "MA": {
       "state": "MA",
       "stateName": "Massachusetts",
+      "guidePath": "/online-therapy/massachusetts",
       "contractedRateUsd": 102,
       "rateSourceLabel": "Blue Cross Blue Shield of Massachusetts, December 2026",
       "medicare90837Usd": 197.76,
@@ -207,6 +229,7 @@
     "MI": {
       "state": "MI",
       "stateName": "Michigan",
+      "guidePath": "/online-therapy/michigan",
       "contractedRateUsd": 134,
       "rateSourceLabel": "Blue Cross Blue Shield of Michigan, December 2026",
       "medicare90837Usd": 184.02,
@@ -216,6 +239,7 @@
     "MN": {
       "state": "MN",
       "stateName": "Minnesota",
+      "guidePath": "/online-therapy/minnesota",
       "contractedRateUsd": 126,
       "rateSourceLabel": "Blue Cross and Blue Shield of Minnesota, December 2026",
       "medicare90837Usd": 189.07,
@@ -225,6 +249,7 @@
     "MS": {
       "state": "MS",
       "stateName": "Mississippi",
+      "guidePath": "/online-therapy/mississippi",
       "contractedRateUsd": 126,
       "rateSourceLabel": "Blue Cross & Blue Shield of Mississippi, December 2026",
       "medicare90837Usd": 180.25,
@@ -234,6 +259,7 @@
     "MO": {
       "state": "MO",
       "stateName": "Missouri",
+      "guidePath": "/online-therapy/missouri",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.04,
@@ -243,6 +269,7 @@
     "MT": {
       "state": "MT",
       "stateName": "Montana",
+      "guidePath": "/online-therapy/montana",
       "contractedRateUsd": 106,
       "rateSourceLabel": "Blue Cross and Blue Shield of Montana, December 2026",
       "medicare90837Usd": 187.72,
@@ -252,6 +279,7 @@
     "NE": {
       "state": "NE",
       "stateName": "Nebraska",
+      "guidePath": "/online-therapy/nebraska",
       "contractedRateUsd": 87,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.41,
@@ -261,6 +289,7 @@
     "NV": {
       "state": "NV",
       "stateName": "Nevada",
+      "guidePath": "/online-therapy/nevada",
       "contractedRateUsd": 84,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 187.7,
@@ -270,6 +299,7 @@
     "NH": {
       "state": "NH",
       "stateName": "New Hampshire",
+      "guidePath": "/online-therapy/new-hampshire",
       "contractedRateUsd": 85,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 190.27,
@@ -279,6 +309,7 @@
     "NJ": {
       "state": "NJ",
       "stateName": "New Jersey",
+      "guidePath": "/online-therapy/new-jersey",
       "contractedRateUsd": 79,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 200.61,
@@ -288,6 +319,7 @@
     "NM": {
       "state": "NM",
       "stateName": "New Mexico",
+      "guidePath": "/online-therapy/new-mexico",
       "contractedRateUsd": 75,
       "rateSourceLabel": "Blue Cross and Blue Shield of New Mexico, December 2026",
       "medicare90837Usd": 183.76,
@@ -297,6 +329,7 @@
     "NY": {
       "state": "NY",
       "stateName": "New York",
+      "guidePath": "/online-therapy/new-york",
       "contractedRateUsd": 82,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 200.12,
@@ -306,6 +339,7 @@
     "NC": {
       "state": "NC",
       "stateName": "North Carolina",
+      "guidePath": "/online-therapy/north-carolina",
       "contractedRateUsd": 71,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 184.12,
@@ -315,6 +349,7 @@
     "ND": {
       "state": "ND",
       "stateName": "North Dakota",
+      "guidePath": "/online-therapy/north-dakota",
       "contractedRateUsd": 90,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 187.24,
@@ -324,6 +359,7 @@
     "OH": {
       "state": "OH",
       "stateName": "Ohio",
+      "guidePath": "/online-therapy/ohio",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.04,
@@ -333,6 +369,7 @@
     "OK": {
       "state": "OK",
       "stateName": "Oklahoma",
+      "guidePath": "/online-therapy/oklahoma",
       "contractedRateUsd": 77,
       "rateSourceLabel": "Blue Cross and Blue Shield of Oklahoma, December 2026",
       "medicare90837Usd": 181.77,
@@ -342,6 +379,7 @@
     "OR": {
       "state": "OR",
       "stateName": "Oregon",
+      "guidePath": "/online-therapy/oregon",
       "contractedRateUsd": 125,
       "rateSourceLabel": "Regence, December 2026",
       "medicare90837Usd": 192.21,
@@ -351,6 +389,7 @@
     "PA": {
       "state": "PA",
       "stateName": "Pennsylvania",
+      "guidePath": "/online-therapy/pennsylvania",
       "contractedRateUsd": 153,
       "rateSourceLabel": "Capital Blue Cross (Central Pennsylvania), December 2026",
       "medicare90837Usd": 186.84,
@@ -360,6 +399,7 @@
     "RI": {
       "state": "RI",
       "stateName": "Rhode Island",
+      "guidePath": "/online-therapy/rhode-island",
       "contractedRateUsd": 78,
       "rateSourceLabel": "Blue Cross & Blue Shield of Rhode Island, December 2026",
       "medicare90837Usd": 190.87,
@@ -369,6 +409,7 @@
     "SC": {
       "state": "SC",
       "stateName": "South Carolina",
+      "guidePath": "/online-therapy/south-carolina",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 183.97,
@@ -378,6 +419,7 @@
     "SD": {
       "state": "SD",
       "stateName": "South Dakota",
+      "guidePath": "/online-therapy/south-dakota",
       "contractedRateUsd": 158,
       "rateSourceLabel": "Wellmark Blue Cross and Blue Shield, December 2026",
       "medicare90837Usd": 187.23,
@@ -387,6 +429,7 @@
     "TN": {
       "state": "TN",
       "stateName": "Tennessee",
+      "guidePath": "/online-therapy/tennessee",
       "contractedRateUsd": 82,
       "rateSourceLabel": "BlueCross BlueShield of Tennessee, December 2026",
       "medicare90837Usd": 183.07,
@@ -396,6 +439,7 @@
     "TX": {
       "state": "TX",
       "stateName": "Texas",
+      "guidePath": "/online-therapy/texas",
       "contractedRateUsd": 80,
       "rateSourceLabel": "Blue Cross and Blue Shield of Texas, December 2026",
       "medicare90837Usd": 186.95,
@@ -405,6 +449,7 @@
     "UT": {
       "state": "UT",
       "stateName": "Utah",
+      "guidePath": "/online-therapy/utah",
       "contractedRateUsd": 94,
       "rateSourceLabel": "Regence, December 2026",
       "medicare90837Usd": 184.74,
@@ -414,6 +459,7 @@
     "VT": {
       "state": "VT",
       "stateName": "Vermont",
+      "guidePath": "/online-therapy/vermont",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 186.71,
@@ -423,6 +469,7 @@
     "VA": {
       "state": "VA",
       "stateName": "Virginia",
+      "guidePath": "/online-therapy/virginia",
       "contractedRateUsd": 104,
       "rateSourceLabel": "Anthem (Virginia outside the Washington suburbs), December 2026",
       "medicare90837Usd": 194.95,
@@ -432,6 +479,7 @@
     "WA": {
       "state": "WA",
       "stateName": "Washington",
+      "guidePath": "/online-therapy/washington",
       "contractedRateUsd": 122,
       "rateSourceLabel": "Premera Blue Cross, December 2026",
       "medicare90837Usd": 200.79,
@@ -441,6 +489,7 @@
     "WV": {
       "state": "WV",
       "stateName": "West Virginia",
+      "guidePath": "/online-therapy/west-virginia",
       "contractedRateUsd": 75,
       "rateSourceLabel": "UnitedHealthcare, December 2026",
       "medicare90837Usd": 181.19,
@@ -450,6 +499,7 @@
     "WI": {
       "state": "WI",
       "stateName": "Wisconsin",
+      "guidePath": "/online-therapy/wisconsin",
       "contractedRateUsd": 88,
       "rateSourceLabel": "Anthem, December 2026",
       "medicare90837Usd": 184.9,
@@ -459,6 +509,7 @@
     "WY": {
       "state": "WY",
       "stateName": "Wyoming",
+      "guidePath": "/online-therapy/wyoming",
       "contractedRateUsd": 151,
       "rateSourceLabel": "Blue Cross Blue Shield of Wyoming, December 2026",
       "medicare90837Usd": 187.54,
@@ -526,6 +577,36 @@
       "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
       "offerText": null,
       "hsaFsa": true
+    },
+    {
+      "key": "grouport",
+      "slug": "grouport",
+      "name": "Grouport",
+      "href": "/go/grouport",
+      "care": "anxiety",
+      "billingModel": "Live session plan, 4-week billing estimate",
+      "monthlyUsdAt4": 448,
+      "perVisitUsd": null,
+      "firstVisitUsd": null,
+      "followupUsd": null,
+      "priceBasis": "$112 per session, billed at $448/month. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
+      "hsaFsa": false
+    },
+    {
+      "key": "skyler-health",
+      "slug": "skyler-health",
+      "name": "Skyler Health",
+      "href": "/go/skyler-health",
+      "care": "anxiety",
+      "billingModel": "Per visit",
+      "monthlyUsdAt4": 540,
+      "perVisitUsd": 135,
+      "firstVisitUsd": null,
+      "followupUsd": null,
+      "priceBasis": "$135 per hour",
+      "offerText": null,
+      "hsaFsa": false
     },
     {
       "key": "rula",
@@ -631,6 +712,21 @@
       "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
       "offerText": null,
       "hsaFsa": true
+    },
+    {
+      "key": "grouport",
+      "slug": "grouport",
+      "name": "Grouport",
+      "href": "/go/grouport",
+      "care": "teen",
+      "billingModel": "Live session plan, 4-week billing estimate",
+      "monthlyUsdAt4": 448,
+      "perVisitUsd": null,
+      "firstVisitUsd": null,
+      "followupUsd": null,
+      "priceBasis": "$112 per session, billed at $448/month. Regular rate before promotions. Check visit limits.",
+      "offerText": null,
+      "hsaFsa": false
     },
     {
       "key": "rula",
@@ -768,7 +864,7 @@
         "psychiatry"
       ],
       "copayLabel": "$15 average copay/session",
-      "cashFallback": "$69/wk (messaging only)",
+      "cashFallback": "$99/wk",
       "firstVisitLabel": "Matched in ~48 hours",
       "offerText": null
     },
@@ -836,21 +932,6 @@
       "cashFallback": "$300 for the first visit",
       "firstVisitLabel": "Within a week",
       "offerText": null
-    },
-    {
-      "key": "skyler-health",
-      "slug": "skyler-health",
-      "name": "Skyler Health",
-      "href": "/go/skyler-health",
-      "hsaFsa": false,
-      "careTypes": [
-        "anxiety",
-        "psychiatry"
-      ],
-      "copayLabel": "Confirm your share with the plan",
-      "cashFallback": "$135 per hour",
-      "firstVisitLabel": "Within a week",
-      "offerText": null
     }
   ],
   "comparison": {
@@ -868,14 +949,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -885,10 +967,10 @@
             "source": "Blue Cross and Blue Shield of Alabama, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -904,7 +986,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -919,15 +1002,15 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -937,14 +1020,14 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
-            9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -960,14 +1043,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -977,10 +1061,10 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -996,7 +1080,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1011,14 +1096,14 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         "adhd": {
@@ -1028,13 +1113,13 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -1050,14 +1135,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1067,10 +1153,10 @@
             "source": "Blue Cross Blue Shield of Arizona, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1086,7 +1172,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1101,18 +1188,17 @@
             "source": "Blue Cross Blue Shield of Arizona, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -1122,16 +1208,16 @@
             "source": "Blue Cross Blue Shield of Arizona, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -1147,14 +1233,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1164,10 +1251,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1183,7 +1270,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1198,15 +1286,15 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -1216,14 +1304,14 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
-            9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -1239,14 +1327,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1256,10 +1345,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1275,7 +1364,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1290,17 +1380,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -1310,16 +1400,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -1335,14 +1425,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1352,10 +1443,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1371,7 +1462,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1386,18 +1478,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -1407,16 +1498,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -1432,14 +1523,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1449,10 +1541,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1468,7 +1560,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1483,18 +1576,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -1504,16 +1596,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -1529,14 +1621,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1546,10 +1639,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1565,7 +1658,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1580,16 +1674,16 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         "adhd": {
@@ -1599,15 +1693,15 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -1623,14 +1717,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1640,10 +1735,10 @@
             "source": "CareFirst BlueCross BlueShield, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1659,7 +1754,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1674,17 +1770,17 @@
             "source": "CareFirst BlueCross BlueShield, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -1694,16 +1790,16 @@
             "source": "CareFirst BlueCross BlueShield, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -1719,14 +1815,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1736,10 +1833,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1755,7 +1852,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1770,18 +1868,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -1791,16 +1888,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -1816,14 +1913,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1833,10 +1931,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1852,7 +1950,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1867,17 +1966,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -1887,16 +1986,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -1912,14 +2011,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -1929,10 +2029,10 @@
             "source": "Blue Cross Blue Shield of Hawaii (HMSA), December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -1948,7 +2048,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -1963,14 +2064,14 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         "adhd": {
@@ -1980,13 +2081,13 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -2002,14 +2103,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2019,10 +2121,10 @@
             "source": "Blue Cross of Idaho, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2038,7 +2140,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2053,17 +2156,17 @@
             "source": "Blue Cross of Idaho, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2073,16 +2176,16 @@
             "source": "Blue Cross of Idaho, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -2098,14 +2201,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2115,10 +2219,10 @@
             "source": "Blue Cross and Blue Shield of Illinois, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2134,7 +2238,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2149,17 +2254,17 @@
             "source": "Blue Cross and Blue Shield of Illinois, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2169,16 +2274,16 @@
             "source": "Blue Cross and Blue Shield of Illinois, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -2194,14 +2299,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2211,10 +2317,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2230,7 +2336,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2245,17 +2352,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2265,16 +2372,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -2290,14 +2397,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2307,10 +2415,10 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2326,7 +2434,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2341,17 +2450,17 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2361,16 +2470,16 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -2386,14 +2495,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2403,10 +2513,10 @@
             "source": "Blue Cross and Blue Shield of Kansas, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2422,7 +2532,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2437,15 +2548,15 @@
             "source": "Blue Cross and Blue Shield of Kansas, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2455,14 +2566,14 @@
             "source": "Blue Cross and Blue Shield of Kansas, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
             6,
-            7,
-            9,
-            8
+            8,
+            7
           ]
         }
       },
@@ -2478,14 +2589,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2495,10 +2607,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2514,7 +2626,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2529,17 +2642,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2549,16 +2662,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -2574,14 +2687,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2591,10 +2705,10 @@
             "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2610,7 +2724,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2625,18 +2740,17 @@
             "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -2646,16 +2760,16 @@
             "source": "Blue Cross and Blue Shield of Louisiana, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
             9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -2671,14 +2785,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2688,10 +2803,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2707,7 +2822,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2722,17 +2838,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2742,16 +2858,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -2767,14 +2883,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2784,10 +2901,10 @@
             "source": "CareFirst BlueCross BlueShield, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2803,7 +2920,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2818,17 +2936,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2838,16 +2956,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -2863,14 +2981,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2880,10 +2999,10 @@
             "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2899,7 +3018,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -2914,17 +3034,17 @@
             "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -2934,16 +3054,16 @@
             "source": "Blue Cross Blue Shield of Massachusetts, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -2959,14 +3079,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -2976,10 +3097,10 @@
             "source": "Blue Cross Blue Shield of Michigan, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -2995,7 +3116,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3010,17 +3132,17 @@
             "source": "Blue Cross Blue Shield of Michigan, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3030,16 +3152,16 @@
             "source": "Blue Cross Blue Shield of Michigan, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -3055,14 +3177,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3072,10 +3195,10 @@
             "source": "Blue Cross and Blue Shield of Minnesota, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3091,7 +3214,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3106,17 +3230,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3126,16 +3250,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -3151,14 +3275,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3168,10 +3293,10 @@
             "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3187,7 +3312,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3202,16 +3328,15 @@
             "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -3221,14 +3346,14 @@
             "source": "Blue Cross & Blue Shield of Mississippi, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
+            8,
             6,
-            9,
-            7,
-            8
+            7
           ]
         }
       },
@@ -3244,14 +3369,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3261,10 +3387,10 @@
             "source": "Anthem (Missouri outside Kansas City), December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3280,7 +3406,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3295,18 +3422,17 @@
             "source": "Anthem (Missouri outside Kansas City), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -3316,16 +3442,16 @@
             "source": "Anthem (Missouri outside Kansas City), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -3341,14 +3467,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3358,10 +3485,10 @@
             "source": "Blue Cross and Blue Shield of Montana, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3377,7 +3504,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3392,15 +3520,15 @@
             "source": "Blue Cross and Blue Shield of Montana, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3410,14 +3538,14 @@
             "source": "Blue Cross and Blue Shield of Montana, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
             6,
-            7,
-            9,
-            8
+            8,
+            7
           ]
         }
       },
@@ -3433,14 +3561,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3450,10 +3579,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3469,7 +3598,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3484,15 +3614,15 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3502,14 +3632,14 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
+            8,
             6,
-            9,
-            7,
-            8
+            7
           ]
         }
       },
@@ -3525,14 +3655,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3542,10 +3673,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3561,7 +3692,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3576,17 +3708,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3596,16 +3728,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -3621,14 +3753,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3638,10 +3771,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3657,7 +3790,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3672,17 +3806,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3692,16 +3826,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
             9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -3717,14 +3851,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3734,10 +3869,10 @@
             "source": "Horizon Blue Cross Blue Shield, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3753,7 +3888,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3768,17 +3904,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3788,16 +3924,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
             9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -3813,14 +3949,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3830,10 +3967,10 @@
             "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3849,7 +3986,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3864,17 +4002,17 @@
             "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -3884,16 +4022,16 @@
             "source": "Blue Cross and Blue Shield of New Mexico, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -3909,14 +4047,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -3926,10 +4065,10 @@
             "source": "Anthem (New York City and nearby counties), December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -3945,7 +4084,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -3960,18 +4100,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -3981,16 +4120,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -4006,14 +4145,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4023,10 +4163,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4042,7 +4182,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4057,17 +4198,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4077,16 +4218,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -4102,14 +4243,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4119,10 +4261,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4138,7 +4280,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4153,14 +4296,14 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         "adhd": {
@@ -4170,13 +4313,13 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -4192,14 +4335,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4209,10 +4353,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4228,7 +4372,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4243,17 +4388,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4263,16 +4408,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -4288,14 +4433,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4305,10 +4451,10 @@
             "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4324,7 +4470,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4339,16 +4486,15 @@
             "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -4358,14 +4504,14 @@
             "source": "Blue Cross and Blue Shield of Oklahoma, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
-            9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -4381,14 +4527,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4398,10 +4545,10 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4417,7 +4564,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4432,17 +4580,17 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4452,16 +4600,16 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -4477,14 +4625,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4494,10 +4643,10 @@
             "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4513,7 +4662,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4528,17 +4678,17 @@
             "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4548,16 +4698,16 @@
             "source": "Capital Blue Cross (Central Pennsylvania), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -4573,14 +4723,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4590,10 +4741,10 @@
             "source": "Blue Cross & Blue Shield of Rhode Island, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4609,7 +4760,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4624,15 +4776,15 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4642,14 +4794,14 @@
             "source": "US median across insurer and state pairs, December 2026. No complete local example"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
+            8,
             6,
-            9,
-            7,
-            8
+            7
           ]
         }
       },
@@ -4665,14 +4817,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4682,10 +4835,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4701,7 +4854,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4716,18 +4870,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -4737,16 +4890,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
             9,
+            8,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       },
@@ -4762,14 +4915,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4779,10 +4933,10 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4798,7 +4952,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4813,15 +4968,15 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -4831,14 +4986,14 @@
             "source": "Wellmark Blue Cross and Blue Shield, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
+            8,
             6,
-            9,
-            7,
-            8
+            7
           ]
         }
       },
@@ -4854,14 +5009,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4871,10 +5027,10 @@
             "source": "BlueCross BlueShield of Tennessee, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4890,7 +5046,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -4905,18 +5062,17 @@
             "source": "BlueCross BlueShield of Tennessee, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -4926,16 +5082,16 @@
             "source": "BlueCross BlueShield of Tennessee, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -4951,14 +5107,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -4968,10 +5125,10 @@
             "source": "Blue Cross and Blue Shield of Texas, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -4987,7 +5144,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5002,18 +5160,17 @@
             "source": "Blue Cross and Blue Shield of Texas, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -5023,16 +5180,16 @@
             "source": "Blue Cross and Blue Shield of Texas, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -5048,14 +5205,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5065,10 +5223,10 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5084,7 +5242,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5099,18 +5258,17 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -5120,16 +5278,16 @@
             "source": "Regence, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -5145,14 +5303,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5162,10 +5321,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5181,7 +5340,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5196,15 +5356,15 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -5214,14 +5374,14 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10
+            11,
+            12
           ],
           "insured": [
+            5,
+            8,
             6,
-            9,
-            7,
-            8
+            7
           ]
         }
       },
@@ -5237,14 +5397,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5254,10 +5415,10 @@
             "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5273,7 +5434,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5288,17 +5450,17 @@
             "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -5308,16 +5470,16 @@
             "source": "Anthem (Virginia outside the Washington suburbs), December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -5333,14 +5495,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5350,10 +5513,10 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5369,7 +5532,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5384,18 +5548,17 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9,
-            4
+            8
           ]
         },
         "adhd": {
@@ -5405,16 +5568,16 @@
             "source": "Premera Blue Cross, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
-            7,
             9,
-            8
+            5,
+            6,
+            8,
+            7
           ]
         }
       },
@@ -5430,14 +5593,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5447,10 +5611,10 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5466,7 +5630,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5481,17 +5646,17 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -5501,16 +5666,16 @@
             "source": "UnitedHealthcare, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -5526,14 +5691,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5543,10 +5709,10 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5562,7 +5728,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5577,17 +5744,17 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
             7,
-            8,
-            9
+            8
           ]
         },
         "adhd": {
@@ -5597,16 +5764,16 @@
             "source": "Anthem, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
-            6,
             9,
-            7,
-            8
+            5,
+            8,
+            6,
+            7
           ]
         }
       },
@@ -5622,14 +5789,15 @@
             1,
             2,
             3,
-            4
+            4,
+            5,
+            6
           ],
           "insured": [
             0,
             1,
             2,
-            3,
-            4
+            3
           ]
         },
         "couples": {
@@ -5639,10 +5807,10 @@
             "source": "Blue Cross Blue Shield of Wyoming, December 2026"
           },
           "cash": [
-            5,
-            6,
             7,
-            8
+            8,
+            9,
+            10
           ],
           "insured": [
             1,
@@ -5658,7 +5826,8 @@
           "cash": [
             1,
             3,
-            4
+            4,
+            6
           ],
           "insured": [
             1,
@@ -5673,16 +5842,16 @@
             "source": "Blue Cross Blue Shield of Wyoming, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            4,
             5,
             6,
-            7,
-            8
+            7
           ]
         },
         "adhd": {
@@ -5692,15 +5861,15 @@
             "source": "Blue Cross Blue Shield of Wyoming, December 2026"
           },
           "cash": [
-            9,
-            10,
-            11
+            11,
+            12,
+            13
           ],
           "insured": [
-            10,
+            9,
+            5,
             6,
-            7,
-            8
+            7
           ]
         }
       }
@@ -5749,6 +5918,29 @@
         },
         "priceBasis": "$99/wk. Regular rate before promotions. Check visit limits.",
         "hsaFsa": true
+      },
+      {
+        "key": "grouport",
+        "name": "Grouport",
+        "slug": "grouport",
+        "href": "/go/grouport",
+        "billing": {
+          "monthly": 448
+        },
+        "priceBasis": "$112 per session, billed at $448/month. Regular rate before promotions. Check visit limits.",
+        "hsaFsa": false
+      },
+      {
+        "key": "skyler-health",
+        "name": "Skyler Health",
+        "slug": "skyler-health",
+        "href": "/go/skyler-health",
+        "billing": {
+          "first": 135,
+          "repeat": 135
+        },
+        "priceBasis": "$135 per hour",
+        "hsaFsa": false
       },
       {
         "key": "rula",
@@ -5880,15 +6072,6 @@
         "hsaFsa": true,
         "copayLabel": "$15 average copay/session",
         "firstVisitLabel": "Matched in ~48 hours"
-      },
-      {
-        "key": "skyler-health",
-        "name": "Skyler Health",
-        "slug": "skyler-health",
-        "href": "/go/skyler-health",
-        "hsaFsa": false,
-        "copayLabel": "Confirm your share with the plan",
-        "firstVisitLabel": "Within a week"
       },
       {
         "key": "betterhelp",

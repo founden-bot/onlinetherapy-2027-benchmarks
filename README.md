@@ -126,7 +126,7 @@ Built for US solo and small-group therapists (LCSW, LPC/LMHC, LMFT, PhD/PsyD) se
   - [2027 Private-Practice Software Stack Planner](https://onlinetherapy.me/for-therapists/practice-stack)
   - [2027 AI Clinical Scribe Cost & Break-Even Calculator](https://onlinetherapy.me/for-therapists/ai-scribe-cost)
   - [2027 6-EHR Private-Practice Cost Calculator](https://onlinetherapy.me/for-therapists/ehr-cost)
-  - [2026-2027 CMS Medicare Therapy Rates (updated for Public Law 119-103: CPT 90837 is $187.71 full / $140.78 LCSW/LMFT/LPC from Jan 1 to Mar 31, 2027; $183.37 / $137.53 from Apr 1 under current law)](https://onlinetherapy.me/for-therapists/medicare-rates)
+  - [2026-2027 CMS Medicare Therapy Rates (CPT 90837 is $187.71 full / $140.78 LCSW/LMFT/LPC for all of 2027, after Public Law 119-103 and the Health Care Extenders and Improvement Act)](https://onlinetherapy.me/for-therapists/medicare-rates)
 - **MCP Server v1.5.0 (`me.onlinetherapy/online-therapy`):** Now exposes **16 read-only tools** including `therapist_practice_stack_planner`, `therapist_ehr_cost_calculator`, `compare_therapy_note_costs`, and `therapist_license_renewal_ce_hours`. See [`MCP-INTEGRATION.md`](MCP-INTEGRATION.md).
 
 ## New in v2027.3 (December 2026 / January 2027 Release): Deductible Reset & Clinician Practice Launch Stack

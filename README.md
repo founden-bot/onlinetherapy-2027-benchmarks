@@ -231,3 +231,12 @@ Free to cite, mirror, and build upon with attribution to **OnlineTherapy.me** (`
 - Berries vs. Upheal vs. Mentalyc (2027): https://onlinetherapy.me/blog/berries-vs-upheal-vs-mentalyc-therapist-ai-notes-2027
 - SimplePractice AI Note Taker vs. Standalone Scribes (2027): https://onlinetherapy.me/blog/simplepractice-ai-note-taker-vs-berries-blueprint-2027
 - Permanent Zenodo Open-Data Archive (2027 Cost Cards & Q&A Pack, CC BY 4.0): https://doi.org/10.5281/zenodo.25646154 (Concept DOI: https://doi.org/10.5281/zenodo.25646153)
+
+
+## 2027 Medicare Non-Participating (95%), 115% Limiting Charge & TRICARE/CHAMPVA Benchmarks
+
+Computed deterministically from CMS's CY 2027 `RVU27A` Physician Fee Schedule (full-year rates under H.R. 2290, effective Jan 1 to Dec 31, 2027; CC BY 4.0):
+
+- **[2027 Medicare Non-Participating (95%) & 115% Limiting Charge across all 109 CMS localities](https://onlinetherapy.me/for-therapists/medicare-non-participating-rates)**: exact MD/DO Par (100%), Non-Par (95%), and Limiting Charge (115% of Non-Par) rates beside mandatory-assignment rules (`42 U.S.C. 1395u(b)(18)(C)`) for psychologists, NPs, PAs, LCSWs, LMFTs, and LPCs ([CSV, 1,090 rows](open-datasets-2027/31-medicare-non-participating-limiting-charge-2027/medicare-non-participating-2027.csv))
+- **[2027 TRICARE East (Humana Military), TRICARE West (TriWest) & VA CHAMPVA Therapy Rates](https://onlinetherapy.me/for-therapists/tricare-rates)**: state-by-state contractor mapping (including the 6 states moved to West in 2025), 100%/85%/75% clinician tiers under `32 CFR 199.14(j)`, 115% non-network cap, and CHAMPVA balance-billing ban under `38 CFR 17.272` ([CSV, 1,090 rows](open-datasets-2027/32-tricare-champva-therapy-benchmarks-2027/tricare-champva-benchmarks-2027.csv))
+- **For US private and group therapy practices**: [list your practice free on state guides](https://onlinetherapy.me/list-your-practice) or [reserve a Featured Practice state placement](https://onlinetherapy.me/advertise/practices)

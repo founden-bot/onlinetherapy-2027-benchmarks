@@ -1,0 +1,1091 @@
+year,release,state,locality_id,locality_name,cpt_code,md_do_par_100,md_do_non_par_95,md_do_limiting_charge_115,psychologist_mandatory_assign_100,np_pa_mandatory_assign_85,lcsw_lmft_lpc_mandatory_assign_75,source_url
+2027,RVU27A,AL,10112-00,Statewide,90791,169.78,161.29,185.48,169.78,144.31,127.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90792,195.12,185.36,213.16,195.12,165.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90837,180.76,171.72,197.48,180.76,153.65,135.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90834,122.47,116.35,133.80,122.47,104.10,91.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90832,92.34,87.72,100.88,92.34,78.49,69.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90847,124.49,118.27,136.01,124.49,105.82,93.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90853,32.68,31.05,35.71,32.68,27.78,24.51,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,90839,171.87,163.28,187.77,171.87,146.09,128.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,99213,87.02,82.67,95.07,87.02,73.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AL,10112-00,Statewide,99214,124.23,118.02,135.72,124.23,105.60,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90791,241.78,229.69,264.14,241.78,205.51,181.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90792,274.56,260.83,299.95,274.56,233.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90837,255.90,243.11,279.58,255.90,217.52,191.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90834,173.35,164.68,189.38,173.35,147.35,130.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90832,130.80,124.26,142.90,130.80,111.18,98.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90847,178.89,169.95,195.44,178.89,152.06,134.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90853,46.10,43.80,50.37,46.10,39.19,34.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,90839,243.09,230.94,265.58,243.09,206.63,182.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,99213,116.59,110.76,127.37,116.59,99.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AK,02102-01,Statewide,99214,167.07,158.72,182.53,167.07,142.01,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90791,173.86,165.17,189.95,173.86,147.78,130.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90792,201.75,191.66,220.41,201.75,171.49,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90837,185.56,176.28,202.72,185.56,157.73,139.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90834,125.78,119.49,137.41,125.78,106.91,94.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90832,94.77,90.03,103.53,94.77,80.55,71.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90847,127.09,120.74,138.85,127.09,108.03,95.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90853,33.64,31.96,36.75,33.64,28.59,25.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,90839,176.58,167.75,192.91,176.58,150.09,132.44,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,99213,91.96,87.36,100.46,91.96,78.17,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AZ,03102-00,Statewide,99214,131.15,124.59,143.28,131.15,111.48,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90791,168.72,160.28,184.32,168.72,143.41,126.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90792,193.55,183.87,211.45,193.55,164.52,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90837,179.51,170.53,196.11,179.51,152.58,134.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90834,121.62,115.54,132.87,121.62,103.38,91.22,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90832,91.71,87.12,100.19,91.71,77.95,68.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90847,123.83,117.64,135.29,123.83,105.26,92.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90853,32.43,30.81,35.43,32.43,27.57,24.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,90839,170.66,162.13,186.45,170.66,145.06,128.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,99213,85.82,81.53,93.76,85.82,72.95,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,AR,07102-13,Statewide,99214,122.58,116.45,133.92,122.58,104.19,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90791,182.71,173.57,199.61,182.71,155.30,137.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90792,211.27,200.71,230.82,211.27,179.58,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90837,195.66,185.88,213.76,195.66,166.31,146.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90834,132.53,125.90,144.79,132.53,112.65,99.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90832,99.90,94.91,109.15,99.90,84.92,74.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90847,132.65,126.02,144.92,132.65,112.75,99.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90853,35.44,33.67,38.72,35.44,30.12,26.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,90839,186.12,176.81,203.33,186.12,158.20,139.59,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,99213,98.31,93.39,107.40,98.31,83.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-54,Bakersfield,99214,139.83,132.84,152.77,139.83,118.86,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-55,Chico,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-71,El Centro,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-56,Fresno,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-57,Hanford-Corcoran,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90791,188.57,179.14,206.01,188.57,160.28,141.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90792,218.70,207.77,238.94,218.70,185.90,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90837,202.21,192.10,220.91,202.21,171.88,151.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90834,136.98,130.13,149.65,136.98,116.43,102.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90832,103.23,98.07,112.78,103.23,87.75,77.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90847,136.61,129.78,149.25,136.61,116.12,102.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90853,36.65,34.82,40.04,36.65,31.15,27.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),90839,192.39,182.77,210.19,192.39,163.53,144.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),99213,102.82,97.68,112.33,102.82,87.40,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-18,Los Angeles-Long Beach-Anaheim (Los Angeles/Orange County),99214,146.15,138.84,159.67,146.15,124.23,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-58,Madera,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-59,Merced,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-60,Modesto,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90791,199.27,189.31,217.71,199.27,169.38,149.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90792,231.14,219.58,252.52,231.14,196.47,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90837,214.34,203.62,234.16,214.34,182.19,160.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90834,145.14,137.88,158.56,145.14,123.37,108.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90832,109.40,103.93,119.52,109.40,92.99,82.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90847,143.53,136.35,156.80,143.53,122.00,107.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90853,38.85,36.91,42.45,38.85,33.02,29.14,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,90839,203.92,193.72,222.78,203.92,173.33,152.94,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,99213,110.87,105.33,121.13,110.87,94.24,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-51,Napa,99214,157.27,149.41,171.82,157.27,133.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90791,187.73,178.34,205.09,187.73,159.57,140.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90792,217.69,206.81,237.83,217.69,185.04,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90837,201.42,191.35,220.05,201.42,171.21,151.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90834,136.43,129.61,149.05,136.43,115.97,102.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90832,102.83,97.69,112.34,102.83,87.41,77.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90847,135.86,129.07,148.43,135.86,115.48,101.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90853,36.51,34.68,39.88,36.51,31.03,27.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,90839,191.64,182.06,209.37,191.64,162.89,143.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,99213,102.73,97.59,112.23,102.73,87.32,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-17,Oxnard-Thousand Oaks-Ventura,99214,145.96,138.66,159.46,145.96,124.07,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-61,Redding,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90791,182.88,173.74,199.80,182.88,155.45,137.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90792,212.65,202.02,232.32,212.65,180.75,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90837,195.84,186.05,213.96,195.84,166.46,146.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90834,132.71,126.07,144.98,132.71,112.80,99.53,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90832,99.99,94.99,109.24,99.99,84.99,74.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90847,132.91,126.26,145.20,132.91,112.97,99.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90853,35.52,33.74,38.80,35.52,30.19,26.64,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,90839,186.38,177.06,203.62,186.38,158.42,139.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,99213,99.17,94.21,108.34,99.17,84.29,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-62,Riverside-San Bernardino-Ontario,99214,141.13,134.07,154.18,141.13,119.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90791,188.10,178.70,205.50,188.10,159.89,141.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90792,217.61,206.73,237.74,217.61,184.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90837,201.73,191.64,220.39,201.73,171.47,151.30,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90834,136.63,129.80,149.27,136.63,116.14,102.47,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90832,102.99,97.84,112.52,102.99,87.54,77.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90847,136.19,129.38,148.79,136.19,115.76,102.14,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90853,36.54,34.71,39.92,36.54,31.06,27.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,90839,191.89,182.30,209.65,191.89,163.11,143.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,99213,102.28,97.17,111.75,102.28,86.94,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-63,Sacramento-Roseville-Folsom,99214,145.33,138.06,158.77,145.33,123.53,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90791,185.93,176.63,203.12,185.93,158.04,139.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90792,215.08,204.33,234.98,215.08,182.82,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90837,199.36,189.39,217.80,199.36,169.46,149.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90834,135.02,128.27,147.51,135.02,114.77,101.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90832,101.78,96.69,111.19,101.78,86.51,76.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90847,134.67,127.94,147.13,134.67,114.47,101.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90853,36.11,34.30,39.44,36.11,30.69,27.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,90839,189.64,180.16,207.18,189.64,161.19,142.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,99213,100.94,95.89,110.27,100.94,85.80,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-64,Salinas,99214,143.46,136.29,156.73,143.46,121.94,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90791,188.94,179.49,206.41,188.94,160.60,141.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90792,218.81,207.87,239.05,218.81,185.99,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90837,202.81,192.67,221.57,202.81,172.39,152.11,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90834,137.35,130.48,150.05,137.35,116.75,103.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90832,103.53,98.35,113.10,103.53,88.00,77.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90847,136.60,129.77,149.24,136.60,116.11,102.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90853,36.75,34.91,40.15,36.75,31.24,27.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,90839,192.93,183.28,210.77,192.93,163.99,144.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,99213,103.48,98.31,113.06,103.48,87.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-72,San Diego-Chula Vista-Carlsbad,99214,146.97,139.62,160.56,146.97,124.92,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90791,207.02,196.67,226.17,207.02,175.97,155.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90792,240.07,228.07,262.28,240.07,204.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90837,222.86,211.72,243.48,222.86,189.43,167.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90834,150.89,143.35,164.85,150.89,128.26,113.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90832,113.74,108.05,124.26,113.74,96.68,85.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90847,148.87,141.43,162.64,148.87,126.54,111.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90853,40.40,38.38,44.14,40.40,34.34,30.30,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),90839,212.02,201.42,231.63,212.02,180.22,159.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),99213,115.75,109.96,126.45,115.75,98.39,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-52,San Francisco-Oakland-Berkeley (Marin County),99214,164.10,155.89,179.27,164.10,139.48,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90791,206.99,196.64,226.14,206.99,175.94,155.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90792,239.84,227.85,262.03,239.84,203.86,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90837,222.84,211.70,243.45,222.84,189.41,167.13,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90834,150.87,143.33,164.83,150.87,128.24,113.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90832,113.72,108.03,124.23,113.72,96.66,85.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90847,148.83,141.39,162.60,148.83,126.51,111.62,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90853,40.38,38.36,44.11,40.38,34.32,30.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),90839,211.97,201.37,231.58,211.97,180.17,158.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),99213,115.61,109.83,126.30,115.61,98.27,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-05,San Francisco-Oakland-Berkeley (San Francisco/San Mateo/Alameda/Contra Costa County),99214,163.88,155.69,179.04,163.88,139.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90791,211.70,201.11,231.28,211.70,179.95,158.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90792,245.89,233.60,268.64,245.89,209.01,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90837,228.01,216.61,249.10,228.01,193.81,171.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90834,154.39,146.67,168.67,154.39,131.23,115.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90832,116.36,110.54,127.12,116.36,98.91,87.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90847,152.13,144.52,166.20,152.13,129.31,114.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90853,41.35,39.28,45.17,41.35,35.15,31.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),90839,216.94,206.09,237.00,216.94,184.40,162.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),99213,119.02,113.07,130.03,119.02,101.17,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-65,San Jose-Sunnyvale-Santa Clara (San Benito County),99214,168.70,160.26,184.30,168.70,143.39,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90791,211.61,201.03,231.18,211.61,179.87,158.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90792,245.15,232.89,267.82,245.15,208.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90837,227.92,216.52,249.00,227.92,193.73,170.94,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90834,154.30,146.59,168.58,154.30,131.16,115.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90832,116.31,110.49,127.06,116.31,98.86,87.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90847,151.99,144.39,166.05,151.99,129.19,113.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90853,41.30,39.23,45.11,41.30,35.10,30.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),90839,216.81,205.97,236.87,216.81,184.29,162.61,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),99213,118.56,112.63,129.52,118.56,100.78,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-09,San Jose-Sunnyvale-Santa Clara (Santa Clara County),99214,168.01,159.61,183.55,168.01,142.81,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90791,184.93,175.68,202.03,184.93,157.19,138.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90792,213.94,203.24,233.73,213.94,181.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90837,198.30,188.39,216.65,198.30,168.56,148.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90834,134.30,127.59,146.73,134.30,114.16,100.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90832,101.24,96.18,110.61,101.24,86.05,75.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90847,133.93,127.23,146.31,133.93,113.84,100.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90853,35.92,34.12,39.24,35.92,30.53,26.94,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,90839,188.62,179.19,206.07,188.62,160.33,141.47,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,99213,100.44,95.42,109.73,100.44,85.37,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-73,San Luis Obispo-Paso Robles,99214,142.74,135.60,155.94,142.74,121.33,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90791,189.07,179.62,206.56,189.07,160.71,141.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90792,219.17,208.21,239.44,219.17,186.29,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90837,203.11,192.95,221.89,203.11,172.64,152.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90834,137.55,130.67,150.27,137.55,116.92,103.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90832,103.68,98.50,113.28,103.68,88.13,77.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90847,136.51,129.68,149.13,136.51,116.03,102.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90853,36.81,34.97,40.22,36.81,31.29,27.61,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,90839,193.23,183.57,211.11,193.23,164.25,144.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,99213,104.22,99.01,113.86,104.22,88.59,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-66,Santa Cruz-Watsonville,99214,147.95,140.55,161.63,147.95,125.76,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90791,186.93,177.58,204.22,186.93,158.89,140.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90792,216.21,205.40,236.21,216.21,183.78,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90837,200.43,190.41,218.97,200.43,170.37,150.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90834,135.74,128.95,148.29,135.74,115.38,101.81,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90832,102.33,97.21,111.79,102.33,86.98,76.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90847,135.40,128.63,147.92,135.40,115.09,101.55,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90853,36.30,34.48,39.65,36.30,30.85,27.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,90839,190.65,181.12,208.29,190.65,162.05,142.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,99213,101.44,96.37,110.83,101.44,86.22,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01182-74,Santa Maria-Santa Barbara,99214,144.17,136.96,157.50,144.17,122.54,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90791,190.11,180.60,207.69,190.11,161.59,142.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90792,220.32,209.30,240.70,220.32,187.27,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90837,204.20,193.99,223.09,204.20,173.57,153.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90834,138.29,131.38,151.09,138.29,117.55,103.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90832,104.23,99.02,113.87,104.23,88.60,78.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90847,137.29,130.43,149.99,137.29,116.70,102.97,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90853,37.01,35.16,40.43,37.01,31.46,27.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,90839,194.26,184.55,212.23,194.26,165.12,145.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,99213,104.66,99.43,114.34,104.66,88.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-67,Santa Rosa-Petaluma,99214,148.59,141.16,162.33,148.59,126.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-68,Stockton,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90791,199.23,189.27,217.66,199.23,169.35,149.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90792,230.89,219.35,252.25,230.89,196.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90837,214.31,203.59,234.13,214.31,182.16,160.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90834,145.11,137.85,158.53,145.11,123.34,108.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90832,109.38,103.91,119.50,109.38,92.97,82.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90847,143.48,136.31,156.76,143.48,121.96,107.61,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90853,38.84,36.90,42.43,38.84,33.01,29.13,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,90839,203.87,193.68,222.73,203.87,173.29,152.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,99213,110.71,105.17,120.95,110.71,94.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-53,Vallejo,99214,157.03,149.18,171.56,157.03,133.48,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-69,Visalia,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-70,Yuba City,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90791,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90792,211.04,200.49,230.56,211.04,179.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90837,195.64,185.86,213.74,195.64,166.29,146.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90834,132.50,125.88,144.76,132.50,112.63,99.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90832,99.89,94.90,109.14,99.89,84.91,74.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90847,132.60,125.97,144.87,132.60,112.71,99.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90853,35.42,33.65,38.70,35.42,30.11,26.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,90839,186.08,176.78,203.30,186.08,158.17,139.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,99213,98.17,93.26,107.25,98.17,83.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CA,01112-75,Rest of California,99214,139.62,132.64,152.54,139.62,118.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90791,180.99,171.94,197.73,180.99,153.84,135.74,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90792,210.01,199.51,229.44,210.01,178.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90837,193.72,184.03,211.63,193.72,164.66,145.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90834,131.26,124.70,143.41,131.26,111.57,98.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90832,98.91,93.96,108.05,98.91,84.07,74.18,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90847,131.59,125.01,143.76,131.59,111.85,98.69,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90853,35.12,33.36,38.36,35.12,29.85,26.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,90839,184.33,175.11,201.38,184.33,156.68,138.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,99213,97.56,92.68,106.58,97.56,82.93,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CO,04112-01,Statewide,99214,138.85,131.91,151.70,138.85,118.02,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90791,180.91,171.86,197.64,180.91,153.77,135.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90792,212.00,201.40,231.61,212.00,180.20,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90837,193.53,183.85,211.43,193.53,164.50,145.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90834,131.23,124.67,143.37,131.23,111.55,98.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90832,98.82,93.88,107.96,98.82,84.00,74.11,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90847,131.88,125.29,144.08,131.88,112.10,98.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90853,35.18,33.42,38.43,35.18,29.90,26.39,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,90839,184.32,175.10,201.36,184.32,156.67,138.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,99213,98.58,93.65,107.70,98.58,83.79,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,CT,13102-00,Statewide,99214,140.47,133.45,153.47,140.47,119.40,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90791,174.79,166.05,190.96,174.79,148.57,131.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90792,202.91,192.76,221.67,202.91,172.47,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90837,186.67,177.34,203.94,186.67,158.67,140.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90834,126.52,120.19,138.22,126.52,107.54,94.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90832,95.33,90.56,104.14,95.33,81.03,71.50,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90847,127.64,121.26,139.45,127.64,108.49,95.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90853,33.84,32.15,36.97,33.84,28.76,25.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,90839,177.64,168.76,194.07,177.64,150.99,133.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,99213,92.88,88.24,101.48,92.88,78.95,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DE,12102-01,Statewide,99214,132.41,125.79,144.66,132.41,112.55,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90791,189.80,180.31,207.36,189.80,161.33,142.35,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90792,221.91,210.81,242.43,221.91,188.62,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90837,203.42,193.25,222.24,203.42,172.91,152.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90834,137.89,131.00,150.65,137.89,117.21,103.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90832,103.85,98.66,113.46,103.85,88.27,77.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90847,137.84,130.95,150.59,137.84,117.16,103.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90853,36.95,35.10,40.37,36.95,31.41,27.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,90839,193.69,184.01,211.61,193.69,164.64,145.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,99213,104.33,99.11,113.98,104.33,88.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,DC,12202-01,DC + MD/VA Suburbs,99214,148.44,141.02,162.17,148.44,126.17,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90791,177.56,168.68,193.98,177.56,150.93,133.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90792,210.96,200.41,230.47,210.96,179.32,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90837,189.83,180.34,207.39,189.83,161.36,142.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90834,128.87,122.43,140.79,128.87,109.54,96.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90832,96.93,92.08,105.89,96.93,82.39,72.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90847,129.88,123.39,141.90,129.88,110.40,97.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90853,34.64,32.91,37.85,34.64,29.44,25.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,90839,181.03,171.98,197.78,181.03,153.88,135.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,99213,98.35,93.43,107.44,98.35,83.60,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-03,Fort Lauderdale,99214,140.34,133.32,153.32,140.34,119.29,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90791,179.35,170.38,195.94,179.35,152.45,134.51,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90792,216.46,205.64,236.49,216.46,183.99,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90837,191.86,182.27,209.61,191.86,163.08,143.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90834,130.39,123.87,142.45,130.39,110.83,97.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90832,97.95,93.05,107.01,97.95,83.26,73.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90847,131.37,124.80,143.52,131.37,111.66,98.53,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90853,35.17,33.41,38.42,35.17,29.89,26.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,90839,183.23,174.07,200.18,183.23,155.75,137.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,99213,102.05,96.95,111.49,102.05,86.74,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-04,Miami,99214,145.73,138.44,159.21,145.73,123.87,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90791,174.69,165.96,190.85,174.69,148.49,131.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90792,205.88,195.59,224.93,205.88,175.00,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90837,186.46,177.14,203.71,186.46,158.49,139.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90834,126.53,120.20,138.23,126.53,107.55,94.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90832,95.23,90.47,104.04,95.23,80.95,71.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90847,127.99,121.59,139.83,127.99,108.79,95.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90853,33.95,32.25,37.09,33.95,28.86,25.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,90839,177.69,168.81,194.13,177.69,151.04,133.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,99213,94.62,89.89,103.37,94.62,80.43,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,FL,09102-99,Rest of Florida,99214,135.09,128.34,147.59,135.09,114.83,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90791,178.36,169.44,194.86,178.36,151.61,133.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90792,209.23,198.77,228.59,209.23,177.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90837,190.70,181.17,208.35,190.70,162.10,143.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90834,129.33,122.86,141.29,129.33,109.93,97.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90832,97.38,92.51,106.39,97.38,82.77,73.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90847,130.17,123.66,142.21,130.17,110.64,97.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90853,34.68,32.95,37.89,34.68,29.48,26.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,90839,181.64,172.56,198.44,181.64,154.39,136.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,99213,97.02,92.17,106.00,97.02,82.47,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-01,Atlanta,99214,138.30,131.39,151.10,138.30,117.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90791,171.23,162.67,187.07,171.23,145.55,128.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90792,200.14,190.13,218.65,200.14,170.12,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90837,182.39,173.27,199.26,182.39,155.03,136.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90834,123.72,117.53,135.16,123.72,105.16,92.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90832,93.17,88.51,101.79,93.17,79.19,69.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90847,125.77,119.48,137.40,125.77,106.90,94.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90853,33.13,31.47,36.19,33.13,28.16,24.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,90839,173.69,165.01,189.76,173.69,147.64,130.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,99213,90.35,85.83,98.70,90.35,76.80,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,GA,10212-99,Rest of Georgia,99214,129.11,122.65,141.05,129.11,109.74,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90791,181.26,172.20,198.03,181.26,154.07,135.95,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90792,210.15,199.64,229.59,210.15,178.63,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90837,194.37,184.65,212.35,194.37,165.21,145.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90834,131.66,125.08,143.84,131.66,111.91,98.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90832,99.23,94.27,108.41,99.23,84.35,74.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90847,131.32,124.75,143.46,131.32,111.62,98.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90853,35.23,33.47,38.49,35.23,29.95,26.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,90839,184.93,175.68,202.03,184.93,157.19,138.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,99213,98.77,93.83,107.90,98.77,83.95,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,HI,01212-01,Statewide,99214,140.39,133.37,153.38,140.39,119.33,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90791,172.16,163.55,188.08,172.16,146.34,129.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90792,197.87,187.98,216.18,197.87,168.19,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90837,183.59,174.41,200.57,183.59,156.05,137.69,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90834,124.37,118.15,135.87,124.37,105.71,93.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90832,93.78,89.09,102.45,93.78,79.71,70.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90847,125.85,119.56,137.49,125.85,106.97,94.39,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90853,33.19,31.53,36.26,33.19,28.21,24.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,90839,174.56,165.83,190.70,174.56,148.38,130.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,99213,89.24,84.78,97.50,89.24,75.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ID,02202-00,Statewide,99214,127.25,120.89,139.02,127.25,108.16,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90791,177.02,168.17,193.40,177.02,150.47,132.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90792,213.33,202.66,233.06,213.33,181.33,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90837,188.96,179.51,206.44,188.96,160.62,141.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90834,128.44,122.02,140.32,128.44,109.17,96.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90832,96.49,91.67,105.42,96.49,82.02,72.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90847,130.17,123.66,142.21,130.17,110.64,97.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90853,34.62,32.89,37.82,34.62,29.43,25.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,90839,180.45,171.43,197.14,180.45,153.38,135.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,99213,99.12,94.16,108.28,99.12,84.25,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-16,Chicago,99214,141.74,134.65,154.85,141.74,120.48,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90791,172.87,164.23,188.86,172.87,146.94,129.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90792,206.67,196.34,225.79,206.67,175.67,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90837,184.21,175.00,201.25,184.21,156.58,138.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90834,125.17,118.91,136.75,125.17,106.39,93.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90832,94.09,89.39,102.80,94.09,79.98,70.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90847,127.34,120.97,139.12,127.34,108.24,95.51,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90853,33.68,32.00,36.80,33.68,28.63,25.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,90839,175.79,167.00,192.05,175.79,149.42,131.84,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,99213,94.64,89.91,103.40,94.64,80.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-12,East St. Louis,99214,135.42,128.65,147.95,135.42,115.11,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90791,177.52,168.64,193.94,177.52,150.89,133.14,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90792,211.35,200.78,230.90,211.35,179.65,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90837,189.62,180.14,207.16,189.62,161.18,142.22,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90834,128.76,122.32,140.67,128.76,109.45,96.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90832,96.83,91.99,105.79,96.83,82.31,72.62,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90847,130.11,123.60,142.14,130.11,110.59,97.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90853,34.62,32.89,37.82,34.62,29.43,25.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,90839,180.87,171.83,197.60,180.87,153.74,135.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,99213,98.07,93.17,107.15,98.07,83.36,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-15,Suburban Chicago,99214,140.05,133.05,153.01,140.05,119.04,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90791,172.16,163.55,188.08,172.16,146.34,129.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90792,203.52,193.34,222.34,203.52,172.99,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90837,183.44,174.27,200.41,183.44,155.92,137.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90834,124.53,118.30,136.04,124.53,105.85,93.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90832,93.69,89.01,102.36,93.69,79.64,70.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90847,126.62,120.29,138.33,126.62,107.63,94.97,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90853,33.43,31.76,36.52,33.43,28.42,25.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,90839,174.87,166.13,191.05,174.87,148.64,131.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,99213,92.59,87.96,101.15,92.59,78.70,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IL,06102-99,Rest of Illinois,99214,132.40,125.78,144.65,132.40,112.54,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90791,172.12,163.51,188.04,172.12,146.30,129.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90792,197.83,187.94,216.13,197.83,168.16,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90837,183.54,174.36,200.51,183.54,156.01,137.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90834,124.33,118.11,135.83,124.33,105.68,93.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90832,93.75,89.06,102.42,93.75,79.69,70.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90847,125.83,119.54,137.47,125.83,106.96,94.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90853,33.18,31.52,36.25,33.18,28.20,24.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,90839,174.51,165.78,190.65,174.51,148.33,130.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,99213,89.20,84.74,97.45,89.20,75.82,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IN,08102-00,Statewide,99214,127.20,120.84,138.97,127.20,108.12,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90791,171.31,162.74,187.15,171.31,145.61,128.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90792,196.13,186.32,214.27,196.13,166.71,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90837,182.61,173.48,199.50,182.61,155.22,136.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90834,123.67,117.49,135.11,123.67,105.12,92.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90832,93.28,88.62,101.91,93.28,79.29,69.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90847,125.26,119.00,136.85,125.26,106.47,93.95,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90853,32.98,31.33,36.03,32.98,28.03,24.74,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,90839,173.57,164.89,189.62,173.57,147.53,130.18,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,99213,87.99,83.59,96.13,87.99,74.79,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,IA,05102-00,Statewide,99214,125.48,119.21,137.09,125.48,106.66,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90791,170.70,162.17,186.50,170.70,145.10,128.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90792,195.92,186.12,214.04,195.92,166.53,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90837,181.86,172.77,198.69,181.86,154.58,136.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90834,123.20,117.04,134.60,123.20,104.72,92.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90832,92.90,88.26,101.50,92.90,78.97,69.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90847,124.98,118.73,136.54,124.98,106.23,93.74,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90853,32.87,31.23,35.91,32.87,27.94,24.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,90839,172.90,164.26,188.90,172.90,146.97,129.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,99213,87.72,83.33,95.83,87.72,74.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KS,05202-00,Statewide,99214,125.16,118.90,136.73,125.16,106.39,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90791,170.95,162.40,186.76,170.95,145.31,128.21,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90792,198.25,188.34,216.59,198.25,168.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90837,182.11,173.00,198.95,182.11,154.79,136.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90834,123.46,117.29,134.88,123.46,104.94,92.60,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90832,93.03,88.38,101.64,93.03,79.08,69.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90847,125.40,119.13,137.00,125.40,106.59,94.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90853,33.01,31.36,36.06,33.01,28.06,24.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,90839,173.30,164.64,189.34,173.30,147.31,129.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,99213,89.17,84.71,97.42,89.17,75.79,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,KY,15102-00,Statewide,99214,127.34,120.97,139.12,127.34,108.24,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90791,173.33,164.66,189.36,173.33,147.33,130.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90792,202.21,192.10,220.91,202.21,171.88,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90837,184.90,175.66,202.01,184.90,157.17,138.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90834,125.39,119.12,136.99,125.39,106.58,94.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90832,94.44,89.72,103.18,94.44,80.27,70.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90847,126.93,120.58,138.67,126.93,107.89,95.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90853,33.57,31.89,36.67,33.57,28.53,25.18,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,90839,176.04,167.24,192.33,176.04,149.63,132.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,99213,92.11,87.50,100.62,92.11,78.29,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-01,New Orleans,99214,131.46,124.89,143.62,131.46,111.74,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90791,170.50,161.98,186.28,170.50,144.92,127.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90792,197.75,187.86,216.04,197.75,168.09,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90837,181.57,172.49,198.36,181.57,154.33,136.18,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90834,123.10,116.95,134.49,123.10,104.64,92.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90832,92.75,88.11,101.33,92.75,78.84,69.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90847,125.14,118.88,136.71,125.14,106.37,93.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90853,32.91,31.26,35.95,32.91,27.97,24.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,90839,172.78,164.14,188.76,172.78,146.86,129.59,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,99213,88.75,84.31,96.96,88.75,75.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,LA,07202-99,Rest of Louisiana,99214,126.78,120.44,138.51,126.78,107.76,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90791,174.02,165.32,190.12,174.02,147.92,130.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90792,200.82,190.78,219.40,200.82,170.70,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90837,185.78,176.49,202.96,185.78,157.91,139.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90834,125.87,119.58,137.52,125.87,106.99,94.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90832,94.89,90.15,103.67,94.89,80.66,71.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90847,127.03,120.68,138.78,127.03,107.98,95.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90853,33.63,31.95,36.74,33.63,28.59,25.22,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,90839,176.70,167.86,193.04,176.70,150.20,132.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,99213,91.45,86.88,99.91,91.45,77.73,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-03,Southern Maine,99214,130.34,123.82,142.39,130.34,110.79,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90791,172.00,163.40,187.91,172.00,146.20,129.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90792,198.16,188.25,216.49,198.16,168.44,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90837,183.39,174.22,200.35,183.39,155.88,137.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90834,124.25,118.04,135.75,124.25,105.61,93.19,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90832,93.67,88.99,102.34,93.67,79.62,70.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90847,125.83,119.54,137.47,125.83,106.96,94.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90853,33.18,31.52,36.25,33.18,28.20,24.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,90839,174.41,165.69,190.54,174.41,148.25,130.81,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,99213,89.37,84.90,97.64,89.37,75.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ME,14112-99,Rest of Maine,99214,127.48,121.11,139.28,127.48,108.36,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90791,180.56,171.53,197.26,180.56,153.48,135.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90792,211.46,200.89,231.02,211.46,179.74,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90837,193.22,183.56,211.09,193.22,164.24,144.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90834,131.02,124.47,143.14,131.02,111.37,98.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90832,98.66,93.73,107.79,98.66,83.86,74.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90847,131.53,124.95,143.69,131.53,111.80,98.65,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90853,35.12,33.36,38.36,35.12,29.85,26.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,90839,184.01,174.81,201.03,184.01,156.41,138.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,99213,98.53,93.60,107.64,98.53,83.75,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-01,Baltimore/Surrounding Counties,99214,140.35,133.33,153.33,140.35,119.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90791,177.04,168.19,193.42,177.04,150.48,132.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90792,205.67,195.39,224.70,205.67,174.82,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90837,189.17,179.71,206.67,189.17,160.79,141.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90834,128.21,121.80,140.07,128.21,108.98,96.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90832,96.61,91.78,105.55,96.61,82.12,72.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90847,129.17,122.71,141.12,129.17,109.79,96.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90853,34.30,32.58,37.47,34.30,29.15,25.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,90839,180.03,171.03,196.68,180.03,153.03,135.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,99213,94.51,89.78,103.25,94.51,80.33,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12302-99,Rest of Maryland,99214,134.69,127.96,147.15,134.69,114.49,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90791,189.80,180.31,207.36,189.80,161.33,142.35,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90792,221.91,210.81,242.43,221.91,188.62,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90837,203.42,193.25,222.24,203.42,172.91,152.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90834,137.89,131.00,150.65,137.89,117.21,103.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90832,103.85,98.66,113.46,103.85,88.27,77.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90847,137.84,130.95,150.59,137.84,117.16,103.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90853,36.95,35.10,40.37,36.95,31.41,27.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,90839,193.69,184.01,211.61,193.69,164.64,145.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,99213,104.33,99.11,113.98,104.33,88.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MD,12202-01,DC + MD/VA Suburbs,99214,148.44,141.02,162.17,148.44,126.17,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90791,189.75,180.26,207.30,189.75,161.29,142.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90792,221.32,210.25,241.79,221.32,188.12,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90837,203.56,193.38,222.39,203.56,173.03,152.67,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90834,137.94,131.04,150.70,137.94,117.25,103.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90832,103.92,98.72,113.53,103.92,88.33,77.94,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90847,137.49,130.62,150.21,137.49,116.87,103.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90853,36.96,35.11,40.38,36.96,31.42,27.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,90839,193.77,184.08,211.69,193.77,164.70,145.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,99213,104.60,99.37,114.28,104.60,88.91,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-01,Metropolitan Boston,99214,148.70,141.26,162.45,148.70,126.39,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90791,179.50,170.53,196.11,179.50,152.57,134.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90792,208.39,197.97,227.67,208.39,177.13,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90837,191.97,182.37,209.73,191.97,163.17,143.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90834,130.09,123.59,142.13,130.09,110.58,97.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90832,98.03,93.13,107.10,98.03,83.33,73.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90847,130.72,124.18,142.81,130.72,111.11,98.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90853,34.80,33.06,38.02,34.80,29.58,26.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,90839,182.68,173.55,199.58,182.68,155.28,137.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,99213,96.30,91.49,105.21,96.30,81.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MA,14212-99,Rest of Massachusetts,99214,137.15,130.29,149.83,137.15,116.58,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90791,173.50,164.83,189.55,173.50,147.48,130.13,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90792,204.85,194.61,223.80,204.85,174.12,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90837,185.04,175.79,202.16,185.04,157.28,138.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90834,125.60,119.32,137.22,125.60,106.76,94.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90832,94.51,89.78,103.25,94.51,80.33,70.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90847,127.36,120.99,139.14,127.36,108.26,95.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90853,33.71,32.02,36.82,33.71,28.65,25.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,90839,176.37,167.55,192.68,176.37,149.91,132.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,99213,93.71,89.02,102.37,93.71,79.65,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-01,Detroit,99214,133.89,127.20,146.28,133.89,113.81,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90791,171.72,163.13,187.60,171.72,145.96,128.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90792,200.00,190.00,218.50,200.00,170.00,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90837,183.00,173.85,199.93,183.00,155.55,137.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90834,124.09,117.89,135.57,124.09,105.48,93.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90832,93.47,88.80,102.12,93.47,79.45,70.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90847,125.96,119.66,137.61,125.96,107.07,94.47,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90853,33.21,31.55,36.28,33.21,28.23,24.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,90839,174.21,165.50,190.33,174.21,148.08,130.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,99213,90.39,85.87,98.75,90.39,76.83,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MI,08202-99,Rest of Michigan,99214,129.09,122.64,141.04,129.09,109.73,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90791,176.76,167.92,193.11,176.76,150.25,132.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90792,202.96,192.81,221.73,202.96,172.52,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90837,189.07,179.62,206.56,189.07,160.71,141.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90834,128.02,121.62,139.86,128.02,108.82,96.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90832,96.55,91.72,105.48,96.55,82.07,72.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90847,128.46,122.04,140.35,128.46,109.19,96.35,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90853,34.17,32.46,37.33,34.17,29.04,25.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,90839,179.74,170.75,196.36,179.74,152.78,134.81,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,99213,93.39,88.72,102.03,93.39,79.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MN,06202-00,Statewide,99214,132.88,126.24,145.18,132.88,112.95,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90791,169.37,160.90,185.04,169.37,143.96,127.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90792,195.27,185.51,213.34,195.27,165.98,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90837,180.25,171.24,196.93,180.25,153.21,135.19,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90834,122.16,116.05,133.46,122.16,103.84,91.62,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90832,92.09,87.49,100.61,92.09,78.28,69.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90847,124.33,118.11,135.83,124.33,105.68,93.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90853,32.61,30.98,35.63,32.61,27.72,24.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,90839,171.44,162.87,187.30,171.44,145.72,128.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,99213,87.01,82.66,95.06,87.01,73.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MS,07302-00,Statewide,99214,124.28,118.07,135.78,124.28,105.64,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90791,172.39,163.77,188.34,172.39,146.53,129.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90792,200.31,190.29,218.83,200.31,170.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90837,183.80,174.61,200.80,183.80,156.23,137.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90834,124.61,118.38,136.14,124.61,105.92,93.46,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90832,93.88,89.19,102.57,93.88,79.80,70.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90847,126.28,119.97,137.97,126.28,107.34,94.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90853,33.33,31.66,36.41,33.33,28.33,25.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,90839,174.94,166.19,191.12,174.94,148.70,131.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,99213,90.75,86.21,99.14,90.75,77.14,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-02,Metropolitan Kansas City,99214,129.52,123.04,141.50,129.52,110.09,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90791,173.45,164.78,189.50,173.45,147.43,130.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90792,201.90,191.81,220.58,201.90,171.62,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90837,185.06,175.81,202.18,185.06,157.30,138.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90834,125.47,119.20,137.08,125.47,106.65,94.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90832,94.52,89.79,103.26,94.52,80.34,70.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90847,126.94,120.59,138.68,126.94,107.90,95.21,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90853,33.57,31.89,36.67,33.57,28.53,25.18,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,90839,176.15,167.34,192.44,176.15,149.73,132.11,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,99213,91.95,87.35,100.45,91.95,78.16,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-01,Metropolitan St. Louis,99214,131.20,124.64,143.34,131.20,111.52,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90791,169.40,160.93,185.07,169.40,143.99,127.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90792,196.50,186.68,214.68,196.50,167.03,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90837,180.26,171.25,196.94,180.26,153.22,135.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90834,122.22,116.11,133.53,122.22,103.89,91.67,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90832,92.09,87.49,100.61,92.09,78.28,69.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90847,124.52,118.29,136.03,124.52,105.84,93.39,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90853,32.67,31.04,35.70,32.67,27.77,24.50,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,90839,171.55,162.97,187.42,171.55,145.82,128.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,99213,87.75,83.36,95.86,87.75,74.59,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MO,05302-99,Rest of Missouri,99214,125.41,119.14,137.01,125.41,106.60,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90791,175.70,166.92,191.96,175.70,149.35,131.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90792,204.84,194.60,223.79,204.84,174.11,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90837,187.72,178.33,205.08,187.72,159.56,140.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90834,127.27,120.91,139.05,127.27,108.18,95.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90832,95.86,91.07,104.73,95.86,81.48,71.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90847,128.27,121.86,140.14,128.27,109.03,96.20,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90853,34.07,32.37,37.23,34.07,28.96,25.55,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,90839,178.71,169.77,195.24,178.71,151.90,134.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,99213,94.25,89.54,102.97,94.25,80.11,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,MT,03202-01,Statewide,99214,134.36,127.64,146.79,134.36,114.21,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90791,172.00,163.40,187.91,172.00,146.20,129.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90792,197.52,187.64,215.79,197.52,167.89,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90837,183.41,174.24,200.38,183.41,155.90,137.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90834,124.23,118.02,135.72,124.23,105.60,93.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90832,93.68,89.00,102.35,93.68,79.63,70.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90847,125.74,119.45,137.37,125.74,106.88,94.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90853,33.15,31.49,36.21,33.15,28.18,24.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,90839,174.37,165.65,190.50,174.37,148.21,130.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,99213,88.99,84.54,97.22,88.99,75.64,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NE,05402-00,Statewide,99214,126.89,120.55,138.63,126.89,107.86,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90791,175.66,166.88,191.91,175.66,149.31,131.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90792,203.92,193.72,222.78,203.92,173.33,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90837,187.70,178.31,205.06,187.70,159.54,140.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90834,127.21,120.85,138.98,127.21,108.13,95.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90832,95.86,91.07,104.73,95.86,81.48,71.90,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90847,128.13,121.72,139.98,128.13,108.91,96.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90853,34.03,32.33,37.18,34.03,28.93,25.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,90839,178.62,169.69,195.14,178.62,151.83,133.97,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,99213,93.69,89.01,102.36,93.69,79.64,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NV,01312-00,Statewide,99214,133.51,126.83,145.85,133.51,113.48,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90791,177.83,168.94,194.28,177.83,151.16,133.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90792,206.85,196.51,225.99,206.85,175.82,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90837,190.27,180.76,207.87,190.27,161.73,142.70,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90834,128.95,122.50,140.88,128.95,109.61,96.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90832,97.16,92.30,106.14,97.16,82.59,72.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90847,129.44,122.97,141.42,129.44,110.02,97.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90853,34.52,32.79,37.71,34.52,29.34,25.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,90839,181.09,172.04,197.85,181.09,153.93,135.82,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,99213,95.97,91.17,104.85,95.97,81.57,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NH,14312-40,Statewide,99214,136.65,129.82,149.29,136.65,116.15,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90791,190.58,181.05,208.21,190.58,161.99,142.94,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90792,222.80,211.66,243.41,222.80,189.38,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90837,204.09,193.89,222.97,204.09,173.48,153.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90834,138.35,131.43,151.14,138.35,117.60,103.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90832,104.20,98.99,113.84,104.20,88.57,78.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90847,138.61,131.68,151.43,138.61,117.82,103.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90853,37.07,35.22,40.50,37.07,31.51,27.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,90839,194.33,184.61,212.30,194.33,165.18,145.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,99213,104.20,98.99,113.84,104.20,88.57,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-01,Northern NJ,99214,148.34,140.92,162.06,148.34,126.09,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90791,184.29,175.08,201.34,184.29,156.65,138.22,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90792,215.41,204.64,235.34,215.41,183.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90837,197.12,187.26,215.35,197.12,167.55,147.84,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90834,133.65,126.97,146.02,133.65,113.60,100.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90832,100.65,95.62,109.96,100.65,85.55,75.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90847,134.33,127.61,146.75,134.33,114.18,100.75,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90853,35.81,34.02,39.12,35.81,30.44,26.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,90839,187.69,178.31,205.06,187.69,159.54,140.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,99213,99.96,94.96,109.20,99.96,84.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NJ,12402-99,Rest of New Jersey,99214,142.42,135.30,155.60,142.42,121.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90791,172.38,163.76,188.32,172.38,146.52,129.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90792,201.49,191.42,220.13,201.49,171.27,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90837,183.76,174.57,200.76,183.76,156.20,137.82,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90834,124.64,118.41,136.17,124.64,105.94,93.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90832,93.86,89.17,102.55,93.86,79.78,70.40,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90847,126.43,120.11,138.13,126.43,107.47,94.82,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90853,33.38,31.71,36.47,33.38,28.37,25.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,90839,174.99,166.24,191.18,174.99,148.74,131.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,99213,91.44,86.87,99.90,91.44,77.72,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NM,04212-05,Statewide,99214,130.60,124.07,142.68,130.60,111.01,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90791,191.63,182.05,209.36,191.63,162.89,143.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90792,225.95,214.65,246.85,225.95,192.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90837,205.24,194.98,224.23,205.24,174.45,153.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90834,139.22,132.26,152.10,139.22,118.34,104.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90832,104.78,99.54,114.47,104.78,89.06,78.59,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90847,139.52,132.54,152.42,139.52,118.59,104.64,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90853,37.37,35.50,40.82,37.37,31.76,28.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,90839,195.57,185.79,213.66,195.57,166.23,146.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,99213,106.19,100.88,116.01,106.19,90.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-01,Manhattan,99214,151.25,143.69,165.24,151.25,128.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90791,192.75,183.11,210.58,192.75,163.84,144.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90792,228.69,217.26,249.85,228.69,194.39,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90837,206.54,196.21,225.64,206.54,175.56,154.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90834,140.16,133.15,153.12,140.16,119.14,105.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90832,105.44,100.17,115.20,105.44,89.62,79.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90847,140.37,133.35,153.35,140.37,119.31,105.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90853,37.68,35.80,41.17,37.68,32.03,28.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,90839,196.92,187.07,215.13,196.92,167.38,147.69,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,99213,108.09,102.69,118.09,108.09,91.88,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-02,NYC Suburbs/Long Island,99214,153.99,146.29,168.23,153.99,130.89,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90791,185.40,176.13,202.55,185.40,157.59,139.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90792,216.80,205.96,236.85,216.80,184.28,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90837,198.31,188.39,216.65,198.31,168.56,148.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90834,134.46,127.74,146.90,134.46,114.29,100.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90832,101.26,96.20,110.63,101.26,86.07,75.95,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90847,135.14,128.38,147.64,135.14,114.87,101.35,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90853,36.03,34.23,39.36,36.03,30.63,27.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,90839,188.84,179.40,206.31,188.84,160.51,141.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,99213,100.63,95.60,109.94,100.63,85.54,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13202-03,Poughkeepsie/N. NYC Suburbs,99214,143.38,136.21,156.64,143.38,121.87,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90791,192.08,182.48,209.85,192.08,163.27,144.06,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90792,226.11,214.80,247.02,226.11,192.19,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90837,205.78,195.49,224.81,205.78,174.91,154.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90834,139.57,132.59,152.48,139.57,118.63,104.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90832,105.06,99.81,114.78,105.06,89.30,78.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90847,139.73,132.74,152.65,139.73,118.77,104.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90853,37.46,35.59,40.93,37.46,31.84,28.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,90839,196.06,186.26,214.20,196.06,166.65,147.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,99213,106.39,101.07,116.23,106.39,90.43,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13292-04,Queens,99214,151.49,143.92,165.51,151.49,128.77,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90791,173.13,164.47,189.14,173.13,147.16,129.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90792,199.98,189.98,218.48,199.98,169.98,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90837,184.72,175.48,201.80,184.72,157.01,138.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90834,125.17,118.91,136.75,125.17,106.39,93.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90832,94.35,89.63,103.07,94.35,80.20,70.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90847,126.54,120.21,138.24,126.54,107.56,94.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90853,33.44,31.77,36.54,33.44,28.42,25.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,90839,175.71,166.92,191.96,175.71,149.35,131.78,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,99213,90.73,86.19,99.12,90.73,77.12,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NY,13282-99,Rest of New York,99214,129.38,122.91,141.35,129.38,109.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90791,172.62,163.99,188.59,172.62,146.73,129.47,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90792,199.05,189.10,217.46,199.05,169.19,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90837,184.12,174.91,201.15,184.12,156.50,138.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90834,124.75,118.51,136.29,124.75,106.04,93.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90832,94.05,89.35,102.75,94.05,79.94,70.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90847,126.21,119.90,137.89,126.21,107.28,94.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90853,33.32,31.65,36.40,33.32,28.32,24.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,90839,175.12,166.36,191.31,175.12,148.85,131.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,99213,90.05,85.55,98.38,90.05,76.54,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,NC,11502-00,Statewide,99214,128.42,122.00,140.30,128.42,109.16,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90791,175.21,166.45,191.42,175.21,148.93,131.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90792,200.98,190.93,219.57,200.98,170.83,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90837,187.24,177.88,204.56,187.24,159.15,140.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90834,126.78,120.44,138.51,126.78,107.76,95.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90832,95.62,90.84,104.47,95.62,81.28,71.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90847,127.55,121.17,139.35,127.55,108.42,95.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90853,33.83,32.14,36.96,33.83,28.76,25.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,90839,177.98,169.08,194.44,177.98,151.28,133.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,99213,91.83,87.24,100.33,91.83,78.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,ND,03302-01,Statewide,99214,130.74,124.20,142.83,130.74,111.13,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90791,171.75,163.16,187.63,171.75,145.99,128.81,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90792,199.57,189.59,218.03,199.57,169.63,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90837,183.04,173.89,199.97,183.04,155.58,137.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90834,124.10,117.90,135.59,124.10,105.49,93.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90832,93.50,88.83,102.15,93.50,79.47,70.13,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90847,125.91,119.61,137.55,125.91,107.02,94.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90853,33.19,31.53,36.26,33.19,28.21,24.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,90839,174.21,165.50,190.33,174.21,148.08,130.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,99213,90.15,85.64,98.49,90.15,76.63,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OH,15202-00,Statewide,99214,128.71,122.27,140.61,128.71,109.40,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90791,170.65,162.12,186.44,170.65,145.05,127.99,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90792,197.07,187.22,215.30,197.07,167.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90837,181.77,172.68,198.58,181.77,154.50,136.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90834,123.19,117.03,134.58,123.19,104.71,92.39,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90832,92.85,88.21,101.44,92.85,78.92,69.64,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90847,125.11,118.85,136.68,125.11,106.34,93.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90853,32.90,31.25,35.94,32.90,27.96,24.67,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,90839,172.91,164.26,188.90,172.91,146.97,129.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,99213,88.39,83.97,96.57,88.39,75.13,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OK,04312-00,Statewide,99214,126.19,119.88,137.86,126.19,107.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90791,183.42,174.25,200.39,183.42,155.91,137.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90792,213.36,202.69,233.09,213.36,181.36,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90837,196.54,186.71,214.72,196.54,167.06,147.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90834,133.18,126.52,145.50,133.18,113.20,99.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90832,100.34,95.32,109.62,100.34,85.29,75.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90847,133.15,126.49,145.46,133.15,113.18,99.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90853,35.65,33.87,38.95,35.65,30.30,26.74,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,90839,187.05,177.70,204.35,187.05,158.99,140.29,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,99213,99.94,94.94,109.18,99.94,84.95,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-01,Portland,99214,142.17,135.06,155.32,142.17,120.84,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90791,175.81,167.02,192.07,175.81,149.44,131.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90792,203.83,193.64,222.69,203.83,173.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90837,187.88,178.49,205.26,187.88,159.70,140.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90834,127.32,120.95,139.09,127.32,108.22,95.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90832,95.95,91.15,104.82,95.95,81.56,71.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90847,128.18,121.77,140.04,128.18,108.95,96.14,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90853,34.05,32.35,37.20,34.05,28.94,25.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,90839,178.77,169.83,195.30,178.77,151.95,134.08,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,99213,93.68,89.00,102.35,93.68,79.63,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,OR,02302-99,Rest of Oregon,99214,133.47,126.80,145.82,133.47,113.45,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90791,178.72,169.78,195.25,178.72,151.91,134.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90792,209.28,198.82,228.64,209.28,177.89,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90837,191.04,181.49,208.71,191.04,162.38,143.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90834,129.55,123.07,141.53,129.55,110.12,97.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90832,97.55,92.67,106.57,97.55,82.92,73.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90847,130.46,123.94,142.53,130.46,110.89,97.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90853,34.72,32.98,37.93,34.72,29.51,26.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,90839,181.93,172.83,198.75,181.93,154.64,136.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,99213,96.78,91.94,105.73,96.78,82.26,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-01,Metropolitan Philadelphia,99214,137.97,131.07,150.73,137.97,117.27,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90791,171.41,162.84,187.27,171.41,145.70,128.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90792,199.06,189.11,217.48,199.06,169.20,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90837,182.64,173.51,199.54,182.64,155.24,136.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90834,123.83,117.64,135.29,123.83,105.26,92.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90832,93.29,88.63,101.92,93.29,79.30,69.97,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90847,125.70,119.42,137.33,125.70,106.85,94.28,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90853,33.11,31.45,36.17,33.11,28.14,24.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,90839,173.82,165.13,189.90,173.82,147.75,130.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,99213,89.76,85.27,98.06,89.76,76.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,PA,12502-99,Rest of Pennsylvania,99214,128.17,121.76,140.02,128.17,108.94,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90791,178.57,169.64,195.09,178.57,151.78,133.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90792,207.84,197.45,227.07,207.84,176.66,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90837,190.87,181.33,208.53,190.87,162.24,143.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90834,129.38,122.91,141.35,129.38,109.97,97.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90832,97.47,92.60,106.49,97.47,82.85,73.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90847,130.24,123.73,142.29,130.24,110.70,97.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90853,34.63,32.90,37.83,34.63,29.44,25.97,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,90839,181.68,172.60,198.49,181.68,154.43,136.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,99213,95.82,91.03,104.68,95.82,81.45,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,RI,14412-01,Statewide,99214,136.54,129.71,149.17,136.54,116.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90791,172.52,163.89,188.47,172.52,146.64,129.39,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90792,200.12,190.11,218.63,200.12,170.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90837,183.97,174.77,200.99,183.97,156.37,137.98,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90834,124.71,118.47,136.24,124.71,106.00,93.53,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90832,93.97,89.27,102.66,93.97,79.87,70.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90847,126.31,119.99,137.99,126.31,107.36,94.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90853,33.35,31.68,36.43,33.35,28.35,25.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,90839,175.07,166.32,191.27,175.07,148.81,131.30,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,99213,90.66,86.13,99.05,90.66,77.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SC,11202-01,Statewide,99214,129.38,122.91,141.35,129.38,109.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90791,175.21,166.45,191.42,175.21,148.93,131.41,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90792,200.95,190.90,219.54,200.95,170.81,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90837,187.23,177.87,204.55,187.23,159.15,140.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90834,126.78,120.44,138.51,126.78,107.76,95.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90832,95.62,90.84,104.47,95.62,81.28,71.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90847,127.55,121.17,139.35,127.55,108.42,95.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90853,33.83,32.14,36.96,33.83,28.76,25.37,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,90839,177.98,169.08,194.44,177.98,151.28,133.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,99213,91.82,87.23,100.31,91.82,78.05,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,SD,03402-02,Statewide,99214,130.71,124.17,142.80,130.71,111.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90791,171.72,163.13,187.60,171.72,145.96,128.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90792,197.51,187.63,215.77,197.51,167.88,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90837,183.07,173.92,200.01,183.07,155.61,137.30,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90834,124.02,117.82,135.49,124.02,105.42,93.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90832,93.51,88.83,102.15,93.51,79.48,70.13,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90847,125.62,119.34,137.24,125.62,106.78,94.22,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90853,33.10,31.45,36.17,33.10,28.14,24.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,90839,174.08,165.38,190.19,174.08,147.97,130.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,99213,88.92,84.47,97.14,88.92,75.58,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TN,10312-35,Statewide,99214,126.83,120.49,138.56,126.83,107.81,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90791,179.50,170.53,196.11,179.50,152.57,134.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90792,208.91,198.46,228.23,208.91,177.57,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90837,192.15,182.54,209.92,192.15,163.33,144.11,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90834,130.22,123.71,142.27,130.22,110.69,97.67,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90832,98.11,93.20,107.18,98.11,83.39,73.58,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90847,130.55,124.02,142.62,130.55,110.97,97.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90853,34.86,33.12,38.09,34.86,29.63,26.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,90839,182.89,173.75,199.81,182.89,155.46,137.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,99213,97.25,92.39,106.25,97.25,82.66,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-31,Austin,99214,138.43,131.51,151.24,138.43,117.67,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90791,171.70,163.11,187.58,171.70,145.95,128.77,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90792,199.18,189.22,217.60,199.18,169.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90837,182.99,173.84,199.92,182.99,155.54,137.24,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90834,124.05,117.85,135.53,124.05,105.44,93.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90832,93.47,88.80,102.12,93.47,79.45,70.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90847,125.84,119.55,137.48,125.84,106.96,94.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90853,33.17,31.51,36.24,33.17,28.19,24.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,90839,174.14,165.43,190.24,174.14,148.02,130.60,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,99213,89.90,85.41,98.22,89.90,76.42,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-20,Beaumont,99214,128.35,121.93,140.22,128.35,109.10,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90791,174.66,165.93,190.82,174.66,148.46,131.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90792,202.32,192.20,221.03,202.32,171.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90837,186.49,177.17,203.75,186.49,158.52,139.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90834,126.38,120.06,138.07,126.38,107.42,94.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90832,95.24,90.48,104.05,95.24,80.95,71.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90847,127.56,121.18,139.36,127.56,108.43,95.67,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90853,33.79,32.10,36.92,33.79,28.72,25.34,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,90839,177.43,168.56,193.84,177.43,150.82,133.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,99213,92.36,87.74,100.90,92.36,78.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-09,Brazoria,99214,131.66,125.08,143.84,131.66,111.91,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90791,175.73,166.94,191.98,175.73,149.37,131.80,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90792,203.88,193.69,222.74,203.88,173.30,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90837,187.63,178.25,204.99,187.63,159.49,140.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90834,127.17,120.81,138.93,127.17,108.09,95.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90832,95.83,91.04,104.70,95.83,81.46,71.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90847,128.35,121.93,140.22,128.35,109.10,96.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90853,34.01,32.31,37.16,34.01,28.91,25.51,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,90839,178.55,169.62,195.06,178.55,151.77,133.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,99213,93.19,88.53,101.81,93.19,79.21,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-11,Dallas,99214,132.86,126.22,145.15,132.86,112.93,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90791,175.26,166.50,191.48,175.26,148.97,131.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90792,203.29,193.13,222.10,203.29,172.80,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90837,187.08,177.73,204.39,187.08,159.02,140.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90834,126.80,120.46,138.53,126.80,107.78,95.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90832,95.55,90.77,104.39,95.55,81.22,71.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90847,128.07,121.67,139.92,128.07,108.86,96.05,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90853,33.91,32.21,37.04,33.91,28.82,25.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,90839,178.02,169.12,194.49,178.02,151.32,133.52,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,99213,92.73,88.09,101.30,92.73,78.82,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-28,Fort Worth,99214,132.23,125.62,144.46,132.23,112.40,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90791,175.11,166.35,191.30,175.11,148.84,131.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90792,203.05,192.90,221.83,203.05,172.59,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90837,187.01,177.66,204.31,187.01,158.96,140.26,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90834,126.74,120.40,138.46,126.74,107.73,95.06,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90832,95.51,90.73,104.34,95.51,81.18,71.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90847,127.84,121.45,139.67,127.84,108.66,95.88,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90853,33.89,32.20,37.03,33.89,28.81,25.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,90839,177.94,169.04,194.40,177.94,151.25,133.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,99213,92.90,88.26,101.50,92.90,78.97,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-15,Galveston,99214,132.42,125.80,144.67,132.42,112.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90791,175.38,166.61,191.60,175.38,149.07,131.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90792,205.83,195.54,224.87,205.83,174.96,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90837,187.26,177.90,204.58,187.26,159.17,140.45,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90834,127.03,120.68,138.78,127.03,107.98,95.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90832,95.63,90.85,104.48,95.63,81.29,71.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90847,128.33,121.91,140.20,128.33,109.08,96.25,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90853,34.05,32.35,37.20,34.05,28.94,25.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,90839,178.38,169.46,194.88,178.38,151.62,133.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,99213,94.62,89.89,103.37,94.62,80.43,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-18,Houston,99214,135.01,128.26,147.50,135.01,114.76,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90791,173.36,164.69,189.39,173.36,147.36,130.02,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90792,201.16,191.10,219.77,201.16,170.99,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90837,184.96,175.71,202.07,184.96,157.22,138.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90834,125.37,119.10,136.96,125.37,106.56,94.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90832,94.47,89.75,103.21,94.47,80.30,70.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90847,126.80,120.46,138.53,126.80,107.78,95.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90853,33.53,31.85,36.63,33.53,28.50,25.15,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,90839,176.01,167.21,192.29,176.01,149.61,132.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,99213,91.49,86.92,99.96,91.49,77.77,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,TX,04412-99,Rest of Texas,99214,130.51,123.98,142.58,130.51,110.93,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90791,173.16,164.50,189.18,173.16,147.19,129.87,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90792,200.88,190.84,219.47,200.88,170.75,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90837,184.74,175.50,201.83,184.74,157.03,138.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90834,125.22,118.96,136.80,125.22,106.44,93.92,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90832,94.35,89.63,103.07,94.35,80.20,70.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90847,126.68,120.35,138.40,126.68,107.68,95.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90853,33.49,31.82,36.59,33.49,28.47,25.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,90839,175.80,167.01,192.06,175.80,149.43,131.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,99213,91.27,86.71,99.72,91.27,77.58,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,UT,03502-09,Statewide,99214,130.21,123.70,142.26,130.21,110.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90791,174.79,166.05,190.96,174.79,148.57,131.09,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90792,201.31,191.24,219.93,201.31,171.11,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90837,186.71,177.37,203.98,186.71,158.70,140.03,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90834,126.47,120.15,138.17,126.47,107.50,94.85,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90832,95.35,90.58,104.17,95.35,81.05,71.51,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90847,127.42,121.05,139.21,127.42,108.31,95.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90853,33.77,32.08,36.89,33.77,28.70,25.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,90839,177.55,168.67,193.97,177.55,150.92,133.16,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,99213,91.93,87.33,100.43,91.93,78.14,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VT,14512-50,Statewide,99214,130.95,124.40,143.06,130.95,111.31,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90791,174.61,165.88,190.76,174.61,148.42,130.96,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90792,201.82,191.73,220.49,201.82,171.55,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90837,186.48,177.16,203.73,186.48,158.51,139.86,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90834,126.35,120.03,138.03,126.35,107.40,94.76,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90832,95.24,90.48,104.05,95.24,80.95,71.43,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90847,127.41,121.04,139.20,127.41,108.30,95.56,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90853,33.77,32.08,36.89,33.77,28.70,25.33,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,90839,177.39,168.52,193.80,177.39,150.78,133.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,99213,92.19,87.58,100.72,92.19,78.36,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,11302-00,Statewide,99214,131.38,124.81,143.53,131.38,111.67,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90791,189.80,180.31,207.36,189.80,161.33,142.35,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90792,221.91,210.81,242.43,221.91,188.62,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90837,203.42,193.25,222.24,203.42,172.91,152.57,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90834,137.89,131.00,150.65,137.89,117.21,103.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90832,103.85,98.66,113.46,103.85,88.27,77.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90847,137.84,130.95,150.59,137.84,117.16,103.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90853,36.95,35.10,40.37,36.95,31.41,27.71,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,90839,193.69,184.01,211.61,193.69,164.64,145.27,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,99213,104.33,99.11,113.98,104.33,88.68,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,VA,12202-01,DC + MD/VA Suburbs,99214,148.44,141.02,162.17,148.44,126.17,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90791,193.84,184.15,211.77,193.84,164.76,145.38,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90792,225.69,214.41,246.57,225.69,191.84,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90837,208.09,197.69,227.34,208.09,176.88,156.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90834,140.98,133.93,154.02,140.98,119.83,105.73,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90832,106.22,100.91,116.05,106.22,90.29,79.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90847,140.22,133.21,153.19,140.22,119.19,105.17,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90853,37.76,35.87,41.25,37.76,32.10,28.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),90839,198.05,188.15,216.37,198.05,168.34,148.54,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),99213,107.07,101.72,116.98,107.07,91.01,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-02,Seattle (King County),99214,152.13,144.52,166.20,152.13,129.31,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90791,180.85,171.81,197.58,180.85,153.72,135.64,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90792,209.67,199.19,229.07,209.67,178.22,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90837,193.49,183.82,211.39,193.49,164.47,145.12,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90834,131.10,124.54,143.22,131.10,111.43,98.32,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90832,98.80,93.86,107.94,98.80,83.98,74.10,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90847,131.57,124.99,143.74,131.57,111.83,98.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90853,35.07,33.32,38.32,35.07,29.81,26.30,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,90839,184.10,174.90,201.14,184.10,156.48,138.07,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,99213,97.11,92.25,106.09,97.11,82.54,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WA,02402-99,Rest of Washington,99214,138.25,131.34,151.04,138.25,117.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90791,170.24,161.73,185.99,170.24,144.70,127.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90792,200.07,190.07,218.58,200.07,170.06,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90837,181.19,172.13,197.95,181.19,154.01,135.89,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90834,122.97,116.82,134.34,122.97,104.52,92.23,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90832,92.56,87.93,101.12,92.56,78.68,69.42,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90847,125.35,119.08,136.94,125.35,106.55,94.01,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90853,32.96,31.31,36.01,32.96,28.02,24.72,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,90839,172.64,164.01,188.61,172.64,146.74,129.48,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,99213,90.07,85.57,98.41,90.07,76.56,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WV,11402-16,Statewide,99214,128.84,122.40,140.76,128.84,109.51,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90791,173.24,164.58,189.27,173.24,147.25,129.93,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90792,198.38,188.46,216.73,198.38,168.62,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90837,184.90,175.66,202.01,184.90,157.17,138.68,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90834,125.21,118.95,136.79,125.21,106.43,93.91,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90832,94.44,89.72,103.18,94.44,80.27,70.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90847,126.38,120.06,138.07,126.38,107.42,94.79,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90853,33.39,31.72,36.48,33.39,28.38,25.04,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,90839,175.74,166.95,191.99,175.74,149.38,131.81,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,99213,89.81,85.32,98.12,89.81,76.34,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WI,06302-00,Statewide,99214,127.95,121.55,139.78,127.95,108.76,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90791,175.51,166.73,191.74,175.51,149.18,131.63,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90792,203.35,193.18,222.16,203.35,172.85,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90837,187.54,178.16,204.88,187.54,159.41,140.66,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90834,127.08,120.73,138.84,127.08,108.02,95.31,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90832,95.77,90.98,104.63,95.77,81.40,71.83,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90847,128.00,121.60,139.84,128.00,108.80,96.00,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90853,33.98,32.28,37.12,33.98,28.88,25.49,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,90839,178.43,169.51,194.94,178.43,151.67,133.82,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,99213,93.32,88.65,101.95,93.32,79.32,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates
+2027,RVU27A,WY,03602-21,Statewide,99214,132.97,126.32,145.27,132.97,113.02,,https://onlinetherapy.me/for-therapists/medicare-non-participating-rates

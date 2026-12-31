@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onlinetherapy-me": {
+      "type": "http",
+      "url": "https://onlinetherapy.me/api/mcp/cursor"
+    }
+  }
+}

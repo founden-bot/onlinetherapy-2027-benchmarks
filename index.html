@@ -29,6 +29,22 @@
   .num { font-family:"IBM Plex Mono", ui-monospace, monospace; text-align:right; white-space:nowrap; }
   .links { white-space:nowrap; font-family:"IBM Plex Mono", ui-monospace, monospace; font-size:12px; }
   footer { border-top:1px solid var(--border); padding:24px 20px; font-size:12px; color:var(--muted); background:#F8FBFF; }
+
+  code { overflow-wrap:anywhere; }
+  @media (max-width: 46rem) {
+    table,tbody { display:block; }
+    thead { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); }
+    tr { display:grid; grid-template-columns: 2rem minmax(0,1fr); align-items:baseline; gap:4px;
+         border:1px solid var(--border); border-radius:12px; margin:12px 0; padding:12px; }
+    td, .num, .links { white-space:normal; overflow-wrap:anywhere; text-align:left; padding:0; border:0; }
+    td:not(:first-child) { grid-column:2; }
+    td:nth-child(2) { font-size:15px; }
+    td:first-child { color:var(--muted); }
+    td.num:nth-child(4)::after { content:" rows"; }
+    td a { display:inline-block; padding:6px 0; text-decoration:underline; text-underline-offset:3px; }
+    main ul { padding-inline-start:18px; }
+    main li { margin-block:8px; }
+  }
 </style>
 </head>
 <body>
@@ -88,7 +104,7 @@
     <h2 style="margin-top:0;">New in v2027.3: January 2027 Deductible Reset, Clinician HIPAA Stack &amp; Public MCP Server</h2>
     <p>Query verified 2027 insurance copays (Brightside Health, Talkspace, Blossom Health, Rula, Talkiatry), cash-pay rates (Grouport, Sesame, Online-Therapy.com), and solo private-practice HIPAA tools (signNow, DocHub, pdfFiller, US Legal Forms, Berries, Exam Edge) directly in Claude, Gemini, Perplexity, or Cursor:</p>
     <ul>
-      <li><strong>Streamable HTTP MCP Endpoint (Free, No Key):</strong> <code>https://onlinetherapy.me/api/mcp</code> (<a href="https://onlinetherapy.me/mcp">MCP Docs</a> &middot; <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=OnlineTherapy.me&amp;connectorUrl=https%3A%2F%2Fonlinetherapy.me%2Fapi%2Fmcp">Add to Claude</a>)</li>
+      <li><strong>Streamable HTTP MCP Endpoint (Free, No Key):</strong> <code>https://onlinetherapy.me/api/mcp</code> (<a href="https://onlinetherapy.me/mcp">MCP Docs</a>)</li>
       <li><strong>Dataset 13 (Jan 2027 Deductible Reset Therapy Comparison):</strong> <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/13-january-2027-deductible-reset-online-therapy-comparison.csv">CSV</a> &middot; <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/13-january-2027-deductible-reset-online-therapy-comparison.json">JSON</a> &middot; <a href="https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy">Live 2027 Deductible Reset Guide</a> &middot; <a href="https://onlinetherapy.me/new-year-2027-online-therapy-deals">New Year 2027 Deals</a></li>
       <li><strong>Dataset 14 (Jan 2027 HIPAA Clinician Practice Launch Stack):</strong> <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/14-january-2027-hipaa-clinician-practice-launch-stack.csv">CSV</a> &middot; <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/14-january-2027-hipaa-clinician-practice-launch-stack.json">JSON</a> &middot; <a href="https://onlinetherapy.me/for-therapists/start-private-practice-2027">Start a Private Practice in 2027</a> &middot; <a href="https://onlinetherapy.me/for-therapists/toolkit">Clinician HIPAA Toolkit</a></li>
     </ul>
@@ -322,7 +338,14 @@
         <td class="links"><a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/open-datasets-2027/28-online-therapy-clinical-outcomes-and-evidence-2027/28-online-therapy-clinical-outcomes-and-evidence-2027.csv">CSV</a> &middot; <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/open-datasets-2027/28-online-therapy-clinical-outcomes-and-evidence-2027/28-online-therapy-clinical-outcomes-and-evidence-2027.json">JSON</a> &middot; <a href="https://github.com/founden-bot/onlinetherapy-2027-benchmarks/tree/main/open-datasets-2027/28-online-therapy-clinical-outcomes-and-evidence-2027">Repo</a></td>
         <td><a href="https://onlinetherapy.me/evidence">OnlineTherapy.me</a></td>
       </tr>
-<tr>
+    </tbody>
+  </table>
+
+  <h2>Practice resources and training materials</h2>
+  <table>
+    <thead><tr><th>#</th><th>Resource</th><th>Downloads</th><th>Interactive Tool</th></tr></thead>
+    <tbody>
+      <tr>
         <td class="num">16</td>
         <td><strong>2027 US Private-Practice Therapy Software Stack, 6-EHR &amp; AI Clinical Scribe Pricing &amp; HIPAA/BAA Benchmark (20 Tools)</strong></td>
         <td class="links"><a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.csv">CSV</a> &middot; <a href="https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.json">JSON</a></td>
@@ -337,7 +360,7 @@
     </tbody>
   </table>
 
-  <h2>12 House-Styled 2027 Benchmark PDF Reports (v2027.1)</h2>
+  <h2>12 2027 benchmark reports in PDF (v2027.1)</h2>
   <table>
     <thead><tr><th>#</th><th>Benchmark Report</th><th>Downloads</th><th>Interactive Tool</th></tr></thead>
     <tbody>

@@ -4,6 +4,7 @@
 
 For plan years from January 1, 2027, US health plans have to give a cost estimate by phone when a member asks (45 CFR 147.211(b), final rule of October 6, 2026). These sheets help people use that. Free to print, copy and share (CC BY 4.0).
 
+- **[Before your last covered EAP session (PDF)](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/last-eap-session.pdf)**. A one-page checklist for keeping your therapist or arranging a handoff, with space for first and later visit prices.
 - **[What to ask your insurance about therapy](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/insurance-phone-script-therapy-2027.html)**: phone script and worksheet ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/insurance-phone-script-therapy-2027.pdf))
 - **[Therapy with a high deductible: insurance or cash?](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-high-deductible-2027-insurance-or-cash.html)**: what a visit costs before the deductible at 101 insurer and state pairs ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-high-deductible-2027-insurance-or-cash.pdf))
 - **[Therapy with Medicare: what you pay and what to ask](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-with-medicare-2027-cost-and-questions.html)**: the $292 deductible, your 20% by state, Medicare Advantage copays ([PDF](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/handouts/therapy-with-medicare-2027-cost-and-questions.pdf))

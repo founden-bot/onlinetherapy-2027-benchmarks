@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T07:03:18.047Z",
-  "dataset_count": 30,
-  "total_records": 2452,
+  "generated_at": "2027-01-01T19:35:00Z",
+  "dataset_count": 33,
+  "total_records": 2494,
   "datasets": [
     {
       "slug": "01-aetna-online-therapy-coverage-2027",
@@ -242,6 +242,30 @@
       "records": 136,
       "verifiedDate": "2026-12-29",
       "canonicalUrl": "https://onlinetherapy.me/for-therapists/illinois-rate-floor"
+    },
+    {
+      "slug": "33-out-of-network-therapy-superbill-deadlines-2027",
+      "title": "2027 US Out-of-Network Therapy Superbill Filing Deadlines & Claim Forms",
+      "category": "Insurance Reimbursement",
+      "records": 24,
+      "verifiedDate": "2026-12-27",
+      "canonicalUrl": "https://onlinetherapy.me/insurance/superbill"
+    },
+    {
+      "slug": "34-us-therapist-directory-costs-2027",
+      "title": "2027 US Therapist Directory Pricing & Break-Even Benchmarks (16 Directories)",
+      "category": "Clinician Practice Acquisition",
+      "records": 16,
+      "verifiedDate": "2027-01-01",
+      "canonicalUrl": "https://onlinetherapy.me/for-therapists/therapist-directories"
+    },
+    {
+      "slug": "35-after-eap-therapy-continuation-costs-2027",
+      "title": "2027 After-EAP Therapy Continuation vs. Switching Costs & Last-Session Checklist",
+      "category": "Employer Benefits & Cash Pay",
+      "records": 2,
+      "verifiedDate": "2027-01-01",
+      "canonicalUrl": "https://onlinetherapy.me/after-eap"
     }
   ]
 }

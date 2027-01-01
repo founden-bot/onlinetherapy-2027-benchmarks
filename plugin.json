@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "onlinetherapy-me",
-  "version": "1.6.0",
-  "description": "Compare 2027 US online therapy and psychiatry services, state-licensed local practices, insurance coverage (Aetna, BCBS, Cigna, UHC, Medicare, Medicaid, TRICARE), 6-month deductible vs. cash math, CMS Medicare & Medicaid CPT reimbursement rates, and clinician EHR/AI-scribe costs. Free, keyless, read-only.",
+  "version": "1.7.0",
+  "description": "Compare 2027 US online therapy and psychiatry services, out-of-network superbill filing deadlines by insurer, after-EAP stay-vs-switch costs, 16 US therapist directory prices, state-licensed local practices, insurance coverage (Aetna, BCBS, Cigna, UHC, Medicare, Medicaid, TRICARE), 6-month deductible vs. cash math, CMS Medicare & Medicaid CPT reimbursement rates, and clinician EHR/AI-scribe costs. Free, keyless, read-only (20 MCP tools).",
   "author": {
     "name": "OnlineTherapy.me (O-mega Enterprise, Inc.)",
     "email": "hello@onlinetherapy.me",
@@ -18,6 +18,9 @@
     "mental-health",
     "therapy-cost",
     "insurance-coverage",
+    "superbill",
+    "eap",
+    "therapist-directories",
     "medicare-cpt",
     "medicaid",
     "therapist-ehr",

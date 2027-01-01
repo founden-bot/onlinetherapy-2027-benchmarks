@@ -83,7 +83,7 @@ Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards
 }
 ```
 
-## New in v1.7.0 (January 1, 2027 — 20 Tools Total)
+## New in v1.7.0 (January 1, 2027 : 20 Tools Total)
 
 - `check_therapy_superbill_reimbursement`: Primary-source out-of-network therapy superbill filing deadlines, claim forms, mailing addresses, online submission steps, required CPT/ICD-10/POS 10 fields, and online services that issue superbills across 24 US insurers (`https://onlinetherapy.me/insurance/superbill`).
 - `compare_therapist_directories`: Verified Jan 1, 2027 pricing across 16 US therapist directories (Psychology Today $29.95/mo, TherapyDen Premium $45/mo or $360/yr, Zencare $59-$69/mo + $80 setup, GoodTherapy, TherapyTribe, Open Path, Zocdoc, plus Headway/Alma/Grow/Rula/SonderMind) with state-tier adjustments, group discounts, break-even sessions, and OnlineTherapy.me's free US practice listing (`https://onlinetherapy.me/list-your-practice`) and Featured Practice cards (`https://onlinetherapy.me/advertise/practices`).

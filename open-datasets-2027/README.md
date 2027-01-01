@@ -42,3 +42,6 @@ Companion to our 12 house-styled executive benchmark PDFs in [founden-bot/online
 ## License & Attribution
 
 Published under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Free to cite, mirror, and analyze with attribution to [OnlineTherapy.me](https://onlinetherapy.me).
+| 33 | [Out-of-Network Therapy Superbill Deadlines & Claim Forms (24 Insurers)](33-out-of-network-therapy-superbill-deadlines-2027/) | Insurance Reimbursement | 24 | [Guide](https://onlinetherapy.me/insurance/superbill) |
+| 34 | [US Therapist Directory Pricing & Break-Even Benchmarks (16 Directories)](34-us-therapist-directory-costs-2027/) | Clinician Practice Acquisition | 16 | [Calculator](https://onlinetherapy.me/for-therapists/therapist-directories) |
+| 35 | [After-EAP Therapy Continuation vs. Switching Costs](35-after-eap-therapy-continuation-costs-2027/) | Employer Benefits & Cash Pay | 2 | [Calculator](https://onlinetherapy.me/after-eap) |

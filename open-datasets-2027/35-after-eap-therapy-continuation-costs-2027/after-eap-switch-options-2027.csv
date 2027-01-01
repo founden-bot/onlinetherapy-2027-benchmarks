@@ -1,0 +1,3 @@
+service_key,service_name,billing_model,rate_usd,cash_states_count,session_timing_note,checked_date,cancellation_policy_url
+rula,Rula,per_session,150,51,"Rula reserves 60 minutes, including time for notes and scheduling.","Jan 1, 2027",https://onlinetherapy.me/services/rula#cancel
+brightside,Brightside Health,monthly_subscription,299,51,Brightside describes a typical therapy visit as 45 minutes. Ask how long your first visit will be.,"Jan 1, 2027",https://onlinetherapy.me/services/brightside-health#cancel

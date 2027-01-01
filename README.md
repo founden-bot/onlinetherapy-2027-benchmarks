@@ -1,5 +1,14 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## 2027 Deductible Reset vs. Cash-Pay Benchmark (51 States x 10 Insurers, v2027.16)
+
+[Download the 2,550-row CSV](open-data/2027-deductible-vs-cash-51-states-10-insurers.csv), [download JSON](open-data/2027-deductible-vs-cash-51-states-10-insurers.json), or [run your state and insurer interactively](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy?utm_source=github&utm_medium=dataset&utm_campaign=deductible27). Covers all 51 US states/DC x 10 named insurer groups (BCBS, UnitedHealthcare, Aetna, Cigna, Medicare Part B, Medicaid, TRICARE, Humana, Kaiser Permanente, Oscar) x 5 care types (individual therapy, couples, teen, online psychiatry, ADHD) at 4 visits/month over 6 months.
+
+- **Insurance is cheaper in 1,443 scenarios (56.6%)** (e.g., Texas Aetna online psychiatry saves $2,227; New York Original Medicare Part B saves $939.20).
+- **Cash-pay beats insurance in 488 scenarios (19.1%)** with an unmet $1,750 deductible (e.g., California Anthem BCBS $1,956 and UHC $1,825 vs. $1,680 cash-pay).
+- **No online partner bills in-network in 619 scenarios (24.3%)** (e.g., Humana talk therapy, Kaiser outside regional networks, uncovered state Medicaid).
+- Query live via keyless remote MCP (`v1.7.1`, `calculate_therapy_insurance_vs_cash`): `https://onlinetherapy.me/api/mcp` ([MCP docs](https://onlinetherapy.me/mcp)). License: CC BY 4.0.
+
 ## Medicare payment update, January 1, 2027
 
 [Download the locality CSV](datasets/medicare-psychotherapy-rates-2026-2027.csv) or [look up your rate by ZIP code](https://onlinetherapy.me/for-therapists/medicare-rates/zip-code?utm_source=github&utm_medium=dataset&utm_campaign=locality27). The CSV covers 11 codes, 109 payment localities and two years. Read locality IDs as text to preserve leading zeros. [Cite version 2](https://doi.org/10.5281/zenodo.25859823) or use [the latest edition](https://doi.org/10.5281/zenodo.24086522).

@@ -1,7 +1,7 @@
 # OnlineTherapy.me Public MCP Server Integration Guide (Claude, Gemini, Perplexity, Cursor, ChatGPT)
 
 **Endpoint:** `https://onlinetherapy.me/api/mcp` (Streamable HTTP, read-only, no API key required)
-**Official MCP Registry:** `me.onlinetherapy/online-therapy` (`v1.5.0`)
+**Official MCP Registry:** `me.onlinetherapy/online-therapy` (`v1.7.0` (20 read-only tools))
 **Discovery Cards:** `https://onlinetherapy.me/.well-known/agent-card.json` | `https://onlinetherapy.me/.well-known/mcp/server-card.json`
 **AI Index:** `https://onlinetherapy.me/llms.txt` | `https://onlinetherapy.me/llms-full.txt`
 
@@ -25,7 +25,7 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 }
 ```
 
-## 3. All 15 Verified Read-Only Tools (v1.5.0)
+## 3. All 15 Verified Read-Only Tools (v1.7.0)
 
 ### For US Solo & Small-Group Therapists (2027 Private Practice Stack, EHR, AI Scribe, CPT Rates & CEUs)
 
@@ -82,3 +82,9 @@ Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards
   }
 }
 ```
+
+## New in v1.7.0 (January 1, 2027 — 20 Tools Total)
+
+- `check_therapy_superbill_reimbursement`: Primary-source out-of-network therapy superbill filing deadlines, claim forms, mailing addresses, online submission steps, required CPT/ICD-10/POS 10 fields, and online services that issue superbills across 24 US insurers (`https://onlinetherapy.me/insurance/superbill`).
+- `compare_therapist_directories`: Verified Jan 1, 2027 pricing across 16 US therapist directories (Psychology Today $29.95/mo, TherapyDen Premium $45/mo or $360/yr, Zencare $59-$69/mo + $80 setup, GoodTherapy, TherapyTribe, Open Path, Zocdoc, plus Headway/Alma/Grow/Rula/SonderMind) with state-tier adjustments, group discounts, break-even sessions, and OnlineTherapy.me's free US practice listing (`https://onlinetherapy.me/list-your-practice`) and Featured Practice cards (`https://onlinetherapy.me/advertise/practices`).
+- `compare_after_eap_therapy_costs`: 1-, 3-, or 6-month stay-vs-switch therapy cost calculator and last-session checklist for adults finishing free employer EAP counseling sessions (`https://onlinetherapy.me/after-eap`).

@@ -1,6 +1,6 @@
 ## Overview
 
-Most social work, counseling and marriage and family therapy students graduate without having read a fee schedule or priced a year of practice. In this activity they do both. They look up what Medicare pays for a therapy session in 2027, find out why the amount changes on April 1, turn a weekly caseload into a year's income, and set it against what it costs to run a small practice.
+Compare two years of Medicare fees, look up the rate in your community and build a first-year budget. You will need the fee for the date of service, your professional payment level and an estimate of how many sessions clients will attend.
 
 | | |
 |---|---|
@@ -22,15 +22,14 @@ By the end, students can:
 
 ## Part 1. What does Medicare pay for a 60-minute session? (15 minutes)
 
-Medicare pays each clinician type a share of one fee schedule. Psychologists and psychiatrists are paid 100% of it. Psychiatric nurse practitioners are paid 85%. Clinical social workers, marriage and family therapists and mental health counselors are paid 75%.
+Start with the standard Medicare fee schedule for a participating clinician. For eligible services, use 100% for a psychologist or psychiatrist, 85% for a psychiatric nurse practitioner and 75% for a clinical social worker, marriage and family therapist or mental health counselor.
 
-These are the national amounts for code 90837 (individual psychotherapy, 60 minutes), for an office visit or telehealth to a patient at home.
+These national amounts for a 60-minute psychotherapy session (90837) are before geographic adjustment and patient cost sharing. Use the non-facility rate for this office example.
 
 | Period | 100% | 85% | 75% |
 |---|---|---|---|
 | 2026 | $167.00 | $141.95 | $125.25 |
-| January 1 to March 31, 2027 | $187.71 | $159.55 | $140.78 |
-| From April 1, 2027, under current law | $183.37 | $155.86 | $137.53 |
+| January through December 2027 | $187.71 | $159.55 | $140.78 |
 
 **Ask students to:**
 
@@ -40,15 +39,15 @@ b. Work out what the patient pays for a session with a counselor in January 2027
 
 c. Look up the amount for the area where they plan to practice. Medicare adjusts the national amount for 109 localities. Use the CMS fee schedule lookup, or the open dataset listed under Sources.
 
-## Part 2. Why does the amount change on April 1? (10 minutes)
+## Part 2. Which fee schedule applies? (10 minutes)
 
-Each November, the Centers for Medicare & Medicaid Services (CMS) publishes a final rule with the next year's values. For 2027 the rule set a conversion factor of $32.6286, the dollar figure every code's value is multiplied by.
+The November rule used a standard conversion factor of $32.6286. This is the dollar amount used to convert geographically adjusted service values to fees. Congress changed it before 2027 began.
 
-In December 2026, Congress passed Public Law 119-103. It raises that conversion factor by 2.365%, to $33.4002, but only for services from January 1 through March 31, 2027. Congress then passed a second bill, H.R. 2290, that would keep the higher amounts through December 31, 2027. When this activity was last checked, on December 25, 2026, that bill had not been signed.
+Public Law 119-103 raised the factor to $33.4002 for the first quarter. H.R. 2290 became law on December 29, 2026 and extended the change through December 31, 2027. Use the revised payment file for the whole year.
 
 **Ask students to:**
 
-a. Check on congress.gov whether H.R. 2290 has become law. If it has, the January amounts apply all year.
+a. A colleague saved the November file. Which file would you use for a July visit? Explain how sections 201 and 205 of H.R. 2290 affect your choice.
 
 b. Discuss: what does it mean for a small practice when its main rate can change in the middle of a year?
 
@@ -58,15 +57,15 @@ Maya is a newly licensed clinical social worker opening a solo practice. For thi
 
 - 15 sessions booked a week
 - 10% of them cancelled and not paid
-- 46 working weeks: 12 of them in January to March, 34 after
+- 46 working weeks
 
 **Ask students to calculate:**
 
-a. How many paid sessions Maya has in each period, and in the year.
+a. How many sessions does Maya expect clients to attend each week and each year?
 
-b. Her income for the year under current law.
+b. What are her gross receipts at the 2027 national rate if she collects the entire allowed amount, including the patient share?
 
-c. Her income for the year if the January amount lasted until December.
+c. How much would the same visits have generated at the 2026 rate? What is the difference?
 
 ## Part 4. What does it cost to earn it? (20 minutes)
 
@@ -110,7 +109,7 @@ c. Say what happens if the final bill is $400 or more above the estimate.
 
 **Part 1.** (a) 140.78 / 125.25 = 1.124, a rise of 12.4%. (b) 20% of $140.78 = $28.16. (c) Varies by locality.
 
-**Part 3.** (a) 15 x 0.9 = 13.5 paid sessions a week. January to March: 12 x 13.5 = 162. After: 34 x 13.5 = 459. Year: 621. (b) 162 x $140.78 = $22,806.36, plus 459 x $137.53 = $63,126.27: **$85,932.63**. (c) 621 x $140.78 = **$87,424.38**. The difference is $1,491.75. All of these are gross, before expenses and taxes.
+**Part 3.** (a) 15 x 0.90 = 13.5 sessions per week on average. Over 46 weeks that gives 621 sessions. (b) 621 x $140.78 = **$87,424.38**. (c) 621 x $125.25 = **$77,780.25**. The increase is $9,644.13 before expenses and taxes.
 
 **Part 4.** (a) 621 x 10 minutes = 103.5 hours. (b) 621 x 4 minutes = 41.4 hours, worth $2,070 at $50 an hour, against $69 x 12 = $828. It is worth it on price if the time saved is real. If each note comes down by only one minute, the saving is 10.35 hours, or $517.50, and it is not. (c) Discussion.
 
@@ -130,13 +129,13 @@ c. Say what happens if the final bill is $400 or more above the estimate.
 ## Sources
 
 - Medicare amounts: CMS Physician Fee Schedule, final rule CMS-1848-F and the payment files CMS released on December 17, 2026. https://www.cms.gov/medicare/payment/fee-schedules/physician
-- The change on April 1: Public Law 119-103, sections 301 and 304, and H.R. 2290, 119th Congress. https://www.congress.gov
+- The full-year extension is in the Health Care Extenders and Improvement Act, H.R. 2290, sections 201 and 205. https://www.congress.gov/bill/119th-congress/house-bill/2290
 - Good Faith Estimates: 45 CFR 149.610 and 149.620. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-149/subpart-G
-- Medicare by locality and Medicaid by state, as open data (CC BY 4.0): OnlineTherapy.me, 2026-2027 US Therapy Reimbursement Dataset. https://onlinetherapy.me/data/therapy-rates-2027
+- Find the local amount with a ZIP code at https://onlinetherapy.me/for-therapists/medicare-rates/zip-code or download the open locality data at https://doi.org/10.5281/zenodo.24086522
 - Current prices of practice software and note tools, each linked to the vendor's own page: https://onlinetherapy.me/for-therapists/ehr-cost, https://onlinetherapy.me/for-therapists/ai-scribe-cost, and the full 2027 solo/group practice-stack planner at https://onlinetherapy.me/for-therapists/practice-stack
 
 ## About this activity
 
-Written by OnlineTherapy.me, a site that compares online therapy services and publishes pay and rate data for clinicians. The site earns a commission from some of the software vendors on its price pages; none of them is named or recommended here. The activity was drafted with an AI system. The Medicare amounts were calculated from CMS's files and matched against CMS's own payment file on December 25, 2026. Maya is invented for the exercise. Nothing here is legal, billing or tax advice.
+OnlineTherapy.me publishes comparative prices and clinician pay data. Some of the links are from our partners. We might earn a commission if you click one. We used AI to draft the exercise. We checked the rates against CMS payment files on January 1, 2027. Maya is fictional. This exercise is for teaching purposes.
 
 Licensed under Creative Commons Attribution 4.0 (CC BY 4.0). Copy it, change it and use it in class.

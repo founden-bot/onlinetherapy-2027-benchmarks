@@ -30,9 +30,9 @@ The state does not publish the dollar amounts. These are worked out by the metho
 - It is for in-network care by Illinois clinicians.
 
 
-## When the amounts change
+## Which rates apply?
 
-They follow Medicare. Current law lowers Medicare's amounts on April 1, 2027. A bill passed by Congress (H.R. 2290) would keep the higher ones all year and was not signed when checked on December 29, 2026.
+The Medicare amounts used here apply throughout 2027. The Health Care Extenders and Improvement Act (H.R. 2290, sections 201 and 205) extended both payment provisions through December 31.
 
 ## Files
 

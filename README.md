@@ -1,5 +1,15 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## Medicare payment update, January 1, 2027
+
+[Download the locality CSV](datasets/medicare-psychotherapy-rates-2026-2027.csv) or [look up your rate by ZIP code](https://onlinetherapy.me/for-therapists/medicare-rates/zip-code?utm_source=github&utm_medium=dataset&utm_campaign=locality27). The CSV covers 11 codes, 109 payment localities and two years. Read locality IDs as text to preserve leading zeros. [Cite version 2](https://doi.org/10.5281/zenodo.25859823) or use [the latest edition](https://doi.org/10.5281/zenodo.24086522).
+
+The December 17 reissue of CMS PFREV27A changes all 1,199 rows for 2027. The 2026 rows are unchanged. Sections 201 and 205 of H.R. 2290 extend the higher amounts through December 31, 2027. The earlier April columns in benchmarks 05 and 09 and the five single-code files are retained for compatibility and left empty. Use the 2027 columns for all dates in that year.
+
+The full amounts are the standard Medicare fees before patient cost sharing, without modifiers. The 85% and 75% columns illustrate shares of the non-facility fee for eligible services. In benchmark 09, the state fee is the unweighted mean of the local 75% fees, rounded to cents. Gross receipts are that displayed fee times 24 visits times 48 weeks, rounded to dollars. The salary columns still show May 2025 BLS estimates.
+
+[Check the source files and reproduce the calculations](datasets/medicare-method.md) or [model your own visit mix](https://onlinetherapy.me/for-therapists/toolkit?utm_source=github&utm_medium=dataset&utm_campaign=locality27).
+
 ## Free printable handouts for paying for therapy in 2027
 
 For plan years from January 1, 2027, US health plans have to give a cost estimate by phone when a member asks (45 CFR 147.211(b), final rule of October 6, 2026). These sheets help people use that. Free to print, copy and share (CC BY 4.0).
@@ -121,8 +131,8 @@ Concise, verifiable 2027 online therapy visual comparison cards (8 house-styled 
 Built for US solo and small-group therapists (LCSW, LPC/LMHC, LMFT, PhD/PsyD) setting up or auditing their 2027 practice software stack, plus MSW/counseling/MFT graduate practicum instructors and clinical supervisors:
 
 - **Dataset 16 (CSV & JSON):** [`datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.csv`](datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.csv) | [`datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.json`](datasets/16-private-practice-software-stack-ehr-ai-scribe-2027.json) — Verified Dec 25, 2026 US pricing and HIPAA/BAA posture for 20 clinician tools across AI clinical scribes (**Berries**, **Scribeberry**, **Blueprint**, **Behavioral Health Notes**), 6 therapy EHRs (**Jane**, **Healthie**, **Sessions Health**, **TheraNest**, **TherapyNotes**, **SimplePractice**), bookkeeping/payroll (**FreshBooks**, **Patriot Software**, **OnPay**), and HIPAA security/email/fax/e-sign (**Tresorit**, **Hushmail for Healthcare**, **iFax**, **airSlate signNow**, **1Password**, **NordVPN**, **NordPass**).
-- **Dataset 17 (Open Teaching Activity, CC BY 4.0):** [`datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md`](datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md) — 75-minute graduate practicum & supervision activity (*What Does a Therapy Session Pay? A Fee Schedule and First-Year Budget Activity*), complete with worked example, answer key, Good Faith Estimate exercise, and Public Law 119-103 Medicare 2027 Q1 vs Apr 1+ fee schedule arithmetic.
-- **Permanent Zenodo DOI (CC BY 4.0 CSV, JSON & Word `.docx` Practicum Activity):** [`10.5281/zenodo.25639388`](https://doi.org/10.5281/zenodo.25639388)
+- **Dataset 17 (Open Teaching Activity, CC BY 4.0):** [`datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md`](datasets/17-graduate-practicum-fee-schedule-and-budget-activity-2027.md) — 75-minute graduate practicum & supervision activity (*What Does a Therapy Session Pay? A Fee Schedule and First-Year Budget Activity*), complete with worked example, answer key, Good Faith Estimate exercise, and a comparison of the 2026 and full-year 2027 fee schedules.
+- **Permanent Zenodo DOI (CC BY 4.0 CSV, JSON & Word `.docx` Practicum Activity):** [`10.5281/zenodo.25639387`](https://doi.org/10.5281/zenodo.25639387)
 - **Interactive Calculators:**
   - [2027 Private-Practice Software Stack Planner](https://onlinetherapy.me/for-therapists/practice-stack)
   - [2027 AI Clinical Scribe Cost & Break-Even Calculator](https://onlinetherapy.me/for-therapists/ai-scribe-cost)

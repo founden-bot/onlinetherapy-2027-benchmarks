@@ -34,7 +34,7 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 | `therapist_practice_stack_planner` | Full 2027 monthly & annual private-practice software stack cost, HIPAA/BAA readiness, charting hours saved, and state CEU options across AI scribes (Berries, Scribeberry, Blueprint, Behavioral Health Notes), EHRs (Jane, Healthie, or keep current), bookkeeping/payroll (FreshBooks, Patriot Software, OnPay), HIPAA security/email/fax (Tresorit, Hushmail, iFax, signNow, 1Password, NordVPN, NordPass), and 51-state CEU passes |
 | `therapist_ehr_cost_calculator` | True monthly & annual EHR costs across Jane, Healthie, TherapyNotes, Sessions Health, TheraNest, and SimplePractice by clinician count, monthly electronic claims, telehealth, and built-in AI notes |
 | `compare_therapy_note_costs` | AI clinical scribe monthly cost and break-even minutes-saved comparison across Berries, Scribeberry, Blueprint, and Behavioral Health Notes |
-| `lookup_therapy_cpt_rate` | CY 2026-2027 CMS Medicare (109 localities, reflecting Public Law 119-103 Jan 1 to Mar 31 rates and Apr 1+ current law) & 45-state Medicaid CPT 90837/90834/90791/90847 reimbursement |
+| `lookup_therapy_cpt_rate` | CY 2026-2027 CMS Medicare (109 localities, using the revised full-year 2027 schedule) & 45-state Medicaid CPT 90837/90834/90791/90847 reimbursement |
 | `therapist_license_renewal_ce_hours` | Board-cited continuing education hours owed to renew an LCSW, LPC/LMHC, LMFT, or psychologist license in all 50 states + DC |
 | `therapist_platforms_pay_and_fees` | Clinician pay rates, fees, and credentialing across telehealth platforms (Headway, Alma, Rula, Grow Therapy, SonderMind, BetterHelp, Talkspace, etc.) |
 
@@ -56,7 +56,7 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 
 - *"Build a 2027 solo private-practice software stack for a Texas LPC seeing 22 clients/week with 60 insurance claims/month, comparing Berries vs Blueprint vs Scribeberry alongside Jane EHR, FreshBooks, Hushmail, and Tresorit, including HIPAA BAA warnings."*
 - *"Compare true monthly 2027 EHR costs for a 3-clinician therapy group filing 180 claims/month across Jane, Healthie, Sessions Health, TheraNest, TherapyNotes, and SimplePractice."*
-- *"What does Medicare pay an LCSW for CPT 90837 in Manhattan, NY from January 1 to March 31, 2027 vs April 1, 2027?"*
+- *"What does Medicare pay an LCSW for CPT 90837 in Manhattan, NY in 2027 compared with 2026?"*
 
 ## 5. Companion Interactive Calculators & Open Datasets (CC BY 4.0)
 

@@ -2,7 +2,7 @@
   "profile": "tabular-data-package",
   "name": "11-medicare-2027-cpt-90834-45min-by-locality",
   "title": "2027 Medicare CPT 90834 (45-Minute Individual Psychotherapy) Rates Across All 109 US MAC Localities",
-  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90834 (45-Minute Individual Psychotherapy) across all 109 US Medicare MAC localities, including non-facility telehealth rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes. Amounts in the year_2027 columns apply January 1 to March 31, 2027 (Public Law 119-103, signed December 12, 2026). The from_april_1_2027 columns are what current law sets after that; a bill passed by Congress (H.R. 2290) would keep the higher amounts all year and was not signed when checked on December 25, 2026. The national amounts are $127.25 ($95.44 for an LCSW, LPC or LMFT) and, from April 1, $124.31 ($93.23).",
+  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90834 (45-Minute Individual Psychotherapy) across all 109 US Medicare MAC localities, including non-facility rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes. The year_2027 amounts apply for the full calendar year under H.R. 2290, sections 201 and 205. The former from_april_1_2027 fields are empty because there is no second rate. The national non-facility amount for 90834 is $127.25 before local adjustment and $95.44 at 75%. The 20% example uses the full non-facility rate after the Part B deductible, before any supplemental coverage.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -41,27 +41,27 @@
           },
           {
             "name": "year_2027_nonfacility_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "year_2027_facility_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "year_2027_lcsw_lpc_lmft_75pct_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "year_2027_patient_20pct_coinsurance_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "year_2026_nonfacility_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "yoy_change_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "yoy_change_pct",
@@ -69,15 +69,15 @@
           },
           {
             "name": "from_april_1_2027_nonfacility_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "from_april_1_2027_facility_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "from_april_1_2027_lcsw_lpc_lmft_75pct_usd",
-            "type": "string"
+            "type": "number"
           },
           {
             "name": "canonical_page",

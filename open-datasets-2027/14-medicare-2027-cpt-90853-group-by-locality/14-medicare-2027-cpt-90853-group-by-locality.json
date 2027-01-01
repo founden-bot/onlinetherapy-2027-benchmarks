@@ -2,14 +2,14 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "2027 Medicare CPT 90853 (Group Psychotherapy) Rates Across All 109 US MAC Localities",
-  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90853 (Group Psychotherapy) across all 109 US Medicare MAC localities, including non-facility telehealth rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes. Amounts in the year_2027 columns apply January 1 to March 31, 2027 (Public Law 119-103, signed December 12, 2026). The from_april_1_2027 columns are what current law sets after that; a bill passed by Congress (H.R. 2290) would keep the higher amounts all year and was not signed when checked on December 25, 2026. The national amounts are $34.07 ($25.55 for an LCSW, LPC or LMFT) and, from April 1, $33.28 ($24.96).",
+  "description": "Complete CMS Physician Fee Schedule dataset for 2027 CPT 90853 (Group Psychotherapy) across all 109 US Medicare MAC localities, including non-facility rates, facility rates, 75% LCSW/LPC/LMFT allowances, patient 20% coinsurance, and 2026-to-2027 changes. The year_2027 amounts apply for the full calendar year under H.R. 2290, sections 201 and 205. The former from_april_1_2027 fields are empty because there is no second rate. The national non-facility amount for 90853 is $34.07 before local adjustment and $25.55 at 75%. The 20% example uses the full non-facility rate after the Part B deductible, before any supplemental coverage.",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "creator": {
     "@type": "Organization",
     "name": "OnlineTherapy.me",
     "url": "https://onlinetherapy.me"
   },
-  "dateModified": "2026-12-26",
+  "dateModified": "2027-01-01",
   "url": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853",
   "recordCount": 109,
   "rows": [
@@ -26,9 +26,9 @@
       "year_2026_nonfacility_usd": 41.93,
       "yoy_change_usd": 4.17,
       "yoy_change_pct": "9.95%",
-      "from_april_1_2027_nonfacility_usd": 45.04,
-      "from_april_1_2027_facility_usd": 37.85,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 33.78,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -44,9 +44,9 @@
       "year_2026_nonfacility_usd": 29.29,
       "yoy_change_usd": 3.39,
       "yoy_change_pct": "11.57%",
-      "from_april_1_2027_nonfacility_usd": 31.35,
-      "from_april_1_2027_facility_usd": 25.32,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.51,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -62,9 +62,9 @@
       "year_2026_nonfacility_usd": 29.15,
       "yoy_change_usd": 3.28,
       "yoy_change_pct": "11.25%",
-      "from_april_1_2027_nonfacility_usd": 30.5,
-      "from_april_1_2027_facility_usd": 24.62,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 22.88,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -80,9 +80,9 @@
       "year_2026_nonfacility_usd": 30.11,
       "yoy_change_usd": 3.53,
       "yoy_change_pct": "11.72%",
-      "from_april_1_2027_nonfacility_usd": 32.45,
-      "from_april_1_2027_facility_usd": 25.85,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.34,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -98,9 +98,9 @@
       "year_2026_nonfacility_usd": 31.43,
       "yoy_change_usd": 4.01,
       "yoy_change_pct": "12.76%",
-      "from_april_1_2027_nonfacility_usd": 34.62,
-      "from_april_1_2027_facility_usd": 27.09,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.97,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -116,9 +116,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -134,9 +134,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -152,9 +152,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -170,9 +170,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -188,9 +188,9 @@
       "year_2026_nonfacility_usd": 32.61,
       "yoy_change_usd": 4.04,
       "yoy_change_pct": "12.39%",
-      "from_april_1_2027_nonfacility_usd": 35.81,
-      "from_april_1_2027_facility_usd": 27.78,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.86,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -206,9 +206,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -224,9 +224,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -242,9 +242,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -260,9 +260,9 @@
       "year_2026_nonfacility_usd": 34.08,
       "yoy_change_usd": 4.77,
       "yoy_change_pct": "14.00%",
-      "from_april_1_2027_nonfacility_usd": 37.96,
-      "from_april_1_2027_facility_usd": 28.88,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 28.47,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -278,9 +278,9 @@
       "year_2026_nonfacility_usd": 32.29,
       "yoy_change_usd": 4.22,
       "yoy_change_pct": "13.07%",
-      "from_april_1_2027_nonfacility_usd": 35.67,
-      "from_april_1_2027_facility_usd": 27.57,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.75,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -296,9 +296,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -314,9 +314,9 @@
       "year_2026_nonfacility_usd": 31.49,
       "yoy_change_usd": 4.03,
       "yoy_change_pct": "12.80%",
-      "from_april_1_2027_nonfacility_usd": 34.7,
-      "from_april_1_2027_facility_usd": 27.17,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.03,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -332,9 +332,9 @@
       "year_2026_nonfacility_usd": 32.3,
       "yoy_change_usd": 4.24,
       "yoy_change_pct": "13.13%",
-      "from_april_1_2027_nonfacility_usd": 35.7,
-      "from_april_1_2027_facility_usd": 27.67,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.78,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -350,9 +350,9 @@
       "year_2026_nonfacility_usd": 32.16,
       "yoy_change_usd": 3.95,
       "yoy_change_pct": "12.28%",
-      "from_april_1_2027_nonfacility_usd": 35.28,
-      "from_april_1_2027_facility_usd": 27.38,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.46,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -368,9 +368,9 @@
       "year_2026_nonfacility_usd": 32.42,
       "yoy_change_usd": 4.33,
       "yoy_change_pct": "13.36%",
-      "from_april_1_2027_nonfacility_usd": 35.9,
-      "from_april_1_2027_facility_usd": 27.68,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.93,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -386,9 +386,9 @@
       "year_2026_nonfacility_usd": 35.49,
       "yoy_change_usd": 4.91,
       "yoy_change_pct": "13.83%",
-      "from_april_1_2027_nonfacility_usd": 39.46,
-      "from_april_1_2027_facility_usd": 29.86,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 29.6,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -404,9 +404,9 @@
       "year_2026_nonfacility_usd": 35.48,
       "yoy_change_usd": 4.9,
       "yoy_change_pct": "13.81%",
-      "from_april_1_2027_nonfacility_usd": 39.45,
-      "from_april_1_2027_facility_usd": 29.85,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 29.59,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -422,9 +422,9 @@
       "year_2026_nonfacility_usd": 36.1,
       "yoy_change_usd": 5.25,
       "yoy_change_pct": "14.54%",
-      "from_april_1_2027_nonfacility_usd": 40.39,
-      "from_april_1_2027_facility_usd": 30.47,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 30.29,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -440,9 +440,9 @@
       "year_2026_nonfacility_usd": 36.05,
       "yoy_change_usd": 5.25,
       "yoy_change_pct": "14.56%",
-      "from_april_1_2027_nonfacility_usd": 40.35,
-      "from_april_1_2027_facility_usd": 30.43,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 30.26,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -458,9 +458,9 @@
       "year_2026_nonfacility_usd": 31.69,
       "yoy_change_usd": 4.23,
       "yoy_change_pct": "13.35%",
-      "from_april_1_2027_nonfacility_usd": 35.09,
-      "from_april_1_2027_facility_usd": 27.23,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.32,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -476,9 +476,9 @@
       "year_2026_nonfacility_usd": 32.36,
       "yoy_change_usd": 4.45,
       "yoy_change_pct": "13.75%",
-      "from_april_1_2027_nonfacility_usd": 35.96,
-      "from_april_1_2027_facility_usd": 27.59,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.97,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -494,9 +494,9 @@
       "year_2026_nonfacility_usd": 32.14,
       "yoy_change_usd": 4.16,
       "yoy_change_pct": "12.94%",
-      "from_april_1_2027_nonfacility_usd": 35.46,
-      "from_april_1_2027_facility_usd": 27.54,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.6,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -512,9 +512,9 @@
       "year_2026_nonfacility_usd": 32.66,
       "yoy_change_usd": 4.35,
       "yoy_change_pct": "13.32%",
-      "from_april_1_2027_nonfacility_usd": 36.15,
-      "from_april_1_2027_facility_usd": 27.76,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.11,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -530,9 +530,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -548,9 +548,9 @@
       "year_2026_nonfacility_usd": 34.07,
       "yoy_change_usd": 4.77,
       "yoy_change_pct": "14.00%",
-      "from_april_1_2027_nonfacility_usd": 37.94,
-      "from_april_1_2027_facility_usd": 28.86,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 28.46,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -566,9 +566,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -584,9 +584,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -602,9 +602,9 @@
       "year_2026_nonfacility_usd": 31.36,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "12.95%",
-      "from_april_1_2027_nonfacility_usd": 34.6,
-      "from_april_1_2027_facility_usd": 27.07,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -620,9 +620,9 @@
       "year_2026_nonfacility_usd": 31.08,
       "yoy_change_usd": 4.04,
       "yoy_change_pct": "13.00%",
-      "from_april_1_2027_nonfacility_usd": 34.31,
-      "from_april_1_2027_facility_usd": 26.93,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.73,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -638,9 +638,9 @@
       "year_2026_nonfacility_usd": 31.5,
       "yoy_change_usd": 3.68,
       "yoy_change_pct": "11.68%",
-      "from_april_1_2027_nonfacility_usd": 34.37,
-      "from_april_1_2027_facility_usd": 27.09,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.78,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -656,9 +656,9 @@
       "year_2026_nonfacility_usd": 33.01,
       "yoy_change_usd": 3.94,
       "yoy_change_pct": "11.94%",
-      "from_april_1_2027_nonfacility_usd": 36.1,
-      "from_april_1_2027_facility_usd": 28.12,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.08,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -674,9 +674,9 @@
       "year_2026_nonfacility_usd": 30.38,
       "yoy_change_usd": 3.46,
       "yoy_change_pct": "11.39%",
-      "from_april_1_2027_nonfacility_usd": 33.06,
-      "from_april_1_2027_facility_usd": 26.32,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.8,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -692,9 +692,9 @@
       "year_2026_nonfacility_usd": 30.76,
       "yoy_change_usd": 3.88,
       "yoy_change_pct": "12.61%",
-      "from_april_1_2027_nonfacility_usd": 33.5,
-      "from_april_1_2027_facility_usd": 26.45,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.13,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -710,9 +710,9 @@
       "year_2026_nonfacility_usd": 31.22,
       "yoy_change_usd": 3.95,
       "yoy_change_pct": "12.65%",
-      "from_april_1_2027_nonfacility_usd": 34.08,
-      "from_april_1_2027_facility_usd": 26.85,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.56,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -728,9 +728,9 @@
       "year_2026_nonfacility_usd": 30.22,
       "yoy_change_usd": 3.73,
       "yoy_change_pct": "12.34%",
-      "from_april_1_2027_nonfacility_usd": 32.64,
-      "from_april_1_2027_facility_usd": 25.99,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.48,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -746,9 +746,9 @@
       "year_2026_nonfacility_usd": 30.65,
       "yoy_change_usd": 4.03,
       "yoy_change_pct": "13.15%",
-      "from_april_1_2027_nonfacility_usd": 33.87,
-      "from_april_1_2027_facility_usd": 26.79,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.4,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -764,9 +764,9 @@
       "year_2026_nonfacility_usd": 29.63,
       "yoy_change_usd": 3.5,
       "yoy_change_pct": "11.81%",
-      "from_april_1_2027_nonfacility_usd": 31.72,
-      "from_april_1_2027_facility_usd": 25.55,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.79,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -782,9 +782,9 @@
       "year_2026_nonfacility_usd": 31.31,
       "yoy_change_usd": 3.92,
       "yoy_change_pct": "12.52%",
-      "from_april_1_2027_nonfacility_usd": 34.32,
-      "from_april_1_2027_facility_usd": 26.61,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.74,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -800,9 +800,9 @@
       "year_2026_nonfacility_usd": 29.54,
       "yoy_change_usd": 3.44,
       "yoy_change_pct": "11.65%",
-      "from_april_1_2027_nonfacility_usd": 31.46,
-      "from_april_1_2027_facility_usd": 25.19,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.6,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -818,9 +818,9 @@
       "year_2026_nonfacility_usd": 29.6,
       "yoy_change_usd": 3.59,
       "yoy_change_pct": "12.13%",
-      "from_april_1_2027_nonfacility_usd": 31.51,
-      "from_april_1_2027_facility_usd": 25.13,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.63,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -836,9 +836,9 @@
       "year_2026_nonfacility_usd": 31.02,
       "yoy_change_usd": 3.6,
       "yoy_change_pct": "11.61%",
-      "from_april_1_2027_nonfacility_usd": 33.82,
-      "from_april_1_2027_facility_usd": 27.06,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.37,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -854,9 +854,9 @@
       "year_2026_nonfacility_usd": 30.12,
       "yoy_change_usd": 3.56,
       "yoy_change_pct": "11.82%",
-      "from_april_1_2027_nonfacility_usd": 32.35,
-      "from_april_1_2027_facility_usd": 26.03,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.26,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -872,9 +872,9 @@
       "year_2026_nonfacility_usd": 31.02,
       "yoy_change_usd": 3.6,
       "yoy_change_pct": "11.61%",
-      "from_april_1_2027_nonfacility_usd": 33.82,
-      "from_april_1_2027_facility_usd": 26.93,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.37,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -890,9 +890,9 @@
       "year_2026_nonfacility_usd": 29.91,
       "yoy_change_usd": 3.52,
       "yoy_change_pct": "11.77%",
-      "from_april_1_2027_nonfacility_usd": 32.13,
-      "from_april_1_2027_facility_usd": 25.87,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.1,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -908,9 +908,9 @@
       "year_2026_nonfacility_usd": 29.66,
       "yoy_change_usd": 3.52,
       "yoy_change_pct": "11.87%",
-      "from_april_1_2027_nonfacility_usd": 31.84,
-      "from_april_1_2027_facility_usd": 25.47,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.88,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -926,9 +926,9 @@
       "year_2026_nonfacility_usd": 29.49,
       "yoy_change_usd": 3.38,
       "yoy_change_pct": "11.46%",
-      "from_april_1_2027_nonfacility_usd": 31.35,
-      "from_april_1_2027_facility_usd": 25.18,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.51,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -944,9 +944,9 @@
       "year_2026_nonfacility_usd": 29.51,
       "yoy_change_usd": 3.5,
       "yoy_change_pct": "11.86%",
-      "from_april_1_2027_nonfacility_usd": 31.4,
-      "from_april_1_2027_facility_usd": 25.23,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.55,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -962,9 +962,9 @@
       "year_2026_nonfacility_usd": 29.99,
       "yoy_change_usd": 3.58,
       "yoy_change_pct": "11.94%",
-      "from_april_1_2027_nonfacility_usd": 32.29,
-      "from_april_1_2027_facility_usd": 25.79,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.22,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -980,9 +980,9 @@
       "year_2026_nonfacility_usd": 29.5,
       "yoy_change_usd": 3.41,
       "yoy_change_pct": "11.56%",
-      "from_april_1_2027_nonfacility_usd": 31.46,
-      "from_april_1_2027_facility_usd": 25.36,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.6,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -998,9 +998,9 @@
       "year_2026_nonfacility_usd": 32.77,
       "yoy_change_usd": 4.19,
       "yoy_change_pct": "12.79%",
-      "from_april_1_2027_nonfacility_usd": 36.1,
-      "from_april_1_2027_facility_usd": 27.95,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.08,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1016,9 +1016,9 @@
       "year_2026_nonfacility_usd": 31.09,
       "yoy_change_usd": 3.71,
       "yoy_change_pct": "11.93%",
-      "from_april_1_2027_nonfacility_usd": 34,
-      "from_april_1_2027_facility_usd": 26.83,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.5,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1034,9 +1034,9 @@
       "year_2026_nonfacility_usd": 31.39,
       "yoy_change_usd": 3.73,
       "yoy_change_pct": "11.88%",
-      "from_april_1_2027_nonfacility_usd": 34.31,
-      "from_april_1_2027_facility_usd": 26.98,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.73,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1052,9 +1052,9 @@
       "year_2026_nonfacility_usd": 30.68,
       "yoy_change_usd": 3.62,
       "yoy_change_pct": "11.80%",
-      "from_april_1_2027_nonfacility_usd": 33.51,
-      "from_april_1_2027_facility_usd": 26.6,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.13,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1070,9 +1070,9 @@
       "year_2026_nonfacility_usd": 30.2,
       "yoy_change_usd": 3.43,
       "yoy_change_pct": "11.36%",
-      "from_april_1_2027_nonfacility_usd": 32.39,
-      "from_april_1_2027_facility_usd": 25.75,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.29,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1088,9 +1088,9 @@
       "year_2026_nonfacility_usd": 29.65,
       "yoy_change_usd": 3.53,
       "yoy_change_pct": "11.91%",
-      "from_april_1_2027_nonfacility_usd": 31.66,
-      "from_april_1_2027_facility_usd": 25.3,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.75,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1106,9 +1106,9 @@
       "year_2026_nonfacility_usd": 30.36,
       "yoy_change_usd": 3.35,
       "yoy_change_pct": "11.03%",
-      "from_april_1_2027_nonfacility_usd": 32.75,
-      "from_april_1_2027_facility_usd": 26.28,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.56,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1124,9 +1124,9 @@
       "year_2026_nonfacility_usd": 29.77,
       "yoy_change_usd": 3.44,
       "yoy_change_pct": "11.56%",
-      "from_april_1_2027_nonfacility_usd": 31.82,
-      "from_april_1_2027_facility_usd": 25.56,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.87,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1142,9 +1142,9 @@
       "year_2026_nonfacility_usd": 30.38,
       "yoy_change_usd": 3.79,
       "yoy_change_pct": "12.48%",
-      "from_april_1_2027_nonfacility_usd": 33.36,
-      "from_april_1_2027_facility_usd": 26.28,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.02,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1155,14 +1155,14 @@
       "cpt_code": "90853",
       "year_2027_nonfacility_usd": 33.33,
       "year_2027_facility_usd": 26.81,
-      "year_2027_lcsw_lpc_lmft_75pct_usd": 25,
+      "year_2027_lcsw_lpc_lmft_75pct_usd": 25.0,
       "year_2027_patient_20pct_coinsurance_usd": 6.67,
       "year_2026_nonfacility_usd": 29.92,
       "yoy_change_usd": 3.41,
       "yoy_change_pct": "11.40%",
-      "from_april_1_2027_nonfacility_usd": 32.08,
-      "from_april_1_2027_facility_usd": 25.71,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.06,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1178,9 +1178,9 @@
       "year_2026_nonfacility_usd": 30.03,
       "yoy_change_usd": 3.54,
       "yoy_change_pct": "11.79%",
-      "from_april_1_2027_nonfacility_usd": 32.27,
-      "from_april_1_2027_facility_usd": 25.75,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.2,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1196,9 +1196,9 @@
       "year_2026_nonfacility_usd": 29.33,
       "yoy_change_usd": 3.34,
       "yoy_change_pct": "11.39%",
-      "from_april_1_2027_nonfacility_usd": 30.8,
-      "from_april_1_2027_facility_usd": 24.86,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.1,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1214,9 +1214,9 @@
       "year_2026_nonfacility_usd": 29.24,
       "yoy_change_usd": 3.37,
       "yoy_change_pct": "11.53%",
-      "from_april_1_2027_nonfacility_usd": 30.67,
-      "from_april_1_2027_facility_usd": 24.72,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1232,9 +1232,9 @@
       "year_2026_nonfacility_usd": 30.39,
       "yoy_change_usd": 3.68,
       "yoy_change_pct": "12.11%",
-      "from_april_1_2027_nonfacility_usd": 32.56,
-      "from_april_1_2027_facility_usd": 25.7,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.42,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1250,9 +1250,9 @@
       "year_2026_nonfacility_usd": 29.76,
       "yoy_change_usd": 3.56,
       "yoy_change_pct": "11.96%",
-      "from_april_1_2027_nonfacility_usd": 32.14,
-      "from_april_1_2027_facility_usd": 25.7,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.11,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1268,9 +1268,9 @@
       "year_2026_nonfacility_usd": 30.2,
       "yoy_change_usd": 3.63,
       "yoy_change_pct": "12.02%",
-      "from_april_1_2027_nonfacility_usd": 32.48,
-      "from_april_1_2027_facility_usd": 25.63,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.36,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1286,9 +1286,9 @@
       "year_2026_nonfacility_usd": 29.6,
       "yoy_change_usd": 3.55,
       "yoy_change_pct": "11.99%",
-      "from_april_1_2027_nonfacility_usd": 31.61,
-      "from_april_1_2027_facility_usd": 25.24,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.71,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1304,9 +1304,9 @@
       "year_2026_nonfacility_usd": 30.67,
       "yoy_change_usd": 3.85,
       "yoy_change_pct": "12.55%",
-      "from_april_1_2027_nonfacility_usd": 33.6,
-      "from_april_1_2027_facility_usd": 26.42,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.2,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1322,9 +1322,9 @@
       "year_2026_nonfacility_usd": 33.06,
       "yoy_change_usd": 4.01,
       "yoy_change_pct": "12.13%",
-      "from_april_1_2027_nonfacility_usd": 36.22,
-      "from_april_1_2027_facility_usd": 28.36,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.17,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1340,9 +1340,9 @@
       "year_2026_nonfacility_usd": 32.03,
       "yoy_change_usd": 3.78,
       "yoy_change_pct": "11.80%",
-      "from_april_1_2027_nonfacility_usd": 34.98,
-      "from_april_1_2027_facility_usd": 27.59,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.24,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1358,9 +1358,9 @@
       "year_2026_nonfacility_usd": 29.82,
       "yoy_change_usd": 3.56,
       "yoy_change_pct": "11.94%",
-      "from_april_1_2027_nonfacility_usd": 32.17,
-      "from_april_1_2027_facility_usd": 25.83,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.13,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1370,15 +1370,15 @@
       "counties": "All counties",
       "cpt_code": "90853",
       "year_2027_nonfacility_usd": 34.03,
-      "year_2027_facility_usd": 27,
+      "year_2027_facility_usd": 27.0,
       "year_2027_lcsw_lpc_lmft_75pct_usd": 25.52,
       "year_2027_patient_20pct_coinsurance_usd": 6.81,
       "year_2026_nonfacility_usd": 30.35,
       "yoy_change_usd": 3.68,
       "yoy_change_pct": "12.13%",
-      "from_april_1_2027_nonfacility_usd": 32.74,
-      "from_april_1_2027_facility_usd": 25.88,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.56,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1394,9 +1394,9 @@
       "year_2026_nonfacility_usd": 33.27,
       "yoy_change_usd": 4.1,
       "yoy_change_pct": "12.32%",
-      "from_april_1_2027_nonfacility_usd": 36.51,
-      "from_april_1_2027_facility_usd": 28.58,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.38,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1412,9 +1412,9 @@
       "year_2026_nonfacility_usd": 33.57,
       "yoy_change_usd": 4.11,
       "yoy_change_pct": "12.24%",
-      "from_april_1_2027_nonfacility_usd": 36.81,
-      "from_april_1_2027_facility_usd": 28.73,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.61,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1430,9 +1430,9 @@
       "year_2026_nonfacility_usd": 32.2,
       "yoy_change_usd": 3.83,
       "yoy_change_pct": "11.89%",
-      "from_april_1_2027_nonfacility_usd": 35.2,
-      "from_april_1_2027_facility_usd": 27.76,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.4,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1448,9 +1448,9 @@
       "year_2026_nonfacility_usd": 33.37,
       "yoy_change_usd": 4.09,
       "yoy_change_pct": "12.26%",
-      "from_april_1_2027_nonfacility_usd": 36.59,
-      "from_april_1_2027_facility_usd": 28.58,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.44,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1466,9 +1466,9 @@
       "year_2026_nonfacility_usd": 29.91,
       "yoy_change_usd": 3.53,
       "yoy_change_pct": "11.80%",
-      "from_april_1_2027_nonfacility_usd": 32.46,
-      "from_april_1_2027_facility_usd": 25.95,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.35,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1484,9 +1484,9 @@
       "year_2026_nonfacility_usd": 29.73,
       "yoy_change_usd": 3.46,
       "yoy_change_pct": "11.64%",
-      "from_april_1_2027_nonfacility_usd": 31.97,
-      "from_april_1_2027_facility_usd": 25.69,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.98,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1502,9 +1502,9 @@
       "year_2026_nonfacility_usd": 29.5,
       "yoy_change_usd": 3.4,
       "yoy_change_pct": "11.53%",
-      "from_april_1_2027_nonfacility_usd": 31.34,
-      "from_april_1_2027_facility_usd": 25.21,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.51,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1520,9 +1520,9 @@
       "year_2026_nonfacility_usd": 31.52,
       "yoy_change_usd": 4.13,
       "yoy_change_pct": "13.10%",
-      "from_april_1_2027_nonfacility_usd": 34.83,
-      "from_april_1_2027_facility_usd": 27.16,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 26.12,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1538,9 +1538,9 @@
       "year_2026_nonfacility_usd": 30.26,
       "yoy_change_usd": 3.79,
       "yoy_change_pct": "12.52%",
-      "from_april_1_2027_nonfacility_usd": 32.85,
-      "from_april_1_2027_facility_usd": 25.96,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.64,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1556,9 +1556,9 @@
       "year_2026_nonfacility_usd": 31.18,
       "yoy_change_usd": 3.54,
       "yoy_change_pct": "11.35%",
-      "from_april_1_2027_nonfacility_usd": 33.92,
-      "from_april_1_2027_facility_usd": 26.87,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.44,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1574,9 +1574,9 @@
       "year_2026_nonfacility_usd": 29.75,
       "yoy_change_usd": 3.36,
       "yoy_change_pct": "11.29%",
-      "from_april_1_2027_nonfacility_usd": 31.89,
-      "from_april_1_2027_facility_usd": 25.66,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.92,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1592,9 +1592,9 @@
       "year_2026_nonfacility_usd": 30.47,
       "yoy_change_usd": 3.75,
       "yoy_change_pct": "12.31%",
-      "from_april_1_2027_nonfacility_usd": 33.43,
-      "from_april_1_2027_facility_usd": 26.47,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.07,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1610,9 +1610,9 @@
       "year_2026_nonfacility_usd": 31.04,
       "yoy_change_usd": 3.59,
       "yoy_change_pct": "11.57%",
-      "from_april_1_2027_nonfacility_usd": 33.83,
-      "from_april_1_2027_facility_usd": 26.79,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.37,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1628,9 +1628,9 @@
       "year_2026_nonfacility_usd": 29.76,
       "yoy_change_usd": 3.59,
       "yoy_change_pct": "12.06%",
-      "from_april_1_2027_nonfacility_usd": 31.96,
-      "from_april_1_2027_facility_usd": 25.56,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.97,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1646,9 +1646,9 @@
       "year_2026_nonfacility_usd": 30.17,
       "yoy_change_usd": 3.66,
       "yoy_change_pct": "12.13%",
-      "from_april_1_2027_nonfacility_usd": 32.57,
-      "from_april_1_2027_facility_usd": 25.72,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.43,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1664,9 +1664,9 @@
       "year_2026_nonfacility_usd": 29.54,
       "yoy_change_usd": 3.56,
       "yoy_change_pct": "12.05%",
-      "from_april_1_2027_nonfacility_usd": 31.58,
-      "from_april_1_2027_facility_usd": 25.27,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.69,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1682,9 +1682,9 @@
       "year_2026_nonfacility_usd": 30.85,
       "yoy_change_usd": 4.01,
       "yoy_change_pct": "13.00%",
-      "from_april_1_2027_nonfacility_usd": 34.06,
-      "from_april_1_2027_facility_usd": 26.73,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.55,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1700,9 +1700,9 @@
       "year_2026_nonfacility_usd": 29.68,
       "yoy_change_usd": 3.49,
       "yoy_change_pct": "11.76%",
-      "from_april_1_2027_nonfacility_usd": 31.9,
-      "from_april_1_2027_facility_usd": 25.62,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.93,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1718,9 +1718,9 @@
       "year_2026_nonfacility_usd": 30.43,
       "yoy_change_usd": 3.36,
       "yoy_change_pct": "11.04%",
-      "from_april_1_2027_nonfacility_usd": 33.01,
-      "from_april_1_2027_facility_usd": 26.32,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.76,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1736,9 +1736,9 @@
       "year_2026_nonfacility_usd": 30.52,
       "yoy_change_usd": 3.49,
       "yoy_change_pct": "11.44%",
-      "from_april_1_2027_nonfacility_usd": 33.23,
-      "from_april_1_2027_facility_usd": 26.48,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.92,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1754,9 +1754,9 @@
       "year_2026_nonfacility_usd": 30.45,
       "yoy_change_usd": 3.46,
       "yoy_change_pct": "11.36%",
-      "from_april_1_2027_nonfacility_usd": 33.13,
-      "from_april_1_2027_facility_usd": 26.45,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.85,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1772,9 +1772,9 @@
       "year_2026_nonfacility_usd": 30.46,
       "yoy_change_usd": 3.43,
       "yoy_change_pct": "11.26%",
-      "from_april_1_2027_nonfacility_usd": 33.11,
-      "from_april_1_2027_facility_usd": 26.36,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.83,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1790,9 +1790,9 @@
       "year_2026_nonfacility_usd": 30.65,
       "yoy_change_usd": 3.4,
       "yoy_change_pct": "11.09%",
-      "from_april_1_2027_nonfacility_usd": 33.27,
-      "from_april_1_2027_facility_usd": 26.53,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.95,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1808,9 +1808,9 @@
       "year_2026_nonfacility_usd": 29.97,
       "yoy_change_usd": 3.56,
       "yoy_change_pct": "11.88%",
-      "from_april_1_2027_nonfacility_usd": 32.34,
-      "from_april_1_2027_facility_usd": 25.82,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.26,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1826,9 +1826,9 @@
       "year_2026_nonfacility_usd": 29.9,
       "yoy_change_usd": 3.59,
       "yoy_change_pct": "12.01%",
-      "from_april_1_2027_nonfacility_usd": 32.05,
-      "from_april_1_2027_facility_usd": 25.55,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.04,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1844,9 +1844,9 @@
       "year_2026_nonfacility_usd": 30.17,
       "yoy_change_usd": 3.6,
       "yoy_change_pct": "11.93%",
-      "from_april_1_2027_nonfacility_usd": 32.92,
-      "from_april_1_2027_facility_usd": 26.19,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.69,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1862,9 +1862,9 @@
       "year_2026_nonfacility_usd": 30.47,
       "yoy_change_usd": 3.75,
       "yoy_change_pct": "12.31%",
-      "from_april_1_2027_nonfacility_usd": 33.43,
-      "from_april_1_2027_facility_usd": 26.47,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.07,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1880,9 +1880,9 @@
       "year_2026_nonfacility_usd": 30.15,
       "yoy_change_usd": 3.62,
       "yoy_change_pct": "12.01%",
-      "from_april_1_2027_nonfacility_usd": 32.47,
-      "from_april_1_2027_facility_usd": 25.7,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.35,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1898,9 +1898,9 @@
       "year_2026_nonfacility_usd": 33.2,
       "yoy_change_usd": 4.56,
       "yoy_change_pct": "13.73%",
-      "from_april_1_2027_nonfacility_usd": 36.89,
-      "from_april_1_2027_facility_usd": 28.43,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 27.67,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1916,9 +1916,9 @@
       "year_2026_nonfacility_usd": 31.01,
       "yoy_change_usd": 4.06,
       "yoy_change_pct": "13.09%",
-      "from_april_1_2027_nonfacility_usd": 34.26,
-      "from_april_1_2027_facility_usd": 26.96,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 25.7,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1934,9 +1934,9 @@
       "year_2026_nonfacility_usd": 29.84,
       "yoy_change_usd": 3.55,
       "yoy_change_pct": "11.90%",
-      "from_april_1_2027_nonfacility_usd": 32.3,
-      "from_april_1_2027_facility_usd": 25.74,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.23,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1952,9 +1952,9 @@
       "year_2026_nonfacility_usd": 29.53,
       "yoy_change_usd": 3.43,
       "yoy_change_pct": "11.62%",
-      "from_april_1_2027_nonfacility_usd": 31.31,
-      "from_april_1_2027_facility_usd": 25.31,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 23.48,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     },
     {
@@ -1970,9 +1970,9 @@
       "year_2026_nonfacility_usd": 30.31,
       "yoy_change_usd": 3.67,
       "yoy_change_pct": "12.11%",
-      "from_april_1_2027_nonfacility_usd": 32.81,
-      "from_april_1_2027_facility_usd": 25.96,
-      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": 24.61,
+      "from_april_1_2027_nonfacility_usd": null,
+      "from_april_1_2027_facility_usd": null,
+      "from_april_1_2027_lcsw_lpc_lmft_75pct_usd": null,
       "canonical_page": "https://onlinetherapy.me/for-therapists/medicare-rates/code/90853"
     }
   ]

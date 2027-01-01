@@ -1,6 +1,6 @@
 {
   "dataset": "2027 US Private-Practice Therapy Software Stack, 6-EHR & AI Clinical Scribe Pricing Benchmark",
-  "version": "v2027.6",
+  "version": "v2027.6.1",
   "verified_date": "2026-12-25",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "publisher": "OnlineTherapy.me (O-mega Enterprise, Inc.)",
@@ -19,14 +19,20 @@
     ]
   },
   "medicare_2027_update": {
-    "law": "Public Law 119-103 (signed December 12, 2026)",
+    "checked": "2027-01-01",
+    "law": "H.R. 2290, sections 201 and 205, signed December 29, 2026",
+    "source": "CMS PFREV27A, December 17 reissue. Standard non-QP non-facility national amounts.",
+    "period": "2027-01-01/2027-12-31",
+    "conversion_factor": 33.4002,
+    "cpt_90837_2027_full": 187.71,
+    "cpt_90837_2027_75pct_lcsw_lmft_lpc": 140.78,
+    "pending_bill": null,
     "jan_1_to_mar_31_2027_cf": 33.4002,
-    "from_apr_1_2027_cf_current_law": 32.6286,
+    "from_apr_1_2027_cf_current_law": 33.4002,
     "cpt_90837_q1_2027_full": 187.71,
     "cpt_90837_q1_2027_75pct_lcsw_lmft_lpc": 140.78,
-    "cpt_90837_apr1_2027_full": 183.37,
-    "cpt_90837_apr1_2027_75pct_lcsw_lmft_lpc": 137.53,
-    "pending_bill": "H.R. 2290 (119th Congress, would extend Q1 rate through Dec 31, 2027; unsigned as of 2026-12-25)"
+    "cpt_90837_apr1_2027_full": 187.71,
+    "cpt_90837_apr1_2027_75pct_lcsw_lmft_lpc": 140.78
   },
   "tools": [
     {

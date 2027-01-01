@@ -1,0 +1,48 @@
+{
+  "dataset": "2027 After-EAP Therapy Continuation vs. Switching Costs & Last-Session Checklist",
+  "license": "CC BY 4.0",
+  "canonical_url": "https://onlinetherapy.me/after-eap",
+  "printable_pdf_url": "https://onlinetherapy.me/forms/last-eap-session.pdf",
+  "mcp_endpoint": "https://onlinetherapy.me/api/mcp",
+  "mcp_tool": "compare_after_eap_therapy_costs",
+  "checklist": [
+    {
+      "ask": "Ask your employee assistance program (EAP)",
+      "questions": "Which visit is my last free one? Is the limit per issue or per year? When does it reset? Can I get more visits? What happens to bookings and the card on file?"
+    },
+    {
+      "ask": "Ask your therapist",
+      "questions": "Can we continue here or at your practice? Can you see me in my state, and when? What name and provider number will you bill under? What is your cash rate?"
+    },
+    {
+      "ask": "Ask your health plan",
+      "questions": "Is this therapist in network for video visits under that billing name? Do I need approval or a referral? What are the first and later allowed rates, remaining deductible, my share after that and the out-of-pocket limit left?"
+    },
+    {
+      "ask": "If you need to change therapists",
+      "questions": "Who can see me next, and when? Can we arrange a handoff with my permission? Is there an intake fee? How long is a visit? When does the plan renew, and how do I cancel?"
+    }
+  ],
+  "verified_cash_switch_options": [
+    {
+      "service_key": "rula",
+      "service_name": "Rula",
+      "billing_model": "per_session",
+      "rate_usd": 150,
+      "cash_states_count": 51,
+      "session_timing_note": "Rula reserves 60 minutes, including time for notes and scheduling.",
+      "checked_date": "Jan 1, 2027",
+      "cancellation_policy_url": "https://onlinetherapy.me/services/rula#cancel"
+    },
+    {
+      "service_key": "brightside",
+      "service_name": "Brightside Health",
+      "billing_model": "monthly_subscription",
+      "rate_usd": 299,
+      "cash_states_count": 51,
+      "session_timing_note": "Brightside describes a typical therapy visit as 45 minutes. Ask how long your first visit will be.",
+      "checked_date": "Jan 1, 2027",
+      "cancellation_policy_url": "https://onlinetherapy.me/services/brightside-health#cancel"
+    }
+  ]
+}

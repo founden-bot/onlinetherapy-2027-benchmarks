@@ -1,0 +1,13 @@
+metric,value_usd,effective_year,authority_source,notes,verified_date
+IRS Health FSA Salary-Reduction Limit,3500,2027,IRS Rev. Proc. 2026-35,Available in full from Day 1 of 2027 plan year; max carryover into 2028 is $700,2027-01-02
+IRS HSA Self-Only Annual Contribution Limit,4500,2027,IRS Rev. Proc. 2026-24,High-deductible health plan (HDHP) self-only coverage,2027-01-02
+IRS HSA Family Annual Contribution Limit,9000,2027,IRS Rev. Proc. 2026-24,High-deductible health plan (HDHP) family coverage,2027-01-02
+IRS 2026 Health FSA Carryover into 2027,680,2026->2027,IRS Newsroom / Pub. 969,Max unused 2026 FSA carryover where employer allows carryover,2026-10-30
+CMS Medicare Part B Annual Deductible,292,2027,CMS CY 2027 Medicare PFS,2027 Part B deductible before 20% coinsurance applies,2027-01-02
+CMS Medicare 2027 Psych Eval MD/DO (CPT 90792),204.74,2027,CMS CY 2027 Medicare PFS,National non-facility payment benchmark,2027-01-02
+CMS Medicare 2027 Psych Eval NP/PA (CPT 90792),174.03,2027,CMS CY 2027 Medicare PFS,85% non-physician practitioner rate,2027-01-02
+CMS Medicare 2027 Med Follow-up MD/DO (CPT 99214),134.27,2027,CMS CY 2027 Medicare PFS,Moderate complexity established patient visit,2027-01-02
+Commercial Pre-Deductible Psych Eval Median (CPT 90792 MD),206,2027,OnlineTherapy.me 2027 Commercial Payer Benchmark,Range $187-$307,2027-01-02
+Commercial Pre-Deductible Psych Follow-up Median (CPT 99214 MD),128,2027,OnlineTherapy.me 2027 Commercial Payer Benchmark,Range $120-$200,2027-01-02
+Commercial Pre-Deductible 6-Month Psychiatry Median (MD),592,2027,OnlineTherapy.me 2027 Commercial Payer Benchmark,Initial eval + 3 follow-ups before deductible is met,2027-01-02
+Commercial Pre-Deductible 6-Month Psychiatry Median (NP),503,2027,OnlineTherapy.me 2027 Commercial Payer Benchmark,Initial eval + 3 follow-ups before deductible is met,2027-01-02

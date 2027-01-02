@@ -28,3 +28,6 @@
 - Therapist Directory ROI 2027 CSV (18 tiers): https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/therapist-directory-roi-2027.csv
 - Cash-Pay Psychiatry Providers 2027 CSV (9 providers): https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/open-data/cash-pay-psychiatry-providers-2027.csv
 - Permanent CERN Zenodo DOI (CC BY 4.0): https://doi.org/10.5281/zenodo.25892260
+
+- [2027 Online Therapy Cost & Deductible vs. Cash-Pay Calculator (Unlocked, 51 States)](https://onlinetherapy.me/therapy-cost-calculator): 4-route interactive calculator comparing in-network deductibles, cash-pay online therapy & psychiatry, PPO superbills, and 2027 IRS HSA/FSA limits ($3,500 FSA, $4,500/$9,000 HSA).
+- [2027 Calculator Scenarios Guide (Markdown)](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/guides/2027-therapy-deductible-vs-cash-calculator-scenarios.md): Pre-filled 2027 calculator links by care type (individual, couples, psychiatry, ADHD, teen) and top states.

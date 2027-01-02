@@ -1,0 +1,305 @@
+{
+  "dataset": "2027 US Cash-Pay Couples, Anxiety & ADHD Therapy Switchers",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "source_page": "https://onlinetherapy.me/switch-to-cash-pay-therapy",
+  "mcp_tool": "compare_cash_pay_therapy_switchers",
+  "verified_at": "2027-01-02",
+  "tracks": [
+    {
+      "id": "couples",
+      "title": "Cash-pay couples therapy & relationship programs",
+      "summary": "Most health plans exclude pure marriage counseling (Z63.0) unless sessions treat one partner's diagnosed condition under CPT 90847, and private couples rates routinely hit $175 to $250 per visit.",
+      "guide_url": "https://onlinetherapy.me/online-couples-therapy",
+      "options": [
+        {
+          "service": "Online-Therapy.com",
+          "kind": "therapy",
+          "price_text": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+          "estimated_monthly_usd": 240,
+          "hsa_fsa": true,
+          "prescribes": false,
+          "offer": "20% off the first month · No code needed",
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/online-therapy-com"
+        },
+        {
+          "service": "Talkspace",
+          "kind": "therapy",
+          "price_text": "$69/wk",
+          "estimated_monthly_usd": 276,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/talkspace"
+        },
+        {
+          "service": "Grouport",
+          "kind": "therapy",
+          "price_text": "$35/week ($140/month), averaging $23-$32 per session",
+          "estimated_monthly_usd": 140,
+          "hsa_fsa": true,
+          "prescribes": false,
+          "offer": "$40 off the first month · Code 40OFF",
+          "promo_code": "40OFF",
+          "page": "https://onlinetherapy.me/services/grouport"
+        },
+        {
+          "service": "Sesame",
+          "kind": "therapy",
+          "price_text": "See pricing",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": "20% off a first visit with email signup",
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/sesame"
+        },
+        {
+          "service": "Rula",
+          "kind": "therapy",
+          "price_text": "$150/session",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/rula"
+        },
+        {
+          "service": "OurRitual",
+          "kind": "relationship-program",
+          "price_text": "From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA.",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": false,
+          "prescribes": false,
+          "offer": "20% off your first 4 weeks on any plan",
+          "promo_code": "OTME20",
+          "page": "https://onlinetherapy.me/guides/ourritual-review"
+        },
+        {
+          "service": "Relationship Hero",
+          "kind": "relationship-program",
+          "price_text": "Free to create an account and review coach options before purchasing; pricing varies by coach and support type.",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": false,
+          "prescribes": false,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/online-couples-therapy"
+        }
+      ]
+    },
+    {
+      "id": "anxiety",
+      "title": "Cash-pay anxiety therapy & CBT plans after a deductible reset",
+      "summary": "On a high-deductible plan in January 2027, an in-network therapy hour can jump from a $20 copay in December to $120 to $200 out of pocket until the new deductible is met.",
+      "guide_url": "https://onlinetherapy.me/online-anxiety-treatment",
+      "options": [
+        {
+          "service": "Online-Therapy.com",
+          "kind": "therapy",
+          "price_text": "$60/wk ($48/wk for the first month with its 20% discount), billed monthly",
+          "estimated_monthly_usd": 240,
+          "hsa_fsa": true,
+          "prescribes": false,
+          "offer": "20% off the first month · No code needed",
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/online-therapy-com"
+        },
+        {
+          "service": "Talkspace",
+          "kind": "therapy",
+          "price_text": "$69/wk",
+          "estimated_monthly_usd": 276,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/talkspace"
+        },
+        {
+          "service": "Grouport",
+          "kind": "therapy",
+          "price_text": "$35/week ($140/month), averaging $23-$32 per session",
+          "estimated_monthly_usd": 140,
+          "hsa_fsa": true,
+          "prescribes": false,
+          "offer": "$40 off the first month · Code 40OFF",
+          "promo_code": "40OFF",
+          "page": "https://onlinetherapy.me/services/grouport"
+        },
+        {
+          "service": "Skyler Health",
+          "kind": "therapy",
+          "price_text": "$135 per hour",
+          "estimated_monthly_usd": 135,
+          "hsa_fsa": false,
+          "prescribes": true,
+          "offer": "10% off your first self-pay session · Code WC4TYR",
+          "promo_code": "WC4TYR",
+          "page": "https://onlinetherapy.me/services/skyler-health"
+        },
+        {
+          "service": "BetterHelp",
+          "kind": "therapy",
+          "price_text": "$70 to $100/week",
+          "estimated_monthly_usd": 280,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/betterhelp"
+        },
+        {
+          "service": "Rula",
+          "kind": "therapy",
+          "price_text": "$150/session",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/rula"
+        }
+      ]
+    },
+    {
+      "id": "adhd",
+      "title": "Cash-pay online ADHD evaluations, therapy & medication follow-ups",
+      "summary": "Adults switching away from waitlisted, disrupted, or out-of-network ADHD clinics need predictable evaluation pricing, clear prescribing rules, and fast state-licensed follow-ups.",
+      "guide_url": "https://onlinetherapy.me/online-adhd-treatment",
+      "options": [
+        {
+          "service": "Blossom Health",
+          "kind": "therapy",
+          "price_text": "See pricing",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": false,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/blossom-health"
+        },
+        {
+          "service": "Rula",
+          "kind": "therapy",
+          "price_text": "$150/session",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/rula"
+        },
+        {
+          "service": "Brightside Health",
+          "kind": "therapy",
+          "price_text": "$299/mo",
+          "estimated_monthly_usd": 299,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/brightside-health"
+        },
+        {
+          "service": "Talkspace",
+          "kind": "therapy",
+          "price_text": "$69/wk",
+          "estimated_monthly_usd": 276,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": null,
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/talkspace"
+        },
+        {
+          "service": "Sesame",
+          "kind": "therapy",
+          "price_text": "See pricing",
+          "estimated_monthly_usd": null,
+          "hsa_fsa": true,
+          "prescribes": true,
+          "offer": "20% off a first visit with email signup",
+          "promo_code": null,
+          "page": "https://onlinetherapy.me/services/sesame"
+        }
+      ]
+    }
+  ],
+  "switch_guides": [
+    {
+      "clinic": "BetterHelp",
+      "summary": "Ask for a new therapist in your account settings, under \"my therapist\". You can do it at any time and it costs nothing extra.",
+      "steps_count": 5,
+      "page": "https://onlinetherapy.me/switch-therapists/betterhelp"
+    },
+    {
+      "clinic": "Talkspace",
+      "summary": "Click Account, then Change provider, and pick someone from your new matches. It costs nothing extra, but live sessions you already booked are canceled.",
+      "steps_count": 6,
+      "page": "https://onlinetherapy.me/switch-therapists/talkspace"
+    },
+    {
+      "clinic": "Rula",
+      "summary": "Open Sessions in the patient portal, choose Find a new provider, then Replace provider, and book with someone else. Sessions with the old one are canceled once you have booked.",
+      "steps_count": 6,
+      "page": "https://onlinetherapy.me/switch-therapists/rula"
+    },
+    {
+      "clinic": "Grow Therapy",
+      "summary": "Look for someone new in the Grow Therapy marketplace, or call (929) 502-2635 and ask for a rematch. Cancel the sessions booked with your old provider yourself: Grow Therapy does not do it for you.",
+      "steps_count": 4,
+      "page": "https://onlinetherapy.me/switch-therapists/grow-therapy"
+    },
+    {
+      "clinic": "Headway",
+      "summary": "Search for someone else on Headway and book. There is no contract with the first therapist, and your insurance details stay on file.",
+      "steps_count": 3,
+      "page": "https://onlinetherapy.me/switch-therapists/headway"
+    },
+    {
+      "clinic": "Alma",
+      "summary": "Tell your therapist that you want to stop, then look for someone new in Alma's directory. The client portal has no button to end with a therapist.",
+      "steps_count": 3,
+      "page": "https://onlinetherapy.me/switch-therapists/alma"
+    },
+    {
+      "clinic": "Brightside Health",
+      "summary": "Open Account Settings, go to Care Team and click \"Switch provider/therapist\". If you do not see it, write to Member Support from your account.",
+      "steps_count": 4,
+      "page": "https://onlinetherapy.me/switch-therapists/brightside-health"
+    },
+    {
+      "clinic": "Cerebral",
+      "summary": "Log in, click your therapist's profile and find a new one from there. You can do it at any time, for any reason.",
+      "steps_count": 3,
+      "page": "https://onlinetherapy.me/switch-therapists/cerebral"
+    },
+    {
+      "clinic": "Talkiatry",
+      "summary": "Call 833-351-8255 or email hello@talkiatry.com, and Talkiatry matches you with someone else.",
+      "steps_count": 3,
+      "page": "https://onlinetherapy.me/switch-therapists/talkiatry"
+    },
+    {
+      "clinic": "SonderMind",
+      "summary": "Go to Care in the client portal, archive your current provider, and browse the directory or ask for a rematch. You can do it at any time.",
+      "steps_count": 4,
+      "page": "https://onlinetherapy.me/switch-therapists/sondermind"
+    },
+    {
+      "clinic": "Octave",
+      "summary": "Go to Care Team in the client portal and select Change Therapist, or ask your Care Navigator in the chat to find someone for you.",
+      "steps_count": 4,
+      "page": "https://onlinetherapy.me/switch-therapists/octave"
+    },
+    {
+      "clinic": "Two Chairs",
+      "summary": "Email support@twochairs.com and ask for a new match. Two Chairs suggests telling your therapist first and giving it two more sessions, and says you may have to wait.",
+      "steps_count": 3,
+      "page": "https://onlinetherapy.me/switch-therapists/two-chairs"
+    }
+  ]
+}

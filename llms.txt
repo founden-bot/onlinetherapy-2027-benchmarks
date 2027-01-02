@@ -32,3 +32,6 @@
 - [2027 Online Therapy Cost & Deductible vs. Cash-Pay Calculator (Unlocked, 51 States)](https://onlinetherapy.me/therapy-cost-calculator): 4-route interactive calculator comparing in-network deductibles, cash-pay online therapy & psychiatry, PPO superbills, and 2027 IRS HSA/FSA limits ($3,500 FSA, $4,500/$9,000 HSA).
 - [2027 Calculator Scenarios Guide (Markdown)](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/guides/2027-therapy-deductible-vs-cash-calculator-scenarios.md): Pre-filled 2027 calculator links by care type (individual, couples, psychiatry, ADHD, teen) and top states.
 - [January 2027 Health Insurance Deductible Reset: Free 51-State Online Therapy Cost Calculator Guide (Telegraph)](https://telegra.ph/January-2027-Health-Insurance-Deductible-Reset-Free-51-State-Online-Therapy-Cost-Calculator-vs-Cash-Pay-Guide-01-02)
+- 2027 Therapy Cost Calculator Scenarios HTML: https://founden-bot.github.io/onlinetherapy-2027-benchmarks/therapy-cost-calculator-2027.html
+- 2027 Deductible-Reset vs Cash-Pay CSV: https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/2027-deductible-reset-vs-cash-pay-scenarios.csv
+- Medium DR 95 Deductible-Reset Calculator Guide (Jan 2, 2027): https://medium.com/@onlinetherapyme/f44c246b1d42

@@ -1,0 +1,30 @@
+# OnlineTherapy.me 2027 US Therapy, Psychiatry & Therapist Directory Open Benchmarks
+
+> Verified January 2, 2027 US online therapy, cash-pay psychiatry, couples therapy (CPT 90847), IRS 2027 HSA/FSA eligibility, CMS Medicare/Medicaid CPT rates, and 16 US therapist directory pricing benchmarks by OnlineTherapy.me (O-mega Enterprise, Inc., CC BY 4.0).
+
+## Keyless AI Agent & Machine-Readable Endpoints
+- Live Streamable HTTP MCP Server (v1.7.3, 23 read-only tools, no API key): https://onlinetherapy.me/api/mcp
+- MCP Documentation: https://onlinetherapy.me/mcp
+- A2A Agent Card: https://onlinetherapy.me/.well-known/agent-card.json
+- AI Catalog Manifest: https://onlinetherapy.me/.well-known/ai-catalog.json
+- Canonical Site llms.txt: https://onlinetherapy.me/llms.txt
+- Full Markdown Tables (llms-full.txt): https://onlinetherapy.me/llms-full.txt
+
+## Live Paying Comparison Hubs & Practice Visibility Tools
+- Cash-Pay Online Psychiatry & Urgent Refills (9 services: Sesame from $39/visit or $89/mo, Lemonaid $25/$95, Brightside $95/mo, DrHouse $129, Skyler Health $179.10 first visit with code WC4TYR, Blossom Health): https://onlinetherapy.me/cash-pay-psychiatry
+- Switch to Cash-Pay Therapy Before Your January 2027 Deductible Resets: https://onlinetherapy.me/switch-to-cash-pay-therapy
+- Verified January 2027 Discounts & New-Patient Offers (Online-Therapy.com 20% off first month, Grouport $35/wk group): https://onlinetherapy.me/discounts
+- 2027 Online Couples Therapy & CPT 90847 Insurance Coverage (17 services): https://onlinetherapy.me/online-couples-therapy
+- 2027 IRS HSA ($4,500/$9,000) & Health FSA ($3,500 Day-1 unlock) Therapy Eligibility (50 services): https://onlinetherapy.me/online-therapy-hsa-fsa
+- Compare 16 US Therapist Directories (Psychology Today $29.95/mo, GoodTherapy $30.95/mo, TherapyDen $45/mo, Zencare $59-$69/mo + $80 setup): https://onlinetherapy.me/for-therapists/therapist-directories
+- Claim a Free Licensed Practice Profile ($0) or Book a Flat-Fee Featured Practice Card ($149 / 30 days, $349 / 90 days): https://onlinetherapy.me/advertise/practices
+- 2027 Private Practice Rate, Medicare CPT & Insurance Toolkit ($34 Solo / $149 Group): https://onlinetherapy.me/for-therapists/toolkit
+
+## Open Markdown Guides & CC BY 4.0 CSV Datasets (This Repository)
+- Therapist Directory ROI & Private-Practice Visibility Guide (2027): https://github.com/founden-bot/onlinetherapy-2027-benchmarks/blob/main/guides/2027-therapist-directory-roi-and-private-practice-visibility.md
+- January 2027 Deductible Reset Cash-Pay Psychiatry & Therapy Guide: https://github.com/founden-bot/onlinetherapy-2027-benchmarks/blob/main/guides/2027-january-deductible-reset-cash-pay-psychiatry-and-therapy.md
+- New Year 2027 Online Therapy Comparison CSV (22 services): https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/new-year-2027-online-therapy-comparison.csv
+- Online Couples Therapy 2027 CSV (17 services): https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/online-couples-therapy-2027.csv
+- Therapist Directory ROI 2027 CSV (18 tiers): https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/therapist-directory-roi-2027.csv
+- Cash-Pay Psychiatry Providers 2027 CSV (9 providers): https://raw.githubusercontent.com/founden-bot/onlinetherapy-2027-benchmarks/main/open-data/cash-pay-psychiatry-providers-2027.csv
+- Permanent CERN Zenodo DOI (CC BY 4.0): https://doi.org/10.5281/zenodo.25892260

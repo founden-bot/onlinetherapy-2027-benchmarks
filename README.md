@@ -1,5 +1,12 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## January 2, 2027 Unlocked 51-State Online Therapy Cost Calculator & Deductible Reset Guide (v2027.22, CC BY 4.0)
+
+- **Free Unlocked 51-State 2027 Cost Calculator (No Login):** [Individual Therapy Calculator](https://onlinetherapy.me/therapy-cost-calculator) | [Couples Therapy (`?care=couples`)](https://onlinetherapy.me/therapy-cost-calculator?care=couples) | [Online Psychiatry (`?care=psychiatry`)](https://onlinetherapy.me/therapy-cost-calculator?care=psychiatry) | [HTML Benchmark](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/therapy-cost-calculator-2027.html) | [Scenario CSV](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/datasets/2027-deductible-reset-vs-cash-pay-scenarios.csv) | [Release v2027.22](https://github.com/founden-bot/onlinetherapy-2027-benchmarks/releases/tag/v2027.22)
+- **Verified 2027 IRS & CMS Rules Built Into Every Scenario:** 2027 IRS Health FSA limit `$3,500` (`$700` carryover, Rev. Proc. 2026-35), 2027 IRS HSA limits `$4,500` self-only / `$9,000` family (Rev. Proc. 2026-24; HDHP min deductible `$1,750` self / `$3,500` family), `$292` Medicare Part B deductible, and CMS CPT 90837 `+12.4%` (`$187.71`).
+- **Agent Skill & Discovery Surfaces:** [SKILL.md (submitted to mcp.directory)](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/SKILL.md) | [Are.na Research Channel (DR 80)](https://www.are.na/onlinetherapy-editorial/2027-us-online-therapy-cost-calculator-deductible-reset-benchmarks) | [Medium DR 95 Calculator Guide](https://medium.com/@onlinetherapyme/why-your-health-insurance-deductible-reset-makes-cash-pay-online-therapy-cheaper-in-january-2027-f44c246b1d42) | [Quora Deductible Q&A](https://www.quora.com/How-can-we-determine-the-number-of-therapy-sessions-covered-by-our-insurance-before-reaching-the-deductible-when-seeing-a-new-therapist/answer/OnlineTherapy-Editorial) | [Telegraph DR 89 Psychiatry, ADHD & Couples Guide](https://telegra.ph/2027-Online-Psychiatry-Adult-ADHD--Couples-Therapy-Cost-Calculator-Guide-IRS-45009000-HSA--3500-FSA-01-02) | [PeerPush Listing](https://peerpush.com/p/onlinetherapyme-cost-calculator-45d1c65c)
+
+
 ## January 2, 2027 Consumer Cash-Pay, Psychiatry & IRS HSA/FSA Benchmarks (v2027.18, CC BY 4.0)
 
 ## New Year 2027 Therapy-Resolution, Couples & Therapist Directory ROI Benchmarks (v2027.19, Jan 2, 2027)

@@ -1,7 +1,7 @@
 # OnlineTherapy.me Public MCP Server Integration Guide (Claude, Gemini, Perplexity, Cursor, ChatGPT)
 
 **Endpoint:** `https://onlinetherapy.me/api/mcp` (Streamable HTTP, read-only, no API key required)
-**Official MCP Registry:** `me.onlinetherapy/online-therapy` (`v1.7.0` (20 read-only tools))
+**Official MCP Registry:** `me.onlinetherapy/online-therapy` (`v1.7.3` (23 read-only tools))
 **Discovery Cards:** `https://onlinetherapy.me/.well-known/agent-card.json` | `https://onlinetherapy.me/.well-known/mcp/server-card.json`
 **AI Index:** `https://onlinetherapy.me/llms.txt` | `https://onlinetherapy.me/llms-full.txt`
 
@@ -25,7 +25,7 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 }
 ```
 
-## 3. All 15 Verified Read-Only Tools (v1.7.0)
+## 3. All 23 Verified Read-Only Tools (v1.7.3)
 
 ### For US Solo & Small-Group Therapists (2027 Private Practice Stack, EHR, AI Scribe, CPT Rates & CEUs)
 
@@ -38,11 +38,11 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 | `therapist_license_renewal_ce_hours` | Board-cited continuing education hours owed to renew an LCSW, LPC/LMHC, LMFT, or psychologist license in all 50 states + DC |
 | `therapist_platforms_pay_and_fees` | Clinician pay rates, fees, and credentialing across telehealth platforms (Headway, Alma, Rula, Grow Therapy, SonderMind, BetterHelp, Talkspace, etc.) |
 
-### For Patients & Care Navigators (151 Verified US Online Therapy & Psychiatry Services)
+### For Patients & Care Navigators (154 Verified US Online Therapy & Psychiatry Services)
 
 | Tool | What It Queries |
 |---|---|
-| `search_online_therapy_services` | Filter 151 US therapy & psychiatry services by insurance plan, self-pay price, prescribing, age group, or specialty |
+| `search_online_therapy_services` | Filter 154 US therapy & psychiatry services by insurance plan, self-pay price, prescribing, age group, or specialty |
 | `get_online_therapy_service` | Complete sourced pricing, insurance plans, prescribing rules, and states for one platform |
 | `compare_online_therapy_services` | Side-by-side comparison of 2 to 4 platforms |
 | `check_online_therapy_insurance_coverage` | Plan-by-plan acceptance for Aetna, BCBS, Cigna, UnitedHealthcare, Humana, Kaiser, Oscar, TRICARE, Medicare, Medicaid |
@@ -69,7 +69,7 @@ claude mcp add --transport http onlinetherapy https://onlinetherapy.me/api/mcp
 
 ### New Tool (v2027.7): `get_2027_cost_cards_and_qa`
 
-Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards (with 1200x630 landscape and 1000x1500 vertical PNG URLs) plus 16 cited New Year 2027 patient Q&A evidence items covering insured copays vs. self-pay rates, January 2027 deductible resets, HSA/FSA card acceptance (25 of 47 services that mention it), online psychiatry costs, couples therapy (CPT 90847), cheapest verified cash therapy, CY 2027 Medicare Part B & Medicaid, and major insurer networks.
+Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards (with 1200x630 landscape and 1000x1500 vertical PNG URLs) plus 16 cited New Year 2027 patient Q&A evidence items covering insured copays vs. self-pay rates, January 2027 deductible resets, HSA/FSA card acceptance (27 of 50 services that mention it; 2027 IRS $3,500 FSA / $4,500-$9,000 HSA limits), online psychiatry costs, couples therapy (CPT 90847), cheapest verified cash therapy, CY 2027 Medicare Part B & Medicaid, and major insurer networks.
 
 ```json
 {
@@ -88,3 +88,9 @@ Returns OnlineTherapy.me's 8 house-styled 2027 Real-Cost Visual Comparison Cards
 - `check_therapy_superbill_reimbursement`: Primary-source out-of-network therapy superbill filing deadlines, claim forms, mailing addresses, online submission steps, required CPT/ICD-10/POS 10 fields, and online services that issue superbills across 24 US insurers (`https://onlinetherapy.me/insurance/superbill`).
 - `compare_therapist_directories`: Verified Jan 1, 2027 pricing across 16 US therapist directories (Psychology Today $29.95/mo, TherapyDen Premium $45/mo or $360/yr, Zencare $59-$69/mo + $80 setup, GoodTherapy, TherapyTribe, Open Path, Zocdoc, plus Headway/Alma/Grow/Rula/SonderMind) with state-tier adjustments, group discounts, break-even sessions, and OnlineTherapy.me's free US practice listing (`https://onlinetherapy.me/list-your-practice`) and Featured Practice cards (`https://onlinetherapy.me/advertise/practices`).
 - `compare_after_eap_therapy_costs`: 1-, 3-, or 6-month stay-vs-switch therapy cost calculator and last-session checklist for adults finishing free employer EAP counseling sessions (`https://onlinetherapy.me/after-eap`).
+
+## New in v1.7.1 - v1.7.3 (January 2, 2027 : 23 Tools Total)
+
+- `compare_cash_pay_psychiatry_and_refills`: Verified Jan 2, 2027 cash-pay online psychiatry & urgent medication refill comparison (Lemonaid Health $25 first month / $95/mo, Sesame from $39/visit or $89/mo Rx plan, Brightside Health $95/mo, DrHouse $129/visit, Skyler Health $199/hr or $179.10 with WC4TYR, Rula $225/$175, Talkspace $299/$175, Blossom Health, Talkiatry) against pre-deductible commercial CPT 90792 ($206 median) / CPT 99214 ($128 median) rates, CY 2027 Medicare Part B ($292 deductible), 51-state pharmacist emergency refill statutes (40 everyday states), and 30-day cash mail-order generic prices (`https://onlinetherapy.me/cash-pay-psychiatry`).
+- `check_therapy_hsa_fsa_eligibility` & `compare_cash_pay_therapy_switchers`: Official 2027 IRS Rev. Proc. 2026-24 ($4,500 self-only / $9,000 family HSA) and Rev. Proc. 2026-35 ($3,500 Health FSA, Day 1 availability under Pub. 969) rules + 50-service card vs. receipt breakdown (`https://onlinetherapy.me/online-therapy-hsa-fsa`) and cash-pay switchers (`https://onlinetherapy.me/switch-to-cash-pay-therapy`).
+- `calculate_therapy_insurance_vs_cash`: Upgraded 51-state x 10-insurer x 5-care-type (2,550 scenarios) January 2027 deductible-reset vs. cash-pay comparison (`https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy`).

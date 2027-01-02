@@ -1,5 +1,14 @@
 # 2027 US Online Therapy Cost, Insurance Coverage & Clinician Reimbursement Benchmarks
 
+## January 2, 2027 Consumer Cash-Pay, Psychiatry & IRS HSA/FSA Benchmarks (v2027.18, CC BY 4.0)
+
+- **51-State Deductible Reset vs. Cash-Pay Breakdown (HTML + 2,550-row CSV):** [View full 51-state table](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/deductible-reset-vs-cash-pay-2027.html) | [Download CSV](open-data/2027-deductible-vs-cash-51-states-10-insurers.csv) | [Live Matcher](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-deductible) | [Kaggle Mirror](https://www.kaggle.com/datasets/onlinetherapyme/2027-us-therapy-deductible-vs-cash-pay-by-state)
+- **2027 Cash-Pay Online Psychiatry & Urgent Medication Refills (HTML + 3 CSVs + JSON):** [View full comparison](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/cash-pay-psychiatry-2027.html) | [Providers CSV](open-data/cash-pay-psychiatry-providers-2027.csv) | [51-State CPT 90792/99214 & Emergency Refill Laws CSV](open-data/state-psychiatry-pre-deductible-and-refill-laws-2027.csv) | [Cash Mail-Order Generics CSV](open-data/cash-mail-order-mental-health-generics-2027.csv) | [Live Hub](https://onlinetherapy.me/cash-pay-psychiatry?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-psychiatry) | [Kaggle Mirror](https://www.kaggle.com/datasets/onlinetherapyme/2027-us-cash-pay-online-psychiatry-and-refill-cost)
+- **2027 IRS HSA ($4,500 self-only / $9,000 family) & Health FSA ($3,500 limit, Day 1 availability) Therapy Guide:** [View 50-service eligibility table](https://founden-bot.github.io/onlinetherapy-2027-benchmarks/hsa-fsa-online-therapy-2027.html) | [Download CSV](open-data/hsa-fsa-online-therapy-eligibility-2027.csv) | [Live Guide](https://onlinetherapy.me/online-therapy-hsa-fsa?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-hsa-fsa) | [Cash-Pay Switchers](https://onlinetherapy.me/switch-to-cash-pay-therapy?utm_source=github&utm_medium=dataset&utm_campaign=jan2027-switch)
+- **Permanent CERN Zenodo DOI (`v2027.18`, 8 files, CC BY 4.0):** [https://doi.org/10.5281/zenodo.25887345](https://doi.org/10.5281/zenodo.25887345) (Concept DOI: `10.5281/zenodo.25887344` | Record: https://zenodo.org/records/25887345)
+- **Release v2027.18 Direct CSV Assets:** https://github.com/founden-bot/onlinetherapy-2027-benchmarks/releases/tag/v2027.18
+- **Keyless Public MCP Server (`v1.7.3`, 23 read-only tools):** `https://onlinetherapy.me/api/mcp` ([MCP Guide](./MCP-INTEGRATION.md) | [Docs](https://onlinetherapy.me/mcp))
+
 ## 2027 Deductible Reset vs. Cash-Pay Benchmark (51 States x 10 Insurers, v2027.16)
 
 [Download the 2,550-row CSV](open-data/2027-deductible-vs-cash-51-states-10-insurers.csv), [download JSON](open-data/2027-deductible-vs-cash-51-states-10-insurers.json), or [run your state and insurer interactively](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy?utm_source=github&utm_medium=dataset&utm_campaign=deductible27). Covers all 51 US states/DC x 10 named insurer groups (BCBS, UnitedHealthcare, Aetna, Cigna, Medicare Part B, Medicaid, TRICARE, Humana, Kaiser Permanente, Oscar) x 5 care types (individual therapy, couples, teen, online psychiatry, ADHD) at 4 visits/month over 6 months.
@@ -7,7 +16,7 @@
 - **Insurance is cheaper in 1,443 scenarios (56.6%)** (e.g., Texas Aetna online psychiatry saves $2,227; New York Original Medicare Part B saves $939.20).
 - **Cash-pay beats insurance in 488 scenarios (19.1%)** with an unmet $1,750 deductible (e.g., California Anthem BCBS $1,956 and UHC $1,825 vs. $1,680 cash-pay).
 - **No online partner bills in-network in 619 scenarios (24.3%)** (e.g., Humana talk therapy, Kaiser outside regional networks, uncovered state Medicaid).
-- Query live via keyless remote MCP (`v1.7.1`, `calculate_therapy_insurance_vs_cash`): `https://onlinetherapy.me/api/mcp` ([MCP docs](https://onlinetherapy.me/mcp)). License: CC BY 4.0.
+- Query live via keyless remote MCP (`v1.7.3`, 23 read-only tools including `calculate_therapy_insurance_vs_cash` and `compare_cash_pay_psychiatry_and_refills`): `https://onlinetherapy.me/api/mcp` ([MCP docs](https://onlinetherapy.me/mcp)). License: CC BY 4.0.
 
 ## Medicare payment update, January 1, 2027
 
@@ -71,7 +80,7 @@ Every figure is verified directly against provider-published pricing and insuran
 ## Peak January 2027 Consumer Entry Guides (Deductible Reset, HSA/FSA, Campus & Cash-Pay)
 
 - [January 2027 Insurance Deductible Reset & Pre-Deductible Math](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy): In-network contracted session rates ($105-$181/hr) before the deductible vs. post-deductible copays ($0-$36) and Original Medicare Part B ($292 deductible, ~$28.16 after met).
-- [2027 HSA & FSA Online Therapy Card Directory (47 Services)](https://onlinetherapy.me/online-therapy-hsa-fsa): 25 of 47 services let you pay with the HSA/FSA card itself, 3 by itemized receipt only, and 100% of 2027 health FSA elections unlock January 1 (IRS Pub. 969).
+- [2027 HSA & FSA Online Therapy Card Directory (50 Services)](https://onlinetherapy.me/online-therapy-hsa-fsa): 27 of 50 services let you pay with the HSA/FSA card itself, 3 by itemized receipt only, and 100% of 2027 health FSA elections unlock January 1 (IRS Pub. 969).
 - [Affordable Online Therapy Without Insurance (2027)](https://onlinetherapy.me/affordable-online-therapy): 150 services compared across insurance, self-pay (7 of 31 cash session-price services at or under $100/session, floor $40, median $150), 17 sliding-scale programs, and free routes.
 - [Online Therapy for College Students & Young Adults (2027)](https://onlinetherapy.me/online-therapy-for-college-students): Campus-paid teletherapy, staying on a parent's health plan until age 26, and verified student/cash rates.
 - [2027 Online Couples Therapy (CPT 90847 Insurance vs. Cash)](https://onlinetherapy.me/online-couples-therapy): 9 of 16 services that see couples take insurance; it generally pays only for a diagnosed condition.
@@ -81,12 +90,12 @@ Every figure is verified directly against provider-published pricing and insuran
 Machine-readable discovery for AI assistants (Claude, Perplexity, Gemini, ChatGPT) and researchers:
 - Compact index (`llms.txt`): https://onlinetherapy.me/llms.txt
 - Complete Markdown tables (`llms-full.txt`): https://onlinetherapy.me/llms-full.txt
-- Streamable HTTP MCP server (16 read-only tools, no API key): https://onlinetherapy.me/api/mcp (`/.well-known/mcp/server-card.json` and `/.well-known/agent.json`)
+- Streamable HTTP MCP server (23 read-only tools, no API key): https://onlinetherapy.me/api/mcp (`/.well-known/mcp/server-card.json` and `/.well-known/agent.json`)
 
 Core Dec 2026 - Jan 2027 consumer benchmark pages (every price, copay, and IRS/CMS rule cited to primary pages):
 - [Online Therapy Discounts & New-Patient Offers (2027)](https://onlinetherapy.me/discounts): Verified introductory offers directly from services' own pages (including 20% off first month at Online-Therapy.com and 20% off first visit at Sesame), free trials, and financial aid.
 - [Online Therapy Cost Before Your Deductible Is Met (January 2027)](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy): Verbatim pre-deductible statements per service, 2027 Medicare Part B visit-by-visit math, and 2027 IRS HDHP telehealth rules.
-- [Online Therapy With HSA or FSA (Dec 31 Deadline & Jan 1 2027 Reset)](https://onlinetherapy.me/online-therapy-hsa-fsa): 25 of 47 services that let you pay with the HSA/FSA card itself vs. reimbursement receipts, IRS Publication 502/969 rules, $680 FSA carryover, and Jan 1 fresh FSA allocations.
+- [Online Therapy With HSA or FSA (Dec 31 Deadline & Jan 1 2027 Reset)](https://onlinetherapy.me/online-therapy-hsa-fsa): 27 of 50 services that let you pay with the HSA/FSA card itself vs. reimbursement receipts, IRS Publication 502/969 rules, $680 FSA carryover, and Jan 1 fresh FSA allocations.
 - [Online Couples Therapy & Marriage Counseling (2027)](https://onlinetherapy.me/online-couples-therapy): 16 dedicated two-partner online couples services compared by cash price, CPT 90847 insurance coverage ([couples insurance guide](https://onlinetherapy.me/insurance/couples-therapy)), and structured non-therapy relationship coaching alternatives.
 - [Best Online Therapy Services (2026-2027)](https://onlinetherapy.me/best-online-therapy) and [Full Price Comparison](https://onlinetherapy.me/prices): Rule-based rankings by insurance acceptance, lowest cash session cost, psychiatry/medication management, Medicare, couples, and teens.
 
@@ -97,7 +106,7 @@ Concise, verifiable 2027 online therapy visual comparison cards (8 house-styled 
 - **Web Visual Hub:** https://onlinetherapy.me/2027-cost-cards
 - **Structured JSON Evidence Pack:** [`cost-cards-2027/evidence-pack.json`](cost-cards-2027/evidence-pack.json) | Live: https://onlinetherapy.me/2027-cost-cards/evidence-pack.json
 - **Structured Markdown Evidence Pack:** [`cost-cards-2027/evidence-pack.md`](cost-cards-2027/evidence-pack.md) | Live: https://onlinetherapy.me/2027-cost-cards/evidence-pack.md
-- **MCP Server (`get_2027_cost_cards_and_qa`):** 16 read-only tools at https://onlinetherapy.me/api/mcp
+- **MCP Server (`get_2027_cost_cards_and_qa`):** 23 read-only tools at https://onlinetherapy.me/api/mcp
 
 ### Visual Comparison Cards (2027 Real-Cost Data)
 
@@ -105,7 +114,7 @@ Concise, verifiable 2027 online therapy visual comparison cards (8 house-styled 
 | --- | --- | --- | --- |
 | **2027 Online Therapy: Insured Copay vs. Self-Pay Real Cost** | Once a deductible is met, published insured copays range from $0 to $36 per session, compared to a $150 median self-pay session rate ($40 to $275). | [`insured-vs-self-pay-2027-card.png`](cost-cards-2027/insured-vs-self-pay-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/insured-vs-self-pay-2027) |
 | **January 2027 Deductible Reset: Pre-Deductible vs. Cash Math** | Before your 2027 deductible is met, an in-network therapy hour typically costs $105 to $181 (your insurer's contracted rate), while Original Medicare Part B starts with a $292 deductible. | [`january-deductible-reset-2027-card.png`](cost-cards-2027/january-deductible-reset-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/january-deductible-reset-2027) |
-| **HSA & FSA Online Therapy Cards (Dec 31 Deadline & Jan 1 Reset)** | 25 of 47 services let you pay with the HSA or FSA card itself, 3 take a receipt only, and your full 2027 FSA election is usable from January 1. | [`hsa-fsa-therapy-2027-card.png`](cost-cards-2027/hsa-fsa-therapy-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027) |
+| **HSA & FSA Online Therapy Cards (Dec 31 Deadline & Jan 1 Reset)** | 27 of 50 services let you pay with the HSA or FSA card itself, 3 take a receipt only, and your full 2027 FSA election is usable from January 1. | [`hsa-fsa-therapy-2027-card.png`](cost-cards-2027/hsa-fsa-therapy-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/hsa-fsa-therapy-2027) |
 | **2027 Online Psychiatrist Cost: Initial Eval vs. Follow-Up** | Self-pay online psychiatric evaluations carry a $240 median first-visit cost and $159 follow-up median, while in-network visits report $22 to $87. | [`online-psychiatry-cost-2027-card.png`](cost-cards-2027/online-psychiatry-cost-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/online-psychiatry-cost-2027) |
 | **2027 Online Couples Therapy: Insurance (CPT 90847) vs. Cash** | 9 of 16 online couples therapy services take insurance, and it generally pays only when the sessions treat a diagnosed condition (CPT 90847); marriage counseling without a diagnosis is self-pay. | [`couples-therapy-cost-2027-card.png`](cost-cards-2027/couples-therapy-cost-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/couples-therapy-cost-2027) |
 | **Cheapest Verified Online Therapy Without Insurance (Jan 2027)** | 7 of 31 services publishing cash session prices start at or under $100/session (floor $40, median $150), plus 6 verified active intro offers. | [`cheapest-cash-therapy-2027-card.png`](cost-cards-2027/cheapest-cash-therapy-2027-card.png) | [View card](https://onlinetherapy.me/2027-cost-cards/cheapest-cash-therapy-2027) |
@@ -147,7 +156,7 @@ Built for US solo and small-group therapists (LCSW, LPC/LMHC, LMFT, PhD/PsyD) se
   - [2027 AI Clinical Scribe Cost & Break-Even Calculator](https://onlinetherapy.me/for-therapists/ai-scribe-cost)
   - [2027 6-EHR Private-Practice Cost Calculator](https://onlinetherapy.me/for-therapists/ehr-cost)
   - [2026-2027 CMS Medicare Therapy Rates (CPT 90837 is $187.71 full / $140.78 LCSW/LMFT/LPC for all of 2027, after Public Law 119-103 and the Health Care Extenders and Improvement Act)](https://onlinetherapy.me/for-therapists/medicare-rates)
-- **MCP Server v1.5.0 (`me.onlinetherapy/online-therapy`):** Now exposes **16 read-only tools** including `therapist_practice_stack_planner`, `therapist_ehr_cost_calculator`, `compare_therapy_note_costs`, and `therapist_license_renewal_ce_hours`. See [`MCP-INTEGRATION.md`](MCP-INTEGRATION.md).
+- **MCP Server v1.5.0 (`me.onlinetherapy/online-therapy`):** Now exposes **23 read-only tools** including `therapist_practice_stack_planner`, `therapist_ehr_cost_calculator`, `compare_therapy_note_costs`, and `therapist_license_renewal_ce_hours`. See [`MCP-INTEGRATION.md`](MCP-INTEGRATION.md).
 
 ## New in v2027.3 (December 2026 / January 2027 Release): Deductible Reset & Clinician Practice Launch Stack
 

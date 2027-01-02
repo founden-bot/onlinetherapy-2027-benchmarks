@@ -1,0 +1,1446 @@
+{
+  "dataset": "2027 US Cash-Pay Online Psychiatry, Pre-Deductible CPT & State Emergency Refill Benchmark",
+  "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+  "publisher": "OnlineTherapy.me",
+  "canonical_url": "https://onlinetherapy.me/cash-pay-psychiatry",
+  "emergency_refills_url": "https://onlinetherapy.me/refill-antidepressants-online",
+  "mcp_endpoint": "https://onlinetherapy.me/api/mcp",
+  "mcp_tool": "compare_cash_pay_psychiatry_and_refills",
+  "verified_on": "2027-01-02",
+  "national_commercial_pre_deductible": {
+    "mdEvalLow": 187,
+    "mdEvalMid": 206,
+    "mdEvalHigh": 307,
+    "mdFollowupLow": 120,
+    "mdFollowupMid": 128,
+    "mdFollowupHigh": 200,
+    "npEvalMid": 175,
+    "npFollowupMid": 109,
+    "sixMonthMdMid": 592,
+    "sixMonthNpMid": 503
+  },
+  "medicare_2027": {
+    "year": 2027,
+    "partBDeductibleUsd": 292,
+    "evalMdUsd": 204.74,
+    "evalNpUsd": 174.03,
+    "followupMdUsd": 134.27,
+    "followupNpUsd": 114.13,
+    "followupWithAddonMdUsd": 224.12,
+    "followupWithAddonNpUsd": 190.5
+  },
+  "everyday_emergency_refill_states": 40,
+  "options": [
+    {
+      "service": "Sesame",
+      "category": "Same-day cash visit or Rx plan",
+      "price": "From $39/visit or $89/mo Rx plan",
+      "takes_insurance": false,
+      "hsa_fsa": true,
+      "first_visit_speed": "Same day",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 534,
+      "page": "https://onlinetherapy.me/services/sesame"
+    },
+    {
+      "service": "Lemonaid Health",
+      "category": "Cash medication membership",
+      "price": "$25 first month, then $95/month",
+      "takes_insurance": false,
+      "hsa_fsa": true,
+      "first_visit_speed": "Same day",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 500,
+      "page": "https://onlinetherapy.me/services/lemonaid-health"
+    },
+    {
+      "service": "Brightside Health",
+      "category": "Flat monthly psychiatry + insurance",
+      "price": "$95/mo",
+      "takes_insurance": true,
+      "hsa_fsa": true,
+      "first_visit_speed": "Same day",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 570,
+      "page": "https://onlinetherapy.me/services/brightside-health"
+    },
+    {
+      "service": "DrHouse",
+      "category": "24/7 urgent refill visit",
+      "price": "$129 per visit",
+      "takes_insurance": true,
+      "hsa_fsa": true,
+      "first_visit_speed": "Same day",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 516,
+      "page": "https://onlinetherapy.me/services/drhouse"
+    },
+    {
+      "service": "Skyler Health",
+      "category": "1-hour self-pay medication management",
+      "price": "$199/hr ($179.10 first visit with WC4TYR)",
+      "takes_insurance": true,
+      "hsa_fsa": false,
+      "first_visit_speed": "Within a week",
+      "promo_code": "WC4TYR",
+      "estimated_6mo_cash_usd": 776,
+      "page": "https://onlinetherapy.me/services/skyler-health"
+    },
+    {
+      "service": "Rula",
+      "category": "Self-pay or in-network psychiatry",
+      "price": "$225 initial / $175 follow-up",
+      "takes_insurance": true,
+      "hsa_fsa": true,
+      "first_visit_speed": "Within 1 to 2 days",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 750,
+      "page": "https://onlinetherapy.me/services/rula"
+    },
+    {
+      "service": "Talkspace",
+      "category": "Self-pay or in-network psychiatry",
+      "price": "$299 eval / $175 follow-up",
+      "takes_insurance": true,
+      "hsa_fsa": true,
+      "first_visit_speed": "Within a week",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 824,
+      "page": "https://onlinetherapy.me/services/talkspace"
+    },
+    {
+      "service": "Blossom Health",
+      "category": "Board-certified psychiatry (insurance + cash)",
+      "price": "$300 eval / $250 follow-up cash (under $22 avg insured)",
+      "takes_insurance": true,
+      "hsa_fsa": false,
+      "first_visit_speed": "Within a week",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": 1050,
+      "page": "https://onlinetherapy.me/services/blossom-health"
+    },
+    {
+      "service": "Talkiatry",
+      "category": "In-network MD psychiatry (counts toward deductible)",
+      "price": "$30 or less per visit for most patients after insurance",
+      "takes_insurance": true,
+      "hsa_fsa": true,
+      "first_visit_speed": "Within 1 to 2 days",
+      "promo_code": null,
+      "estimated_6mo_cash_usd": null,
+      "page": "https://onlinetherapy.me/services/talkiatry"
+    }
+  ],
+  "mail_order_generics_30_day": [
+    {
+      "medicine": "Lexapro (escitalopram)",
+      "mail_30_day_low_usd": 11.04,
+      "mail_90_day_low_usd": 12.63,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/lexapro-escitalopram"
+    },
+    {
+      "medicine": "Zoloft (sertraline)",
+      "mail_30_day_low_usd": 10.91,
+      "mail_90_day_low_usd": 12.22,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/zoloft-sertraline"
+    },
+    {
+      "medicine": "Prozac (fluoxetine)",
+      "mail_30_day_low_usd": 10.63,
+      "mail_90_day_low_usd": 11.39,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/prozac-fluoxetine"
+    },
+    {
+      "medicine": "Wellbutrin (bupropion)",
+      "mail_30_day_low_usd": 11.25,
+      "mail_90_day_low_usd": 13.25,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/wellbutrin-bupropion"
+    },
+    {
+      "medicine": "Buspirone",
+      "mail_30_day_low_usd": 10.49,
+      "mail_90_day_low_usd": 10.98,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/buspirone"
+    },
+    {
+      "medicine": "Trazodone",
+      "mail_30_day_low_usd": 10.7,
+      "mail_90_day_low_usd": 11.6,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/trazodone"
+    },
+    {
+      "medicine": "Cymbalta (duloxetine)",
+      "mail_30_day_low_usd": 11.15,
+      "mail_90_day_low_usd": 12.94,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/cymbalta-duloxetine"
+    },
+    {
+      "medicine": "Effexor XR (venlafaxine)",
+      "mail_30_day_low_usd": 11.25,
+      "mail_90_day_low_usd": 13.25,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/effexor-xr-venlafaxine"
+    },
+    {
+      "medicine": "Hydroxyzine",
+      "mail_30_day_low_usd": 10.92,
+      "mail_90_day_low_usd": 12.27,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/hydroxyzine"
+    },
+    {
+      "medicine": "Celexa (citalopram)",
+      "mail_30_day_low_usd": 10.7,
+      "mail_90_day_low_usd": 11.61,
+      "shortage_status": "none",
+      "page": "https://onlinetherapy.me/medications/celexa-citalopram"
+    }
+  ],
+  "states": [
+    {
+      "state": "AL",
+      "stateName": "Alabama",
+      "evalMedianUsd": 187,
+      "followupMedianUsd": 122,
+      "sixMonthPreDeductibleUsd": 553,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Or the smallest package. Once a year. Ala. Admin. Code 680-X-2-.26.",
+        "cite": "Ala. Admin. Code 680-X-2-.26"
+      }
+    },
+    {
+      "state": "AK",
+      "stateName": "Alaska",
+      "evalMedianUsd": 378,
+      "followupMedianUsd": 316,
+      "sixMonthPreDeductibleUsd": 1326,
+      "insurers": [
+        {
+          "name": "Premera Blue Cross",
+          "evalUsd": 378,
+          "followupUsd": 316
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "120 days",
+        "summary": "Up to 120 days emergency supply. For a medicine taken for more than three months, within a year of the first prescription. 12 AAC 52.470(g).",
+        "cite": "12 AAC 52.470(g)"
+      }
+    },
+    {
+      "state": "AZ",
+      "stateName": "Arizona",
+      "evalMedianUsd": 213,
+      "followupMedianUsd": 113,
+      "sixMonthPreDeductibleUsd": 552,
+      "insurers": [
+        {
+          "name": "Blue Cross Blue Shield of Arizona",
+          "evalUsd": 230,
+          "followupUsd": 97
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "declared-only",
+        "supply": null,
+        "summary": "Pharmacist emergency refills apply only during a declared state of emergency (A.R.S. 32-1910).",
+        "cite": "A.R.S. 32-1910"
+      }
+    },
+    {
+      "state": "AR",
+      "stateName": "Arkansas",
+      "evalMedianUsd": 187,
+      "followupMedianUsd": 122,
+      "sixMonthPreDeductibleUsd": 553,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. One refill of the medicine. One time. Ark. Code 17-92-102(d).",
+        "cite": "Ark. Code 17-92-102(d)"
+      }
+    },
+    {
+      "state": "CA",
+      "stateName": "California",
+      "evalMedianUsd": 230,
+      "followupMedianUsd": 135,
+      "sixMonthPreDeductibleUsd": 635,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 275,
+          "followupUsd": 152
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 216,
+          "followupUsd": 135
+        },
+        {
+          "name": "Blue Shield of California",
+          "evalUsd": 230,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. When going without it could interrupt your care and harm you. Cal. Bus. & Prof. Code 4064.",
+        "cite": "Cal. Bus. & Prof. Code 4064"
+      }
+    },
+    {
+      "state": "CO",
+      "stateName": "Colorado",
+      "evalMedianUsd": 181,
+      "followupMedianUsd": 126,
+      "sixMonthPreDeductibleUsd": 559,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 165,
+          "followupUsd": 124
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "Full refill",
+        "summary": "Up to full refill emergency supply. No more than your last prescription. Once a year. Colo. Rev. Stat. § 12-280-125.5.",
+        "cite": "Colo. Rev. Stat. § 12-280-125.5"
+      }
+    },
+    {
+      "state": "CT",
+      "stateName": "Connecticut",
+      "evalMedianUsd": 222,
+      "followupMedianUsd": 150,
+      "sixMonthPreDeductibleUsd": 672,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 210,
+          "followupUsd": 148
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 233,
+          "followupUsd": 152
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. One time. Conn. Gen. Stat. 20-616(c).",
+        "cite": "Conn. Gen. Stat. 20-616(c)"
+      }
+    },
+    {
+      "state": "DE",
+      "stateName": "Delaware",
+      "evalMedianUsd": null,
+      "followupMedianUsd": null,
+      "sixMonthPreDeductibleUsd": null,
+      "insurers": [],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "DC",
+      "stateName": "District of Columbia",
+      "evalMedianUsd": 212,
+      "followupMedianUsd": 120,
+      "sixMonthPreDeductibleUsd": 572,
+      "insurers": [
+        {
+          "name": "CareFirst BlueCross BlueShield",
+          "evalUsd": 212,
+          "followupUsd": 120
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "FL",
+      "stateName": "Florida",
+      "evalMedianUsd": 189,
+      "followupMedianUsd": 125,
+      "sixMonthPreDeductibleUsd": 564,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        },
+        {
+          "name": "Florida Blue",
+          "evalUsd": 182,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. One time. Fla. Stat. 465.0275.",
+        "cite": "Fla. Stat. 465.0275"
+      }
+    },
+    {
+      "state": "GA",
+      "stateName": "Georgia",
+      "evalMedianUsd": 197,
+      "followupMedianUsd": 124,
+      "sixMonthPreDeductibleUsd": 569,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": null,
+          "followupUsd": 120
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Not again and again for the same medicine. O.C.G.A. 26-4-80(j).",
+        "cite": "O.C.G.A. 26-4-80(j)"
+      }
+    },
+    {
+      "state": "HI",
+      "stateName": "Hawaii",
+      "evalMedianUsd": 204,
+      "followupMedianUsd": 128,
+      "sixMonthPreDeductibleUsd": 588,
+      "insurers": [
+        {
+          "name": "Blue Cross Blue Shield of Hawaii (HMSA)",
+          "evalUsd": 212,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "declared-only",
+        "supply": null,
+        "summary": "Pharmacist emergency refills apply only during a declared state of emergency (Haw. Rev. Stat. 461-11.9).",
+        "cite": "Haw. Rev. Stat. 461-11.9"
+      }
+    },
+    {
+      "state": "ID",
+      "stateName": "Idaho",
+      "evalMedianUsd": 272,
+      "followupMedianUsd": 192,
+      "sixMonthPreDeductibleUsd": 848,
+      "insurers": [
+        {
+          "name": "Blue Cross of Idaho",
+          "evalUsd": 443,
+          "followupUsd": 264
+        },
+        {
+          "name": "Regence",
+          "evalUsd": 272,
+          "followupUsd": 192
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. To keep your care going. IDAPA 24.36.01.402.03.",
+        "cite": "IDAPA 24.36.01.402.03"
+      }
+    },
+    {
+      "state": "IL",
+      "stateName": "Illinois",
+      "evalMedianUsd": 227,
+      "followupMedianUsd": 131,
+      "sixMonthPreDeductibleUsd": 620,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Illinois",
+          "evalUsd": 247,
+          "followupUsd": 147
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 206,
+          "followupUsd": 114
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Only what the emergency needs. 225 ILCS 85/15.3.",
+        "cite": "225 ILCS 85/15.3"
+      }
+    },
+    {
+      "state": "IN",
+      "stateName": "Indiana",
+      "evalMedianUsd": 176,
+      "followupMedianUsd": 129,
+      "sixMonthPreDeductibleUsd": 563,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 166,
+          "followupUsd": 135
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or the amount of your last fill, if less, at the pharmacy that filled it. Once in six months. Ind. Code 25-26-13-25(d).",
+        "cite": "Ind. Code 25-26-13-25(d)"
+      }
+    },
+    {
+      "state": "IA",
+      "stateName": "Iowa",
+      "evalMedianUsd": 239,
+      "followupMedianUsd": 154,
+      "sixMonthPreDeductibleUsd": 701,
+      "insurers": [
+        {
+          "name": "Wellmark Blue Cross and Blue Shield",
+          "evalUsd": 292,
+          "followupUsd": 187
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. The pharmacist decides how much. Iowa Admin. Code r. 481-552.12(3)(b).",
+        "cite": "Iowa Admin. Code r. 481-552.12(3)(b)"
+      }
+    },
+    {
+      "state": "KS",
+      "stateName": "Kansas",
+      "evalMedianUsd": 205,
+      "followupMedianUsd": 117,
+      "sixMonthPreDeductibleUsd": 556,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Kansas",
+          "evalUsd": 224,
+          "followupUsd": 112
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or one package. K.S.A. 65-1637(k)(2).",
+        "cite": "K.S.A. 65-1637(k)(2)"
+      }
+    },
+    {
+      "state": "KY",
+      "stateName": "Kentucky",
+      "evalMedianUsd": 159,
+      "followupMedianUsd": 122,
+      "sixMonthPreDeductibleUsd": 525,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 132,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. For a long-term condition. One time. 201 KAR 2:175.",
+        "cite": "201 KAR 2:175"
+      }
+    },
+    {
+      "state": "LA",
+      "stateName": "Louisiana",
+      "evalMedianUsd": 199,
+      "followupMedianUsd": 125,
+      "sixMonthPreDeductibleUsd": 574,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Louisiana",
+          "evalUsd": 201,
+          "followupUsd": 121
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. La. Admin. Code tit. 46, § LIII-2521.",
+        "cite": "La. Admin. Code tit. 46, § LIII-2521"
+      }
+    },
+    {
+      "state": "ME",
+      "stateName": "Maine",
+      "evalMedianUsd": 239,
+      "followupMedianUsd": 173,
+      "sixMonthPreDeductibleUsd": 758,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 239,
+          "followupUsd": 173
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or the smallest package. A few times a year at most. 32 M.R.S. 13786-F.",
+        "cite": "32 M.R.S. 13786-F"
+      }
+    },
+    {
+      "state": "MD",
+      "stateName": "Maryland",
+      "evalMedianUsd": 207,
+      "followupMedianUsd": 136,
+      "sixMonthPreDeductibleUsd": 615,
+      "insurers": [
+        {
+          "name": "CareFirst BlueCross BlueShield",
+          "evalUsd": 212,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 202,
+          "followupUsd": 136
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "14 days",
+        "summary": "Up to 14 days emergency supply. Or one standard package. One time. Md. Code, Health Occ. § 12-506.",
+        "cite": "Md. Code, Health Occ. § 12-506"
+      }
+    },
+    {
+      "state": "MA",
+      "stateName": "Massachusetts",
+      "evalMedianUsd": 253,
+      "followupMedianUsd": 173,
+      "sixMonthPreDeductibleUsd": 772,
+      "insurers": [
+        {
+          "name": "Blue Cross Blue Shield of Massachusetts",
+          "evalUsd": 274,
+          "followupUsd": 188
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 233,
+          "followupUsd": 158
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "14 days",
+        "summary": "Up to 14 days emergency supply. Or the smallest package. 247 CMR 9.04(12).",
+        "cite": "247 CMR 9.04(12)"
+      }
+    },
+    {
+      "state": "MI",
+      "stateName": "Michigan",
+      "evalMedianUsd": 247,
+      "followupMedianUsd": 139,
+      "sixMonthPreDeductibleUsd": 664,
+      "insurers": [
+        {
+          "name": "Blue Cross Blue Shield of Michigan",
+          "evalUsd": 297,
+          "followupUsd": 149
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "MN",
+      "stateName": "Minnesota",
+      "evalMedianUsd": 365,
+      "followupMedianUsd": 224,
+      "sixMonthPreDeductibleUsd": 1037,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Minnesota",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 365,
+          "followupUsd": 224
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or the amount first prescribed, if less. Once a year. Minn. Stat. § 151.211, subd. 3.",
+        "cite": "Minn. Stat. § 151.211, subd. 3"
+      }
+    },
+    {
+      "state": "MS",
+      "stateName": "Mississippi",
+      "evalMedianUsd": 197,
+      "followupMedianUsd": 126,
+      "sixMonthPreDeductibleUsd": 575,
+      "insurers": [
+        {
+          "name": "Blue Cross & Blue Shield of Mississippi",
+          "evalUsd": 208,
+          "followupUsd": 131
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. One time. Miss. Code 73-21-115.",
+        "cite": "Miss. Code 73-21-115"
+      }
+    },
+    {
+      "state": "MO",
+      "stateName": "Missouri",
+      "evalMedianUsd": 187,
+      "followupMedianUsd": 123,
+      "sixMonthPreDeductibleUsd": 556,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 178,
+          "followupUsd": 118
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "7 days",
+        "summary": "Up to 7 days emergency supply. 30 days when your prescriber has died or can no longer provide care. At the pharmacy that filled it before. Mo. Rev. Stat. § 338.200.",
+        "cite": "Mo. Rev. Stat. § 338.200"
+      }
+    },
+    {
+      "state": "MT",
+      "stateName": "Montana",
+      "evalMedianUsd": 267,
+      "followupMedianUsd": 175,
+      "sixMonthPreDeductibleUsd": 792,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Montana",
+          "evalUsd": 306,
+          "followupUsd": 202
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 228,
+          "followupUsd": 148
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. The smallest amount that lasts until your prescriber answers. Mont. Admin. r. 24.174.836.",
+        "cite": "Mont. Admin. r. 24.174.836"
+      }
+    },
+    {
+      "state": "NE",
+      "stateName": "Nebraska",
+      "evalMedianUsd": 200,
+      "followupMedianUsd": 143,
+      "sixMonthPreDeductibleUsd": 629,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Nebraska",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 200,
+          "followupUsd": 143
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "NV",
+      "stateName": "Nevada",
+      "evalMedianUsd": 193,
+      "followupMedianUsd": 126,
+      "sixMonthPreDeductibleUsd": 571,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 190,
+          "followupUsd": 123
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "No day limit",
+        "summary": "No fixed day limit in state law. Enough to last until the pharmacist reaches your prescriber. NRS 639.2394.",
+        "cite": "NRS 639.2394"
+      }
+    },
+    {
+      "state": "NH",
+      "stateName": "New Hampshire",
+      "evalMedianUsd": 216,
+      "followupMedianUsd": 175,
+      "sixMonthPreDeductibleUsd": 741,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 222,
+          "followupUsd": 171
+        },
+        {
+          "name": "Anthem",
+          "evalUsd": 211,
+          "followupUsd": 178
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "NJ",
+      "stateName": "New Jersey",
+      "evalMedianUsd": 206,
+      "followupMedianUsd": 135,
+      "sixMonthPreDeductibleUsd": 611,
+      "insurers": [
+        {
+          "name": "Horizon Blue Cross Blue Shield",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 206,
+          "followupUsd": 135
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. For a medicine you take long term. N.J.A.C. 13:39-7.4.",
+        "cite": "N.J.A.C. 13:39-7.4"
+      }
+    },
+    {
+      "state": "NM",
+      "stateName": "New Mexico",
+      "evalMedianUsd": 198,
+      "followupMedianUsd": 129,
+      "sixMonthPreDeductibleUsd": 585,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of New Mexico",
+          "evalUsd": 200,
+          "followupUsd": 130
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "NY",
+      "stateName": "New York",
+      "evalMedianUsd": 216,
+      "followupMedianUsd": 141,
+      "sixMonthPreDeductibleUsd": 639,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 216,
+          "followupUsd": 141
+        }
+      ],
+      "emergencyRefill": {
+        "status": "insulin-only",
+        "supply": null,
+        "summary": "State emergency pharmacist refill rule covers insulin only, not psychiatric medications (N.Y. Educ. Law 6801).",
+        "cite": "N.Y. Educ. Law 6801"
+      }
+    },
+    {
+      "state": "NC",
+      "stateName": "North Carolina",
+      "evalMedianUsd": 187,
+      "followupMedianUsd": 133,
+      "sixMonthPreDeductibleUsd": 586,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of North Carolina",
+          "evalUsd": null,
+          "followupUsd": 143
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "90 days",
+        "summary": "Up to 90 days emergency supply. When your prescriber can no longer provide care, for a long-term condition. One time. 21 N.C. Admin. Code 46.1815.",
+        "cite": "21 N.C. Admin. Code 46.1815"
+      }
+    },
+    {
+      "state": "ND",
+      "stateName": "North Dakota",
+      "evalMedianUsd": null,
+      "followupMedianUsd": null,
+      "sixMonthPreDeductibleUsd": null,
+      "insurers": [],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. One time. N.D. Cent. Code 43-15-01.",
+        "cite": "N.D. Cent. Code 43-15-01"
+      }
+    },
+    {
+      "state": "OH",
+      "stateName": "Ohio",
+      "evalMedianUsd": 252,
+      "followupMedianUsd": 149,
+      "sixMonthPreDeductibleUsd": 699,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        },
+        {
+          "name": "Anthem",
+          "evalUsd": 308,
+          "followupUsd": 170
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. For a medicine you take steadily, up to three times a year; the later ones up to 7 days. Otherwise 72 hours, once. Ohio Rev. Code 4729.281.",
+        "cite": "Ohio Rev. Code 4729.281"
+      }
+    },
+    {
+      "state": "OK",
+      "stateName": "Oklahoma",
+      "evalMedianUsd": 224,
+      "followupMedianUsd": 128,
+      "sixMonthPreDeductibleUsd": 608,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Oklahoma",
+          "evalUsd": 262,
+          "followupUsd": 134
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "declared-only",
+        "supply": null,
+        "summary": "Pharmacist emergency refills apply only during a declared state of emergency (OAC 535:13-1-4).",
+        "cite": "OAC 535:13-1-4"
+      }
+    },
+    {
+      "state": "OR",
+      "stateName": "Oregon",
+      "evalMedianUsd": 348,
+      "followupMedianUsd": 213,
+      "sixMonthPreDeductibleUsd": 987,
+      "insurers": [
+        {
+          "name": "Regence",
+          "evalUsd": 390,
+          "followupUsd": 225
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 307,
+          "followupUsd": 200
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Some pharmacists may prescribe up to 60 days under a state protocol. OAR 855-041-1120(2).",
+        "cite": "OAR 855-041-1120(2)"
+      }
+    },
+    {
+      "state": "PA",
+      "stateName": "Pennsylvania",
+      "evalMedianUsd": 201,
+      "followupMedianUsd": 135,
+      "sixMonthPreDeductibleUsd": 606,
+      "insurers": [
+        {
+          "name": "Capital Blue Cross",
+          "evalUsd": 281,
+          "followupUsd": 193
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 135
+        },
+        {
+          "name": "Independence Blue Cross",
+          "evalUsd": 201,
+          "followupUsd": 134
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Up to 30 days when it is not sold in a 72-hour amount. One time. 63 P.S. 390-8(2.1).",
+        "cite": "63 P.S. 390-8(2.1)"
+      }
+    },
+    {
+      "state": "RI",
+      "stateName": "Rhode Island",
+      "evalMedianUsd": null,
+      "followupMedianUsd": 132,
+      "sixMonthPreDeductibleUsd": null,
+      "insurers": [
+        {
+          "name": "Blue Cross & Blue Shield of Rhode Island",
+          "evalUsd": null,
+          "followupUsd": 120
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": null,
+          "followupUsd": 144
+        }
+      ],
+      "emergencyRefill": {
+        "status": "unconfirmed",
+        "supply": null,
+        "summary": "Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.",
+        "cite": null
+      }
+    },
+    {
+      "state": "SC",
+      "stateName": "South Carolina",
+      "evalMedianUsd": 187,
+      "followupMedianUsd": 122,
+      "sixMonthPreDeductibleUsd": 553,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "14 days",
+        "summary": "Up to 14 days emergency supply. Up to 30 days when the package cannot be split. Once a year. S.C. Code § 40-43-86(P).",
+        "cite": "S.C. Code § 40-43-86(P)"
+      }
+    },
+    {
+      "state": "SD",
+      "stateName": "South Dakota",
+      "evalMedianUsd": 285,
+      "followupMedianUsd": 156,
+      "sixMonthPreDeductibleUsd": 753,
+      "insurers": [
+        {
+          "name": "Wellmark Blue Cross and Blue Shield",
+          "evalUsd": 316,
+          "followupUsd": 205
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 254,
+          "followupUsd": 108
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. When you need it to stay well. S.D. Admin. R. 20:51:05:20.",
+        "cite": "S.D. Admin. R. 20:51:05:20"
+      }
+    },
+    {
+      "state": "TN",
+      "stateName": "Tennessee",
+      "evalMedianUsd": 176,
+      "followupMedianUsd": 108,
+      "sixMonthPreDeductibleUsd": 500,
+      "insurers": [
+        {
+          "name": "BlueCross BlueShield of Tennessee",
+          "evalUsd": 166,
+          "followupUsd": 95
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 187,
+          "followupUsd": 122
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. And 72 hours more if your prescriber still cannot be reached. Tenn. Code 63-10-207.",
+        "cite": "Tenn. Code 63-10-207"
+      }
+    },
+    {
+      "state": "TX",
+      "stateName": "Texas",
+      "evalMedianUsd": 218,
+      "followupMedianUsd": 123,
+      "sixMonthPreDeductibleUsd": 587,
+      "insurers": [
+        {
+          "name": "Blue Cross and Blue Shield of Texas",
+          "evalUsd": 239,
+          "followupUsd": 118
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Tex. Occ. Code 562.054(a).",
+        "cite": "Tex. Occ. Code 562.054(a)"
+      }
+    },
+    {
+      "state": "UT",
+      "stateName": "Utah",
+      "evalMedianUsd": 223,
+      "followupMedianUsd": 164,
+      "sixMonthPreDeductibleUsd": 715,
+      "insurers": [
+        {
+          "name": "Regence",
+          "evalUsd": 225,
+          "followupUsd": 170
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 221,
+          "followupUsd": 158
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or the amount of your last fill, if less. 3 days at a pharmacy that does not have your prescription on file. One time. Utah Code 58-17b-608.",
+        "cite": "Utah Code 58-17b-608"
+      }
+    },
+    {
+      "state": "VT",
+      "stateName": "Vermont",
+      "evalMedianUsd": 197,
+      "followupMedianUsd": 128,
+      "sixMonthPreDeductibleUsd": 581,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "5 days",
+        "summary": "Up to 5 days emergency supply. Or the smallest package. One time. 26 V.S.A. 2023(b)(6).",
+        "cite": "26 V.S.A. 2023(b)(6)"
+      }
+    },
+    {
+      "state": "VA",
+      "stateName": "Virginia",
+      "evalMedianUsd": 213,
+      "followupMedianUsd": 141,
+      "sixMonthPreDeductibleUsd": 636,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 229,
+          "followupUsd": 154
+        },
+        {
+          "name": "CareFirst BlueCross BlueShield",
+          "evalUsd": null,
+          "followupUsd": null
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "Full refill",
+        "summary": "Up to full refill emergency supply. When your health is in imminent danger without it. The law sets no day limit. Va. Code 54.1-3411.",
+        "cite": "Va. Code 54.1-3411"
+      }
+    },
+    {
+      "state": "WA",
+      "stateName": "Washington",
+      "evalMedianUsd": 326,
+      "followupMedianUsd": 227,
+      "sixMonthPreDeductibleUsd": 1007,
+      "insurers": [
+        {
+          "name": "Premera Blue Cross",
+          "evalUsd": 378,
+          "followupUsd": 222
+        },
+        {
+          "name": "Regence",
+          "evalUsd": 268,
+          "followupUsd": 232
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 326,
+          "followupUsd": null
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. Or the amount of your last fill, if less. Once in six months. WAC 246-945-330(2).",
+        "cite": "WAC 246-945-330(2)"
+      }
+    },
+    {
+      "state": "WV",
+      "stateName": "West Virginia",
+      "evalMedianUsd": 197,
+      "followupMedianUsd": 128,
+      "sixMonthPreDeductibleUsd": 581,
+      "insurers": [
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 197,
+          "followupUsd": 128
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "30 days",
+        "summary": "Up to 30 days emergency supply. When the pharmacy's records show you take it steadily. Otherwise 72 hours. Once a year. W. Va. Code 30-5-36.",
+        "cite": "W. Va. Code 30-5-36"
+      }
+    },
+    {
+      "state": "WI",
+      "stateName": "Wisconsin",
+      "evalMedianUsd": 204,
+      "followupMedianUsd": 131,
+      "sixMonthPreDeductibleUsd": 597,
+      "insurers": [
+        {
+          "name": "Anthem",
+          "evalUsd": 179,
+          "followupUsd": 127
+        },
+        {
+          "name": "UnitedHealthcare",
+          "evalUsd": 230,
+          "followupUsd": 136
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "7 days",
+        "summary": "Up to 7 days emergency supply. Or the smallest package. Once a year. Wis. Stat. § 450.11(5)(bm).",
+        "cite": "Wis. Stat. § 450.11(5)(bm)"
+      }
+    },
+    {
+      "state": "WY",
+      "stateName": "Wyoming",
+      "evalMedianUsd": 349,
+      "followupMedianUsd": 231,
+      "sixMonthPreDeductibleUsd": 1042,
+      "insurers": [
+        {
+          "name": "Blue Cross Blue Shield of Wyoming",
+          "evalUsd": 349,
+          "followupUsd": 231
+        }
+      ],
+      "emergencyRefill": {
+        "status": "yes",
+        "supply": "72 hours",
+        "summary": "Up to 72 hours emergency supply. Or the smallest package. Wyo. Stat. 33-24-136(e).",
+        "cite": "Wyo. Stat. 33-24-136(e)"
+      }
+    }
+  ]
+}

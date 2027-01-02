@@ -28,6 +28,16 @@
 - **Live MCP & A2A Endpoints (23 free read-only tools, no API key):** `https://onlinetherapy.me/api/mcp` | Official MCP Registry `v1.7.3` | `mcpub.dev` | Global A2A Registry `https://www.a2a-registry.org/agent/me.onlinetherapy.onlinetherapyme`
 - **Direct Tools for Clinicians & Practices:** [Featured Practice Listings ($149/mo local / $349/mo state)](https://onlinetherapy.me/advertise/practices) | [2027 CPT & Medicare Rate Toolkit ($34 solo / $149 group)](https://onlinetherapy.me/for-therapists/toolkit) | [Commercial Data License ($39 / $199)](https://onlinetherapy.me/data)
 
+### January 2, 2027 Demand-Side Community & Non-ChatGPT Discovery Guides
+
+- **Medium DR 95: What 16 US Therapist Directories Actually Cost in Jan 2027:** https://medium.com/@onlinetherapyme/what-16-us-therapist-directories-actually-cost-in-january-2027-and-how-solo-practices-fill-657e39140ce2
+- **Medium DR 95: Jan 2027 Insurance Deductible Reset Cash-Pay Therapy & Psychiatry Prices:** https://medium.com/@onlinetherapyme/your-health-insurance-deductible-just-reset-cash-pay-online-therapy-and-psychiatry-prices-compared-b1d3115d8c0c
+- **Open Markdown Guide: 2027 US Therapist Directory Cost & Private-Practice Visibility:** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/guides/2027-therapist-directory-roi-and-private-practice-visibility.md
+- **Open Markdown Guide: Jan 2027 Deductible Reset Cash-Pay Psychiatry & Therapy:** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/guides/2027-january-deductible-reset-cash-pay-psychiatry-and-therapy.md
+- **GitHub Pages llms.txt Master Index:** https://founden-bot.github.io/onlinetherapy-2027-benchmarks/llms.txt
+- **Bluesky Jan 2 Demand-Pull Thread (Cash-Pay Psychiatry & Therapist Visibility):** https://bsky.app/profile/onlinetherapyme.bsky.social/post/3n64o2w2dlv2d
+- **MCPcmd Keyless MCP Server Listing (v1.7.3, 23 tools):** https://www.mcpcmd.com
+
 ## 2027 Deductible Reset vs. Cash-Pay Benchmark (51 States x 10 Insurers, v2027.16)
 
 [Download the 2,550-row CSV](open-data/2027-deductible-vs-cash-51-states-10-insurers.csv), [download JSON](open-data/2027-deductible-vs-cash-51-states-10-insurers.json), or [run your state and insurer interactively](https://onlinetherapy.me/2027-insurance-deductible-reset-online-therapy?utm_source=github&utm_medium=dataset&utm_campaign=deductible27). Covers all 51 US states/DC x 10 named insurer groups (BCBS, UnitedHealthcare, Aetna, Cigna, Medicare Part B, Medicaid, TRICARE, Humana, Kaiser Permanente, Oscar) x 5 care types (individual therapy, couples, teen, online psychiatry, ADHD) at 4 visits/month over 6 months.

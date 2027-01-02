@@ -1,0 +1,19 @@
+track,service,kind,price_text,estimated_monthly_usd,hsa_fsa,prescribes,offer,promo_code,onlinetherapy_page
+couples,Online-Therapy.com,therapy,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",240,true,false,20% off the first month · No code needed,,https://onlinetherapy.me/services/online-therapy-com
+couples,Talkspace,therapy,$69/wk,276,true,true,,,https://onlinetherapy.me/services/talkspace
+couples,Grouport,therapy,"$35/week ($140/month), averaging $23-$32 per session",140,true,false,$40 off the first month · Code 40OFF,40OFF,https://onlinetherapy.me/services/grouport
+couples,Sesame,therapy,See pricing,,true,true,20% off a first visit with email signup,,https://onlinetherapy.me/services/sesame
+couples,Rula,therapy,$150/session,,true,true,,,https://onlinetherapy.me/services/rula
+couples,OurRitual,relationship-program,"From $64 a week for couples and $55 a week alone, billed upfront for the whole plan: $336, $816 or $1,536 for 4, 12 or 24 weeks as a couple, and $296, $696 or $1,320 alone. It does not accept insurance, HSA or FSA.",,false,false,20% off your first 4 weeks on any plan,OTME20,https://onlinetherapy.me/guides/ourritual-review
+couples,Relationship Hero,relationship-program,Free to create an account and review coach options before purchasing; pricing varies by coach and support type.,,false,false,,,https://onlinetherapy.me/online-couples-therapy
+anxiety,Online-Therapy.com,therapy,"$60/wk ($48/wk for the first month with its 20% discount), billed monthly",240,true,false,20% off the first month · No code needed,,https://onlinetherapy.me/services/online-therapy-com
+anxiety,Talkspace,therapy,$69/wk,276,true,true,,,https://onlinetherapy.me/services/talkspace
+anxiety,Grouport,therapy,"$35/week ($140/month), averaging $23-$32 per session",140,true,false,$40 off the first month · Code 40OFF,40OFF,https://onlinetherapy.me/services/grouport
+anxiety,Skyler Health,therapy,$135 per hour,135,false,true,10% off your first self-pay session · Code WC4TYR,WC4TYR,https://onlinetherapy.me/services/skyler-health
+anxiety,BetterHelp,therapy,$70 to $100/week,280,true,true,,,https://onlinetherapy.me/services/betterhelp
+anxiety,Rula,therapy,$150/session,,true,true,,,https://onlinetherapy.me/services/rula
+adhd,Blossom Health,therapy,See pricing,,false,true,,,https://onlinetherapy.me/services/blossom-health
+adhd,Rula,therapy,$150/session,,true,true,,,https://onlinetherapy.me/services/rula
+adhd,Brightside Health,therapy,$299/mo,299,true,true,,,https://onlinetherapy.me/services/brightside-health
+adhd,Talkspace,therapy,$69/wk,276,true,true,,,https://onlinetherapy.me/services/talkspace
+adhd,Sesame,therapy,See pricing,,true,true,20% off a first visit with email signup,,https://onlinetherapy.me/services/sesame

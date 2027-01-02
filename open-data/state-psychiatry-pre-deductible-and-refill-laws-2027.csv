@@ -1,0 +1,52 @@
+state,state_name,eval_90792_median_usd,followup_99214_median_usd,six_month_pre_deductible_usd,emergency_refill_status,emergency_refill_supply,emergency_refill_summary,emergency_refill_cite
+AL,Alabama,187,122,553,yes,72 hours,Up to 72 hours emergency supply. Or the smallest package. Once a year. Ala. Admin. Code 680-X-2-.26.,Ala. Admin. Code 680-X-2-.26
+AK,Alaska,378,316,1326,yes,120 days,"Up to 120 days emergency supply. For a medicine taken for more than three months, within a year of the first prescription. 12 AAC 52.470(g).",12 AAC 52.470(g)
+AZ,Arizona,213,113,552,declared-only,,Pharmacist emergency refills apply only during a declared state of emergency (A.R.S. 32-1910).,A.R.S. 32-1910
+AR,Arkansas,187,122,553,yes,No day limit,No fixed day limit in state law. One refill of the medicine. One time. Ark. Code 17-92-102(d).,Ark. Code 17-92-102(d)
+CA,California,230,135,635,yes,No day limit,No fixed day limit in state law. When going without it could interrupt your care and harm you. Cal. Bus. & Prof. Code 4064.,Cal. Bus. & Prof. Code 4064
+CO,Colorado,181,126,559,yes,Full refill,Up to full refill emergency supply. No more than your last prescription. Once a year. Colo. Rev. Stat. § 12-280-125.5.,Colo. Rev. Stat. § 12-280-125.5
+CT,Connecticut,222,150,672,yes,72 hours,Up to 72 hours emergency supply. One time. Conn. Gen. Stat. 20-616(c).,Conn. Gen. Stat. 20-616(c)
+DE,Delaware,,,,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+DC,District of Columbia,212,120,572,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+FL,Florida,189,125,564,yes,72 hours,Up to 72 hours emergency supply. One time. Fla. Stat. 465.0275.,Fla. Stat. 465.0275
+GA,Georgia,197,124,569,yes,72 hours,Up to 72 hours emergency supply. Not again and again for the same medicine. O.C.G.A. 26-4-80(j).,O.C.G.A. 26-4-80(j)
+HI,Hawaii,204,128,588,declared-only,,Pharmacist emergency refills apply only during a declared state of emergency (Haw. Rev. Stat. 461-11.9).,Haw. Rev. Stat. 461-11.9
+ID,Idaho,272,192,848,yes,No day limit,No fixed day limit in state law. To keep your care going. IDAPA 24.36.01.402.03.,IDAPA 24.36.01.402.03
+IL,Illinois,227,131,620,yes,30 days,Up to 30 days emergency supply. Only what the emergency needs. 225 ILCS 85/15.3.,225 ILCS 85/15.3
+IN,Indiana,176,129,563,yes,30 days,"Up to 30 days emergency supply. Or the amount of your last fill, if less, at the pharmacy that filled it. Once in six months. Ind. Code 25-26-13-25(d).",Ind. Code 25-26-13-25(d)
+IA,Iowa,239,154,701,yes,No day limit,No fixed day limit in state law. The pharmacist decides how much. Iowa Admin. Code r. 481-552.12(3)(b).,Iowa Admin. Code r. 481-552.12(3)(b)
+KS,Kansas,205,117,556,yes,30 days,Up to 30 days emergency supply. Or one package. K.S.A. 65-1637(k)(2).,K.S.A. 65-1637(k)(2)
+KY,Kentucky,159,122,525,yes,72 hours,Up to 72 hours emergency supply. For a long-term condition. One time. 201 KAR 2:175.,201 KAR 2:175
+LA,Louisiana,199,125,574,yes,30 days,"Up to 30 days emergency supply. La. Admin. Code tit. 46, § LIII-2521.","La. Admin. Code tit. 46, § LIII-2521"
+ME,Maine,239,173,758,yes,30 days,Up to 30 days emergency supply. Or the smallest package. A few times a year at most. 32 M.R.S. 13786-F.,32 M.R.S. 13786-F
+MD,Maryland,207,136,615,yes,14 days,"Up to 14 days emergency supply. Or one standard package. One time. Md. Code, Health Occ. § 12-506.","Md. Code, Health Occ. § 12-506"
+MA,Massachusetts,253,173,772,yes,14 days,Up to 14 days emergency supply. Or the smallest package. 247 CMR 9.04(12).,247 CMR 9.04(12)
+MI,Michigan,247,139,664,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+MN,Minnesota,365,224,1037,yes,30 days,"Up to 30 days emergency supply. Or the amount first prescribed, if less. Once a year. Minn. Stat. § 151.211, subd. 3.","Minn. Stat. § 151.211, subd. 3"
+MS,Mississippi,197,126,575,yes,72 hours,Up to 72 hours emergency supply. One time. Miss. Code 73-21-115.,Miss. Code 73-21-115
+MO,Missouri,187,123,556,yes,7 days,Up to 7 days emergency supply. 30 days when your prescriber has died or can no longer provide care. At the pharmacy that filled it before. Mo. Rev. Stat. § 338.200.,Mo. Rev. Stat. § 338.200
+MT,Montana,267,175,792,yes,No day limit,No fixed day limit in state law. The smallest amount that lasts until your prescriber answers. Mont. Admin. r. 24.174.836.,Mont. Admin. r. 24.174.836
+NE,Nebraska,200,143,629,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+NV,Nevada,193,126,571,yes,No day limit,No fixed day limit in state law. Enough to last until the pharmacist reaches your prescriber. NRS 639.2394.,NRS 639.2394
+NH,New Hampshire,216,175,741,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+NJ,New Jersey,206,135,611,yes,72 hours,Up to 72 hours emergency supply. For a medicine you take long term. N.J.A.C. 13:39-7.4.,N.J.A.C. 13:39-7.4
+NM,New Mexico,198,129,585,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+NY,New York,216,141,639,insulin-only,,"State emergency pharmacist refill rule covers insulin only, not psychiatric medications (N.Y. Educ. Law 6801).",N.Y. Educ. Law 6801
+NC,North Carolina,187,133,586,yes,90 days,"Up to 90 days emergency supply. When your prescriber can no longer provide care, for a long-term condition. One time. 21 N.C. Admin. Code 46.1815.",21 N.C. Admin. Code 46.1815
+ND,North Dakota,,,,yes,30 days,Up to 30 days emergency supply. One time. N.D. Cent. Code 43-15-01.,N.D. Cent. Code 43-15-01
+OH,Ohio,252,149,699,yes,30 days,"Up to 30 days emergency supply. For a medicine you take steadily, up to three times a year; the later ones up to 7 days. Otherwise 72 hours, once. Ohio Rev. Code 4729.281.",Ohio Rev. Code 4729.281
+OK,Oklahoma,224,128,608,declared-only,,Pharmacist emergency refills apply only during a declared state of emergency (OAC 535:13-1-4).,OAC 535:13-1-4
+OR,Oregon,348,213,987,yes,72 hours,Up to 72 hours emergency supply. Some pharmacists may prescribe up to 60 days under a state protocol. OAR 855-041-1120(2).,OAR 855-041-1120(2)
+PA,Pennsylvania,201,135,606,yes,72 hours,Up to 72 hours emergency supply. Up to 30 days when it is not sold in a 72-hour amount. One time. 63 P.S. 390-8(2.1).,63 P.S. 390-8(2.1)
+RI,Rhode Island,,132,,unconfirmed,,Emergency pharmacist refill statute was not confirmed in the state code; ask your pharmacy directly.,
+SC,South Carolina,187,122,553,yes,14 days,Up to 14 days emergency supply. Up to 30 days when the package cannot be split. Once a year. S.C. Code § 40-43-86(P).,S.C. Code § 40-43-86(P)
+SD,South Dakota,285,156,753,yes,30 days,Up to 30 days emergency supply. When you need it to stay well. S.D. Admin. R. 20:51:05:20.,S.D. Admin. R. 20:51:05:20
+TN,Tennessee,176,108,500,yes,72 hours,Up to 72 hours emergency supply. And 72 hours more if your prescriber still cannot be reached. Tenn. Code 63-10-207.,Tenn. Code 63-10-207
+TX,Texas,218,123,587,yes,72 hours,Up to 72 hours emergency supply. Tex. Occ. Code 562.054(a).,Tex. Occ. Code 562.054(a)
+UT,Utah,223,164,715,yes,30 days,"Up to 30 days emergency supply. Or the amount of your last fill, if less. 3 days at a pharmacy that does not have your prescription on file. One time. Utah Code 58-17b-608.",Utah Code 58-17b-608
+VT,Vermont,197,128,581,yes,5 days,Up to 5 days emergency supply. Or the smallest package. One time. 26 V.S.A. 2023(b)(6).,26 V.S.A. 2023(b)(6)
+VA,Virginia,213,141,636,yes,Full refill,Up to full refill emergency supply. When your health is in imminent danger without it. The law sets no day limit. Va. Code 54.1-3411.,Va. Code 54.1-3411
+WA,Washington,326,227,1007,yes,30 days,"Up to 30 days emergency supply. Or the amount of your last fill, if less. Once in six months. WAC 246-945-330(2).",WAC 246-945-330(2)
+WV,West Virginia,197,128,581,yes,30 days,Up to 30 days emergency supply. When the pharmacy's records show you take it steadily. Otherwise 72 hours. Once a year. W. Va. Code 30-5-36.,W. Va. Code 30-5-36
+WI,Wisconsin,204,131,597,yes,7 days,Up to 7 days emergency supply. Or the smallest package. Once a year. Wis. Stat. § 450.11(5)(bm).,Wis. Stat. § 450.11(5)(bm)
+WY,Wyoming,349,231,1042,yes,72 hours,Up to 72 hours emergency supply. Or the smallest package. Wyo. Stat. 33-24-136(e).,Wyo. Stat. 33-24-136(e)

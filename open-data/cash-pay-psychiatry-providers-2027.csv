@@ -1,0 +1,10 @@
+service,category,price,takes_insurance,hsa_fsa,first_visit_speed,promo_code,estimated_6mo_cash_usd,page
+Sesame,Same-day cash visit or Rx plan,From $39/visit or $89/mo Rx plan,False,True,Same day,,534,https://onlinetherapy.me/services/sesame
+Lemonaid Health,Cash medication membership,"$25 first month, then $95/month",False,True,Same day,,500,https://onlinetherapy.me/services/lemonaid-health
+Brightside Health,Flat monthly psychiatry + insurance,$95/mo,True,True,Same day,,570,https://onlinetherapy.me/services/brightside-health
+DrHouse,24/7 urgent refill visit,$129 per visit,True,True,Same day,,516,https://onlinetherapy.me/services/drhouse
+Skyler Health,1-hour self-pay medication management,$199/hr ($179.10 first visit with WC4TYR),True,False,Within a week,WC4TYR,776,https://onlinetherapy.me/services/skyler-health
+Rula,Self-pay or in-network psychiatry,$225 initial / $175 follow-up,True,True,Within 1 to 2 days,,750,https://onlinetherapy.me/services/rula
+Talkspace,Self-pay or in-network psychiatry,$299 eval / $175 follow-up,True,True,Within a week,,824,https://onlinetherapy.me/services/talkspace
+Blossom Health,Board-certified psychiatry (insurance + cash),$300 eval / $250 follow-up cash (under $22 avg insured),True,False,Within a week,,1050,https://onlinetherapy.me/services/blossom-health
+Talkiatry,In-network MD psychiatry (counts toward deductible),$30 or less per visit for most patients after insurance,True,True,Within 1 to 2 days,,,https://onlinetherapy.me/services/talkiatry

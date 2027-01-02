@@ -1,0 +1,52 @@
+state_code,state_name,commercial_eval_90792_median_usd,commercial_followup_99214_median_usd,commercial_6mo_pre_deductible_usd,medicare_2027_part_b_deductible_usd,medicare_2027_90792_md_usd,medicare_2027_99214_md_usd,emergency_refill_status,emergency_refill_max_supply,emergency_refill_cite,source_url
+AL,Alabama,187,122,553,292,204.74,134.27,yes,72 hours,Ala. Admin. Code 680-X-2-.26,https://onlinetherapy.me/cash-pay-psychiatry
+AK,Alaska,378,316,1326,292,204.74,134.27,yes,120 days,12 AAC 52.470(g),https://onlinetherapy.me/cash-pay-psychiatry
+AZ,Arizona,213,113,552,292,204.74,134.27,declared-only,,A.R.S. 32-1910,https://onlinetherapy.me/cash-pay-psychiatry
+AR,Arkansas,187,122,553,292,204.74,134.27,yes,No day limit,Ark. Code 17-92-102(d),https://onlinetherapy.me/cash-pay-psychiatry
+CA,California,230,135,635,292,204.74,134.27,yes,No day limit,Cal. Bus. & Prof. Code 4064,https://onlinetherapy.me/cash-pay-psychiatry
+CO,Colorado,181,126,559,292,204.74,134.27,yes,Full refill,Colo. Rev. Stat. § 12-280-125.5,https://onlinetherapy.me/cash-pay-psychiatry
+CT,Connecticut,222,150,672,292,204.74,134.27,yes,72 hours,Conn. Gen. Stat. 20-616(c),https://onlinetherapy.me/cash-pay-psychiatry
+DE,Delaware,206,128,592,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+DC,District of Columbia,212,120,572,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+FL,Florida,189,125,564,292,204.74,134.27,yes,72 hours,Fla. Stat. 465.0275,https://onlinetherapy.me/cash-pay-psychiatry
+GA,Georgia,197,124,569,292,204.74,134.27,yes,72 hours,O.C.G.A. 26-4-80(j),https://onlinetherapy.me/cash-pay-psychiatry
+HI,Hawaii,204,128,588,292,204.74,134.27,declared-only,,Haw. Rev. Stat. 461-11.9,https://onlinetherapy.me/cash-pay-psychiatry
+ID,Idaho,272,192,848,292,204.74,134.27,yes,No day limit,IDAPA 24.36.01.402.03,https://onlinetherapy.me/cash-pay-psychiatry
+IL,Illinois,227,131,620,292,204.74,134.27,yes,30 days,225 ILCS 85/15.3,https://onlinetherapy.me/cash-pay-psychiatry
+IN,Indiana,176,129,563,292,204.74,134.27,yes,30 days,Ind. Code 25-26-13-25(d),https://onlinetherapy.me/cash-pay-psychiatry
+IA,Iowa,239,154,701,292,204.74,134.27,yes,No day limit,Iowa Admin. Code r. 481-552.12(3)(b),https://onlinetherapy.me/cash-pay-psychiatry
+KS,Kansas,205,117,556,292,204.74,134.27,yes,30 days,K.S.A. 65-1637(k)(2),https://onlinetherapy.me/cash-pay-psychiatry
+KY,Kentucky,159,122,525,292,204.74,134.27,yes,72 hours,201 KAR 2:175,https://onlinetherapy.me/cash-pay-psychiatry
+LA,Louisiana,199,125,574,292,204.74,134.27,yes,30 days,"La. Admin. Code tit. 46, § LIII-2521",https://onlinetherapy.me/cash-pay-psychiatry
+ME,Maine,239,173,758,292,204.74,134.27,yes,30 days,32 M.R.S. 13786-F,https://onlinetherapy.me/cash-pay-psychiatry
+MD,Maryland,207,136,615,292,204.74,134.27,yes,14 days,"Md. Code, Health Occ. § 12-506",https://onlinetherapy.me/cash-pay-psychiatry
+MA,Massachusetts,253,173,772,292,204.74,134.27,yes,14 days,247 CMR 9.04(12),https://onlinetherapy.me/cash-pay-psychiatry
+MI,Michigan,247,139,664,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+MN,Minnesota,365,224,1037,292,204.74,134.27,yes,30 days,"Minn. Stat. § 151.211, subd. 3",https://onlinetherapy.me/cash-pay-psychiatry
+MS,Mississippi,197,126,575,292,204.74,134.27,yes,72 hours,Miss. Code 73-21-115,https://onlinetherapy.me/cash-pay-psychiatry
+MO,Missouri,187,123,556,292,204.74,134.27,yes,7 days,Mo. Rev. Stat. § 338.200,https://onlinetherapy.me/cash-pay-psychiatry
+MT,Montana,267,175,792,292,204.74,134.27,yes,No day limit,Mont. Admin. r. 24.174.836,https://onlinetherapy.me/cash-pay-psychiatry
+NE,Nebraska,200,143,629,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+NV,Nevada,193,126,571,292,204.74,134.27,yes,No day limit,NRS 639.2394,https://onlinetherapy.me/cash-pay-psychiatry
+NH,New Hampshire,216,175,741,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+NJ,New Jersey,206,135,611,292,204.74,134.27,yes,72 hours,N.J.A.C. 13:39-7.4,https://onlinetherapy.me/cash-pay-psychiatry
+NM,New Mexico,198,129,585,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+NY,New York,216,141,639,292,204.74,134.27,insulin-only,,N.Y. Educ. Law 6801,https://onlinetherapy.me/cash-pay-psychiatry
+NC,North Carolina,187,133,586,292,204.74,134.27,yes,90 days,21 N.C. Admin. Code 46.1815,https://onlinetherapy.me/cash-pay-psychiatry
+ND,North Dakota,206,128,592,292,204.74,134.27,yes,30 days,N.D. Cent. Code 43-15-01,https://onlinetherapy.me/cash-pay-psychiatry
+OH,Ohio,252,149,699,292,204.74,134.27,yes,30 days,Ohio Rev. Code 4729.281,https://onlinetherapy.me/cash-pay-psychiatry
+OK,Oklahoma,224,128,608,292,204.74,134.27,declared-only,,OAC 535:13-1-4,https://onlinetherapy.me/cash-pay-psychiatry
+OR,Oregon,348,213,987,292,204.74,134.27,yes,72 hours,OAR 855-041-1120(2),https://onlinetherapy.me/cash-pay-psychiatry
+PA,Pennsylvania,201,135,606,292,204.74,134.27,yes,72 hours,63 P.S. 390-8(2.1),https://onlinetherapy.me/cash-pay-psychiatry
+RI,Rhode Island,206,132,592,292,204.74,134.27,unconfirmed,,,https://onlinetherapy.me/cash-pay-psychiatry
+SC,South Carolina,187,122,553,292,204.74,134.27,yes,14 days,S.C. Code § 40-43-86(P),https://onlinetherapy.me/cash-pay-psychiatry
+SD,South Dakota,285,156,753,292,204.74,134.27,yes,30 days,S.D. Admin. R. 20:51:05:20,https://onlinetherapy.me/cash-pay-psychiatry
+TN,Tennessee,176,108,500,292,204.74,134.27,yes,72 hours,Tenn. Code 63-10-207,https://onlinetherapy.me/cash-pay-psychiatry
+TX,Texas,218,123,587,292,204.74,134.27,yes,72 hours,Tex. Occ. Code 562.054(a),https://onlinetherapy.me/cash-pay-psychiatry
+UT,Utah,223,164,715,292,204.74,134.27,yes,30 days,Utah Code 58-17b-608,https://onlinetherapy.me/cash-pay-psychiatry
+VT,Vermont,197,128,581,292,204.74,134.27,yes,5 days,26 V.S.A. 2023(b)(6),https://onlinetherapy.me/cash-pay-psychiatry
+VA,Virginia,213,141,636,292,204.74,134.27,yes,Full refill,Va. Code 54.1-3411,https://onlinetherapy.me/cash-pay-psychiatry
+WA,Washington,326,227,1007,292,204.74,134.27,yes,30 days,WAC 246-945-330(2),https://onlinetherapy.me/cash-pay-psychiatry
+WV,West Virginia,197,128,581,292,204.74,134.27,yes,30 days,W. Va. Code 30-5-36,https://onlinetherapy.me/cash-pay-psychiatry
+WI,Wisconsin,204,131,597,292,204.74,134.27,yes,7 days,Wis. Stat. § 450.11(5)(bm),https://onlinetherapy.me/cash-pay-psychiatry
+WY,Wyoming,349,231,1042,292,204.74,134.27,yes,72 hours,Wyo. Stat. 33-24-136(e),https://onlinetherapy.me/cash-pay-psychiatry
